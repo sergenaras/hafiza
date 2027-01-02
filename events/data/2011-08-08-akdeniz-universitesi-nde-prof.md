@@ -1,5 +1,5 @@
 ---
-title: "Akdeniz Üniversitesi'nde, Prof"
+title: "Akdeniz Üniversitesi'nde, Prof. Dr. Ömer Özkan ve Prof. Dr. Özlenen Özkan öncülüğündeki ekip, başarılı…"
 date: 2011-08-08
 category: bilim
 ---

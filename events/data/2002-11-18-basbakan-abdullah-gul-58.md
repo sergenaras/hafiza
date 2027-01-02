@@ -1,5 +1,5 @@
 ---
-title: "Başbakan Abdullah Gül, 58"
+title: "Başbakan Abdullah Gül, 58. Türkiye Hükûmeti kurarak görevine başladı"
 date: 2002-11-18
 category: politika
 ---

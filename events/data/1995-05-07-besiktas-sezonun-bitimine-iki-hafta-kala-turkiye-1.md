@@ -1,5 +1,5 @@
 ---
-title: "Beşiktaş, sezonun bitimine iki hafta kala Türkiye 1"
+title: "Beşiktaş, sezonun bitimine iki hafta kala Türkiye 1. Futbol Ligi şampiyonluğunu ilan etti"
 date: 1995-05-07
 category: spor
 ---

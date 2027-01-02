@@ -1,5 +1,5 @@
 ---
-title: "Galatasaray, 2014-15 sezonunda Süper Lig'i lider bitirmeyi garantiledi ve tarihindeki 20"
+title: "Galatasaray, 2014-15 sezonunda Süper Lig'i lider bitirmeyi garantiledi ve tarihindeki 20. Süper Lig…"
 date: 2015-05-25
 category: spor
 ---

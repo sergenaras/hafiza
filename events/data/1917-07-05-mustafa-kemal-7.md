@@ -1,5 +1,5 @@
 ---
-title: "Mustafa Kemal, 7"
+title: "Mustafa Kemal, 7. Ordu Komutanhğı'na atandı"
 date: 1917-07-05
 category: tarih
 ---

@@ -1,10 +1,10 @@
 ---
-title: "26 Haziran - Türkiye milli futbol takımı, 24 yıl sonra katıldığı 2026 FIFA Dünya Kupası'nda grup…"
+title: "Türkiye milli futbol takımı, 24 yıl sonra katıldığı 2026 FIFA Dünya Kupası'nda grup sonuncusu olarak…"
 date: 2026-06-14
 category: spor
 ---
 
-26 Haziran - Türkiye milli futbol takımı, 24 yıl sonra katıldığı 2026 FIFA Dünya Kupası'nda grup sonuncusu olarak elendi.
+Türkiye milli futbol takımı, 24 yıl sonra katıldığı 2026 FIFA Dünya Kupası'nda grup sonuncusu olarak elendi.
 
 ## Kaynaklar
 

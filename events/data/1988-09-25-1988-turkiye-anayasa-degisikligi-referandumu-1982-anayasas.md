@@ -1,5 +1,5 @@
 ---
-title: "1988 Türkiye anayasa değişikliği referandumu: 1982 Anayasası'nın 127"
+title: "1988 Türkiye anayasa değişikliği referandumu: 1982 Anayasası'nın 127. maddesindeki yerel seçimlerin 1…"
 date: 1988-09-25
 category: politika
 ---

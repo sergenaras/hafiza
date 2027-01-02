@@ -1,5 +1,5 @@
 ---
-title: "Trabzonspor 1"
+title: "Trabzonspor 1. Lig şampiyonu oldu"
 date: 1981-05-17
 category: spor
 ---

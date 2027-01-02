@@ -1,5 +1,5 @@
 ---
-title: "Galatasaray, Türkiye 1"
+title: "Galatasaray, Türkiye 1. Futbol Ligi şampiyonluğunu kazandı"
 date: 1969-05-25
 category: spor
 ---

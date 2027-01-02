@@ -1,5 +1,5 @@
 ---
-title: "İsmet İnönü ile Winston Churchill arasında gerçekleştirilen Adana Görüşmesi'nde İngilizler Türkiye'yi 2"
+title: "İsmet İnönü ile Winston Churchill arasında gerçekleştirilen Adana Görüşmesi'nde İngilizler Türkiye'yi…"
 date: 1943-01-30
 category: bilim
 ---

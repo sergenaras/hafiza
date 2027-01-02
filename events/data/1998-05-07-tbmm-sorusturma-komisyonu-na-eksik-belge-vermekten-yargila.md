@@ -1,5 +1,5 @@
 ---
-title: "TBMM Soruşturma Komisyonu’na eksik belge vermekten yargılanan Özer Çiller, Ankara 7"
+title: "TBMM Soruşturma Komisyonu’na eksik belge vermekten yargılanan Özer Çiller, Ankara 7. Ağır Ceza…"
 date: 1998-05-07
 category: politika
 ---

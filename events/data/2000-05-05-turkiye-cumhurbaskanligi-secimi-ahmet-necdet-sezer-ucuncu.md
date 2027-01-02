@@ -1,5 +1,5 @@
 ---
-title: "Türkiye cumhurbaşkanlığı seçimi: Ahmet Necdet Sezer üçüncü tur oylamada 330 oy alarak Türkiye'nin 10"
+title: "Türkiye cumhurbaşkanlığı seçimi: Ahmet Necdet Sezer üçüncü tur oylamada 330 oy alarak Türkiye'nin 10.…"
 date: 2000-05-05
 category: politika
 ---

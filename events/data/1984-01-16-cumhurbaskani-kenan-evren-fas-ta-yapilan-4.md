@@ -1,5 +1,5 @@
 ---
-title: "Cumhurbaşkanı Kenan Evren Fas’ta yapılan 4"
+title: "Cumhurbaşkanı Kenan Evren Fas’ta yapılan 4. İslam Zirve Konferansı’nda Türkiye’yi ilk defa devlet…"
 date: 1984-01-16
 category: politika
 ---

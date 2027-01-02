@@ -1,5 +1,5 @@
 ---
-title: "Kıbrıs'ta, Yunanistan ordusu subaylarının desteğiyle Enosis isteyen Rumlar, Cumhurbaşkanı III"
+title: "Kıbrıs'ta, Yunanistan ordusu subaylarının desteğiyle Enosis isteyen Rumlar, Cumhurbaşkanı III.…"
 date: 1974-07-15
 category: politika
 ---

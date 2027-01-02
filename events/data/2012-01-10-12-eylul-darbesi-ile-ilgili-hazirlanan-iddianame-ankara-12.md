@@ -1,5 +1,5 @@
 ---
-title: "12 Eylül Darbesi ile ilgili hazırlanan iddianame, Ankara 12"
+title: "12 Eylül Darbesi ile ilgili hazırlanan iddianame, Ankara 12. Ağır Ceza Mahkemesi tarafından kabul edildi"
 date: 2012-01-10
 category: politika
 ---

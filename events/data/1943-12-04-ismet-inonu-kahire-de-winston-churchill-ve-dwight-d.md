@@ -1,5 +1,5 @@
 ---
-title: "İsmet İnönü, Kahire'de Winston Churchill ve Dwight D"
+title: "İsmet İnönü, Kahire'de Winston Churchill ve Dwight D. Eisenhower ile bir araya geldi"
 date: 1943-12-04
 category: tarih
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Mustafa Kemal Atatürk'ün doğumunun 100"
+title: "Mustafa Kemal Atatürk'ün doğumunun 100. yılı etkinlikleri Ankara'da Anıtkabir'de törenle başladı"
 date: 1981-01-05
 category: tarih
 ---

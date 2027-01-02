@@ -1,5 +1,5 @@
 ---
-title: "Türkiye kadın millî voleybol takımı 2"
+title: "Türkiye kadın millî voleybol takımı 2. Kez, 2026 Milletler Ligi şampiyonu oldu"
 date: 2026-07-26
 category: spor
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Trabzonspor Türkiye 1"
+title: "Trabzonspor Türkiye 1. Futbol Ligi şampiyonluğunu kazandı"
 date: 1980-05-25
 category: spor
 ---

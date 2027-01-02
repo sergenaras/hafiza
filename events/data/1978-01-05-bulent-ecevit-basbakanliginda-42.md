@@ -1,5 +1,5 @@
 ---
-title: "Bülent Ecevit başbakanlığında 42"
+title: "Bülent Ecevit başbakanlığında 42. Türkiye Hükûmeti kuruldu"
 date: 1978-01-05
 category: politika
 ---

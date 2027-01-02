@@ -56,21 +56,62 @@ def fix_concatenated_words(text: str) -> str:
     return text.strip()
 
 
+LEADING_DATE_RANGE_RE = re.compile(
+    r'^\d{1,2}\s+(?:Ocak|Şubat|Mart|Nisan|Mayıs|Haziran|Temmuz|Ağustos|Eylül|Ekim|Kasım|Aralık)\s*[-–—:]\s*',
+    re.IGNORECASE
+)
+
+NON_SENTENCE_ABBR = {
+    'prof', 'dr', 'doç', 'yrd', 'alb', 'gen', 'org', 'tuğg', 'yzb', 'bnb',
+    'bkz', 'vb', 'vs', 'yy', 'no', 'st', 'mah', 'cad', 'sk', 'm.ö', 'm.s',
+    'av', 'hz', 'stj', 'uzm', 'op', 'yarb', 'tüm', 'kor', 'üç', 'bn'
+}
+
+
+def strip_leading_date_range(text: str) -> str:
+    """Satır başındaki '26 Haziran - ' veya '4 Mayıs - ' gibi tarih aralığı artıklarını temizle."""
+    return LEADING_DATE_RANGE_RE.sub('', text).strip()
+
+
+def find_sentence_end(text: str) -> int:
+    """Sıra sayıları (2., 59.), Roma rakamları (XVI.) ve kısaltmalardaki noktaları atlayarak gerçek cümle sonunu bul."""
+    for m in re.finditer(r'[.!?](?=\s|$)', text):
+        idx = m.start()
+        ch = m.group(0)
+        if ch in ('!', '?'):
+            return idx + 1
+        # Nokta: öncesindeki kelimeyi incele
+        before = text[:idx]
+        # Rakam + nokta (örn. 2., 59., 1923.)
+        if re.search(r'\d$', before):
+            continue
+        # Tek büyük harf + nokta (örn. A., M.Ö.)
+        if re.search(r'(?:^|\s)[A-ZÇĞIİÖŞÜ]$', before):
+            continue
+        # Roma rakamı + nokta (örn. XVI., II., IV.)
+        if re.search(r'(?:^|\s)[IVXLCDM]+$', before):
+            continue
+        # Bilinen Türkçe kısaltmalar
+        word_m = re.search(r'([A-Za-zÇĞIİÖŞÜçğıöşü.]+)$', before)
+        if word_m and word_m.group(1).lower() in NON_SENTENCE_ABBR:
+            continue
+        return idx + 1
+    return -1
+
+
 def derive_clean_title(description: str, max_len: int = 105) -> str:
-    """Açıklamadan kesik olmayan, dengeli tırnaklı temiz bir başlık üret."""
-    text = re.sub(r'\s+', ' ', description).strip()
+    """Açıklamadan kesik olmayan, sıra sayılarını bölmeyen, dengeli tırnaklı temiz bir başlık üret."""
+    text = strip_leading_date_range(re.sub(r'\s+', ' ', description).strip())
     if not text:
         return "Başlıksız Olay"
 
-    # İlk cümleyi yakala
-    m = re.match(r'^(.+?[.!?])(?:\s|$)', text)
-    candidate = m.group(1).strip() if m else text
+    end_idx = find_sentence_end(text)
+    candidate = text[:end_idx].strip() if end_idx != -1 else text
     candidate = candidate.rstrip('.').strip()
 
     if len(candidate) > max_len:
         candidate = candidate[:max_len - 1].rsplit(' ', 1)[0].rstrip(',;:-') + "…"
 
-    # Dengesiz çift tırnak varsa temizle
     if candidate.count('"') % 2 == 1:
         candidate = candidate.replace('"', '')
     return candidate

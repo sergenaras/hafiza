@@ -1,5 +1,5 @@
 ---
-title: "TBMM'de kabul edilen 4121 sayılı Kanun ile 1982 Anayasası’nda toplam 14 madde değişikliğe uğradı, 52"
+title: "TBMM'de kabul edilen 4121 sayılı Kanun ile 1982 Anayasası’nda toplam 14 madde değişikliğe uğradı, 52.…"
 date: 1995-07-23
 category: politika
 ---

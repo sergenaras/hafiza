@@ -1,5 +1,5 @@
 ---
-title: "Demokrat Parti'nin 1"
+title: "Demokrat Parti'nin 1. Olağan Kongresi Ankara'da toplandı"
 date: 1947-01-07
 category: politika
 ---

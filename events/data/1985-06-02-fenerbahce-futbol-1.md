@@ -1,5 +1,5 @@
 ---
-title: "Fenerbahçe Futbol 1"
+title: "Fenerbahçe Futbol 1. Ligi şampiyonluğunu kazandı"
 date: 1985-06-02
 category: spor
 ---

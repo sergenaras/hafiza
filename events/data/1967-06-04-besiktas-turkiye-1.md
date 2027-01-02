@@ -1,5 +1,5 @@
 ---
-title: "Beşiktaş Türkiye 1"
+title: "Beşiktaş Türkiye 1. Futbol Ligi şampiyonluğunu kazandı"
 date: 1967-06-04
 category: spor
 ---

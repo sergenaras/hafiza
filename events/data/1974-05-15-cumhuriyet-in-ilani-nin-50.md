@@ -1,5 +1,5 @@
 ---
-title: "Cumhuriyet'in ilanı'nın 50"
+title: "Cumhuriyet'in ilanı'nın 50. yılı nedeniyle teklif edilen genel af kanunu TBMM'de kabul edildi"
 date: 1974-05-15
 category: politika
 ---

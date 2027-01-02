@@ -1,5 +1,5 @@
 ---
-title: "Türkiye'de düzenlenen 32"
+title: "Türkiye'de düzenlenen 32. Avrupa Basketbol Şampiyonası'nın İstanbul'da oynanan finalinde, Yugoslavya'ya…"
 date: 2001-09-09
 category: spor
 ---

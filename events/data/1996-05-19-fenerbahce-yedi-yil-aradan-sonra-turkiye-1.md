@@ -1,5 +1,5 @@
 ---
-title: "Fenerbahçe, yedi yıl aradan sonra Türkiye 1"
+title: "Fenerbahçe, yedi yıl aradan sonra Türkiye 1. Futbol Ligi şampiyonu oldu"
 date: 1996-05-19
 category: spor
 ---

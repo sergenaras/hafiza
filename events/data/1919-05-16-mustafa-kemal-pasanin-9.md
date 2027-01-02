@@ -1,5 +1,5 @@
 ---
-title: "Mustafa Kemal Paşa'nın 9"
+title: "Mustafa Kemal Paşa'nın 9. Ordu müfettişi olarak Bandırma Vapuruileİstanbul'dan Samsun'a hareket etmesi"
 date: 1919-05-16
 category: tarih
 ---

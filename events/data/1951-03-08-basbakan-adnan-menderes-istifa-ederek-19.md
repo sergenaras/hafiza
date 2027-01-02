@@ -1,5 +1,5 @@
 ---
-title: "Başbakan Adnan Menderes istifa ederek 19"
+title: "Başbakan Adnan Menderes istifa ederek 19. Türkiye Hükûmeti'ni sonlandırdı"
 date: 1951-03-08
 category: politika
 ---

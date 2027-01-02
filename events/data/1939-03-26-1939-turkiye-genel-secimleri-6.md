@@ -1,5 +1,5 @@
 ---
-title: "1939 Türkiye genel seçimleri: 6"
+title: "1939 Türkiye genel seçimleri: 6. dönem milletvekillerini belirlemek için yapılmış genel seçime sadece…"
 date: 1939-03-26
 category: politika
 ---

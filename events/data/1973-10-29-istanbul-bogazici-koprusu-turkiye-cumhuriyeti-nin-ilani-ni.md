@@ -1,5 +1,5 @@
 ---
-title: "İstanbul, Boğaziçi Köprüsü Türkiye Cumhuriyeti'nin ilanı'nın 50"
+title: "İstanbul, Boğaziçi Köprüsü Türkiye Cumhuriyeti'nin ilanı'nın 50. yılında cumhurbaşkanı Fahri Korutürk…"
 date: 1973-10-29
 category: teknoloji
 ---

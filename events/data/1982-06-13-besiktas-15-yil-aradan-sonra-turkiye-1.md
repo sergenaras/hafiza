@@ -1,5 +1,5 @@
 ---
-title: "Beşiktaş, 15 yıl aradan sonra Türkiye 1"
+title: "Beşiktaş, 15 yıl aradan sonra Türkiye 1. Futbol Ligi şampiyonu oldu"
 date: 1982-06-13
 category: spor
 ---

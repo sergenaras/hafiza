@@ -1,5 +1,5 @@
 ---
-title: "Anavatan Partisi'nin III"
+title: "Anavatan Partisi'nin III. Olağan Kongresi'nin ikinci turunda Başbakan Yıldırım Akbulut, Mesut Yılmaz'a…"
 date: 1991-06-15
 category: bilim
 ---

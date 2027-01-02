@@ -1,5 +1,5 @@
 ---
-title: "Süper Lig'de Fenerbahçe, Çaykur Rizespor ile 0-0 berabere kalarak 19"
+title: "Süper Lig'de Fenerbahçe, Çaykur Rizespor ile 0-0 berabere kalarak 19. Şampiyonluğuna ulaştı"
 date: 2014-04-27
 category: spor
 ---

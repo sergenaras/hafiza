@@ -1,5 +1,5 @@
 ---
-title: "Fenerbahçe, Türkiye 1"
+title: "Fenerbahçe, Türkiye 1. Futbol Ligi şampiyonu oldu"
 date: 1968-05-26
 category: spor
 ---

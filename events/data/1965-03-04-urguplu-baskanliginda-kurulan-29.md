@@ -1,5 +1,5 @@
 ---
-title: "Ürgüplü başkanlığında kurulan 29"
+title: "Ürgüplü başkanlığında kurulan 29. Türkiye Hükûmeti 200 red, 1 çekimser oya karşın 231 oy ile güvenoyu…"
 date: 1965-03-04
 category: politika
 ---

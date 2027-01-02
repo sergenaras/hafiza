@@ -1,5 +1,5 @@
 ---
-title: "Abdullah Gül, 339 oyla TBMM tarafından 11"
+title: "Abdullah Gül, 339 oyla TBMM tarafından 11. Cumhurbaşkanı seçildi"
 date: 2007-08-28
 category: politika
 ---

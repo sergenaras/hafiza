@@ -1,5 +1,5 @@
 ---
-title: "TBMM'de yapılan Cumhurbaşkanlığı seçimleri sonunda Turgut Özal, Türkiye'nin 8"
+title: "TBMM'de yapılan Cumhurbaşkanlığı seçimleri sonunda Turgut Özal, Türkiye'nin 8. Cumhurbaşkanı seçildi"
 date: 1989-10-31
 category: politika
 ---

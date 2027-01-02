@@ -1,5 +1,5 @@
 ---
-title: "Fenerbahçe Türkiye 1"
+title: "Fenerbahçe Türkiye 1. Futbol Ligi şampiyonluğunu kazandı"
 date: 1978-05-28
 category: spor
 ---

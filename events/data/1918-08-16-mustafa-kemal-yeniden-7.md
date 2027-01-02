@@ -1,5 +1,5 @@
 ---
-title: "Mustafa Kemal, yeniden 7"
+title: "Mustafa Kemal, yeniden 7. Ordu Komutanhğı'na getirildi"
 date: 1918-08-16
 category: tarih
 ---

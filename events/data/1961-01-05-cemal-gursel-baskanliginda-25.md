@@ -1,5 +1,5 @@
 ---
-title: "Cemal Gürsel başkanlığında 25"
+title: "Cemal Gürsel başkanlığında 25. Türkiye Hükûmeti kuruldu"
 date: 1961-01-05
 category: tarih
 ---

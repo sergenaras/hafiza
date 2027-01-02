@@ -1,5 +1,5 @@
 ---
-title: "Demirel başkanlığında, AP, MSP ve MHP'nin katılımıyla II"
+title: "Demirel başkanlığında, AP, MSP ve MHP'nin katılımıyla II. Milliyetçi Cephe hükümeti olarak bilinen 41.…"
 date: 1977-07-21
 category: politika
 ---

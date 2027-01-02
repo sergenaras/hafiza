@@ -1,5 +1,5 @@
 ---
-title: "Mustafa Kemal, 9"
+title: "Mustafa Kemal, 9. Ordu Müfettişi olarak Anadolu'ya tayin edildi"
 date: 1919-04-30
 category: tarih
 ---

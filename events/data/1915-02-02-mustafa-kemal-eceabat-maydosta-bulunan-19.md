@@ -1,5 +1,5 @@
 ---
-title: "Mustafa Kemal Eceabat (Maydos)'ta bulunan 19"
+title: "Mustafa Kemal Eceabat (Maydos)'ta bulunan 19. Tümen Komutanlığı'na atandı,"
 date: 1915-02-02
 category: tarih
 ---

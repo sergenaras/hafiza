@@ -1,5 +1,5 @@
 ---
-title: "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu, Anayasanın 134"
+title: "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu, Anayasanın 134. maddesi gereğince 2876 sayılı Kanun’la…"
 date: 1983-08-17
 category: politika
 ---

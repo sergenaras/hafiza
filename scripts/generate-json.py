@@ -11,22 +11,38 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
+NON_SENTENCE_ABBR = {
+    'prof', 'dr', 'doç', 'yrd', 'alb', 'gen', 'org', 'tuğg', 'yzb', 'bnb',
+    'bkz', 'vb', 'vs', 'yy', 'no', 'st', 'mah', 'cad', 'sk', 'm.ö', 'm.s'
+}
+
+
 def extract_title_from_description(description):
-    """Açıklamadan ilk cümleyi başlık olarak çıkar."""
+    """Açıklamadan ilk cümleyi başlık olarak çıkar (sıra sayıları ve kısaltmaları bölmeden)."""
     if not description:
         return "Başlıksız Olay"
 
-    first_sentence_match = re.match(r'^([^.!?]+[.!?])', description.strip())
-    if first_sentence_match:
-        title = first_sentence_match.group(1).strip()
-        if len(title) > 110:
-            title = title[:107].rsplit(' ', 1)[0] + "..."
-        return title
+    text = re.sub(r'\s+', ' ', description).strip()
+    end_idx = -1
+    for m in re.finditer(r'[.!?](?=\s|$)', text):
+        idx = m.start()
+        if m.group(0) in ('!', '?'):
+            end_idx = idx + 1
+            break
+        before = text[:idx]
+        if re.search(r'\d$', before) or re.search(r'(?:^|\s)[A-ZÇĞIİÖŞÜ]$', before) or re.search(r'(?:^|\s)[IVXLCDM]+$', before):
+            continue
+        wm = re.search(r'([A-Za-zÇĞIİÖŞÜçğıöşü.]+)$', before)
+        if wm and wm.group(1).lower() in NON_SENTENCE_ABBR:
+            continue
+        end_idx = idx + 1
+        break
 
-    text = description.strip()
-    if len(text) > 80:
-        return text[:77].rsplit(' ', 1)[0] + "..."
-    return text
+    title = text[:end_idx].strip() if end_idx != -1 else text
+    title = title.rstrip('.').strip()
+    if len(title) > 110:
+        title = title[:107].rsplit(' ', 1)[0] + "..."
+    return title
 
 
 def clean_text(text):

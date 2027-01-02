@@ -1,5 +1,5 @@
 ---
-title: "İslam İşbirliği Teşkilatı'nın, 7"
+title: "İslam İşbirliği Teşkilatı'nın, 7. Dışişleri Bakanları Konferansı İstanbul'da başladı"
 date: 1976-05-12
 category: tarih
 ---
