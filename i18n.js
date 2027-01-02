@@ -9,8 +9,13 @@ window.i18n = {
             pageTitle: 'CetveldeNerede — Tarih ve Olay Zaman Çizelgesi',
             loading: 'Yükleniyor...',
             addEvent: '+ Olay Ekle',
-            goToDate: 'Tarihe Git',
+            goToDate: 'Git',
             goToLatest: 'Son Olay',
+
+            theme: {
+                toggleLight: 'Açık Tema',
+                toggleDark: 'Koyu Tema'
+            },
 
             zoomLevel1: 'Yıllar',
             zoomLevel2: 'Aylar',
@@ -65,7 +70,9 @@ window.i18n = {
                 searchPlaceholder: 'Başlık, açıklama veya yıl ara...',
                 clearSearch: 'Aramayı temizle',
                 shareLink: 'Bağlantıyı Kopyala',
-                linkCopied: 'Kopyalandı!'
+                linkCopied: 'Kopyalandı!',
+                prevEvent: 'Önceki',
+                nextEvent: 'Sonraki'
             },
 
             details: {
@@ -73,7 +80,10 @@ window.i18n = {
             },
 
             timeline: {
-                canvasAriaLabel: 'Etkileşimli tarih ve olay zaman çizelgesi'
+                canvasAriaLabel: 'Etkileşimli tarih ve olay zaman çizelgesi',
+                erasLabel: 'Dönemler',
+                zoomIn: 'Yakınlaştır',
+                zoomOut: 'Uzaklaştır'
             },
 
             modal: {
@@ -109,8 +119,13 @@ window.i18n = {
             pageTitle: 'CetveldeNerede — Event Timeline',
             loading: 'Loading...',
             addEvent: '+ Add Event',
-            goToDate: 'Go to Date',
+            goToDate: 'Go',
             goToLatest: 'Latest',
+
+            theme: {
+                toggleLight: 'Light Mode',
+                toggleDark: 'Dark Mode'
+            },
 
             zoomLevel1: 'Years',
             zoomLevel2: 'Months',
@@ -165,7 +180,9 @@ window.i18n = {
                 searchPlaceholder: 'Search title, description, or year...',
                 clearSearch: 'Clear search',
                 shareLink: 'Copy Link',
-                linkCopied: 'Copied!'
+                linkCopied: 'Copied!',
+                prevEvent: 'Previous',
+                nextEvent: 'Next'
             },
 
             details: {
@@ -173,7 +190,10 @@ window.i18n = {
             },
 
             timeline: {
-                canvasAriaLabel: 'Interactive historical event timeline'
+                canvasAriaLabel: 'Interactive historical event timeline',
+                erasLabel: 'Eras',
+                zoomIn: 'Zoom In',
+                zoomOut: 'Zoom Out'
             },
 
             modal: {
@@ -226,7 +246,7 @@ window.i18n = {
         try {
             localStorage.setItem(LANG_STORAGE_KEY, lang);
         } catch (e) {
-            // Ignore storage errors in restricted contexts
+            // Ignore storage errors
         }
         document.documentElement.lang = lang;
         document.title = this.t('pageTitle');

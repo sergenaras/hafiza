@@ -34,8 +34,14 @@ class Timeline {
             dayLine: '#F5F5F5',
             
             eventBar: '#757575',
-            eventBarHover: '#1E88E5'
+            eventBarHover: '#C83E37',
+            badgeBg: 'rgba(255, 255, 255, 0.94)',
+            badgeBorder: '#E4E0D8',
+            badgeText: '#18181B',
+            hoverPillBg: '#18181B',
+            hoverPillText: '#FFFFFF'
         },
+        CATEGORY_COLORS: {},
 
         // config.js -> LAYOUT
         LAYOUT: {
@@ -89,6 +95,7 @@ class Timeline {
             ...this.DEFAULT_CONFIG,
             ...options,
             COLORS: { ...this.DEFAULT_CONFIG.COLORS, ...options.COLORS },
+            CATEGORY_COLORS: { ...this.DEFAULT_CONFIG.CATEGORY_COLORS, ...options.CATEGORY_COLORS },
             LAYOUT: { ...this.DEFAULT_CONFIG.LAYOUT, ...options.LAYOUT },
             translations: { ...this.DEFAULT_CONFIG.translations, ...options.translations }
         };
@@ -161,6 +168,14 @@ class Timeline {
         this.config.translations = {
             ...this.config.translations,
             ...translations
+        };
+        this.render();
+    }
+
+    setThemeColors(colors) {
+        this.config.COLORS = {
+            ...this.config.COLORS,
+            ...colors
         };
         this.render();
     }
@@ -413,21 +428,21 @@ class Timeline {
         ctx.save();
         ctx.font = '600 12px -apple-system, BlinkMacSystemFont, sans-serif';
         const w = ctx.measureText(label).width + 16;
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.92)';
-        ctx.strokeStyle = '#e0e0e0';
+        ctx.fillStyle = this.config.COLORS.badgeBg || 'rgba(255, 255, 255, 0.94)';
+        ctx.strokeStyle = this.config.COLORS.badgeBorder || '#E4E0D8';
         ctx.lineWidth = 1;
         ctx.beginPath();
         if (ctx.roundRect) {
-            ctx.roundRect(12, 12, w, 26, 6);
+            ctx.roundRect(14, 52, w, 26, 6);
         } else {
-            ctx.rect(12, 12, w, 26);
+            ctx.rect(14, 52, w, 26);
         }
         ctx.fill();
         ctx.stroke();
-        ctx.fillStyle = '#333333';
+        ctx.fillStyle = this.config.COLORS.badgeText || this.config.COLORS.text;
         ctx.textAlign = 'left';
         ctx.textBaseline = 'middle';
-        ctx.fillText(label, 20, 25);
+        ctx.fillText(label, 22, 65);
         ctx.restore();
     }
     
@@ -621,7 +636,7 @@ class Timeline {
                     
                     if (dayX < 0 || dayX > this.width) continue; 
                     
-                    ctx.fillStyle = '#616161';
+                    ctx.fillStyle = this.config.COLORS.textLight;
                     ctx.font = '9px -apple-system, BlinkMacSystemFont, sans-serif';
                     ctx.textAlign = 'center';
                     ctx.fillText(day.toString(), dayX, baselineY - 15);
@@ -738,34 +753,50 @@ class Timeline {
             const eventDate = event.date;
             const diffDays = this.daysFromToday(eventDate);
             const x = this.centerX + (diffDays * pixelsPerDay) + this.offsetX;
-            
+
             if (x < -50 || x > this.width + 50) return;
-            
+
             const barHeight = this.config.EVENT_BAR_HEIGHT;
             const barSpacing = this.config.EVENT_BAR_SPACING;
             const yOffset = (event.stackLevel || 0) * (barHeight + barSpacing);
             const y = baselineY + this.config.LAYOUT.eventBarBaseY - yOffset;
             const isFocal = this.focalEvent && (this.focalEvent === event || (this.focalEvent.filename && this.focalEvent.filename === event.filename));
             const isHovered = this.hoveredEvent === event;
-            const barWidth = isFocal ? 5 : 3;
-            const drawHeight = isFocal ? barHeight + 4 : barHeight;
-            
+            const barWidth = isFocal ? 6 : 4;
+            const drawHeight = isFocal ? barHeight + 5 : barHeight;
+            const catColor = (this.config.CATEGORY_COLORS && this.config.CATEGORY_COLORS[event.category]) || this.config.COLORS.eventBar;
+
             if (isFocal) {
                 ctx.save();
-                ctx.strokeStyle = 'rgba(30, 136, 229, 0.45)';
+                ctx.strokeStyle = this.config.COLORS.eventBarHover;
+                ctx.globalAlpha = 0.45;
                 ctx.lineWidth = 1.5;
                 ctx.setLineDash([3, 3]);
                 ctx.beginPath();
                 ctx.moveTo(x, y);
                 ctx.lineTo(x, baselineY);
                 ctx.stroke();
+
+                ctx.setLineDash([]);
+                ctx.globalAlpha = 0.22;
+                ctx.fillStyle = this.config.COLORS.eventBarHover;
+                if (ctx.roundRect) {
+                    ctx.beginPath();
+                    ctx.roundRect(x - 6, y - drawHeight - 3, 12, drawHeight + 6, 4);
+                    ctx.fill();
+                }
                 ctx.restore();
             }
 
-            ctx.fillStyle = (isFocal || isHovered) ? this.config.COLORS.eventBarHover : this.config.COLORS.eventBar;
-            ctx.fillRect(x - barWidth / 2, y - drawHeight, barWidth, drawHeight);
-            
-            // Olayın pozisyonunu daha sonra tıklama/hover tespiti için sakla
+            ctx.fillStyle = (isFocal || isHovered) ? this.config.COLORS.eventBarHover : catColor;
+            ctx.beginPath();
+            if (ctx.roundRect) {
+                ctx.roundRect(x - barWidth / 2, y - drawHeight, barWidth, drawHeight, 2);
+            } else {
+                ctx.rect(x - barWidth / 2, y - drawHeight, barWidth, drawHeight);
+            }
+            ctx.fill();
+
             event._renderX = x;
             event._renderY = y;
             event._renderWidth = barWidth;
@@ -776,38 +807,62 @@ class Timeline {
         });
 
         if (focalCoords) {
-            this.drawEventPill(ctx, focalCoords.event, focalCoords.x, focalCoords.y - 8, '#1E88E5', '#FFFFFF');
+            this.drawEventPill(
+                ctx,
+                focalCoords.event,
+                focalCoords.x,
+                focalCoords.y - 10,
+                this.config.COLORS.eventBarHover,
+                '#FFFFFF',
+                false
+            );
         }
         if (hoverCoords) {
-            this.drawEventPill(ctx, hoverCoords.event, hoverCoords.x, hoverCoords.y - 8, '#263238', '#FFFFFF');
+            this.drawEventPill(
+                ctx,
+                hoverCoords.event,
+                hoverCoords.x,
+                hoverCoords.y - 10,
+                this.config.COLORS.hoverPillBg || '#18181B',
+                this.config.COLORS.hoverPillText || '#FFFFFF',
+                true
+            );
         }
     }
 
-    drawEventPill(ctx, event, x, bottomY, bgColor, textColor) {
-        const year = event.date instanceof Date ? event.date.getFullYear() : (event.year || '');
+    drawEventPill(ctx, event, x, bottomY, bgColor, textColor, includeFullDate) {
+        const d = event.date instanceof Date ? event.date : null;
+        const year = d ? d.getFullYear() : (event.year || '');
+        const datePrefix = (includeFullDate && d)
+            ? `${d.getDate()} ${this.t('months.short')[d.getMonth()]} ${year}`
+            : `${year}`;
         const rawTitle = event.title || '';
-        const shortTitle = rawTitle.length > 36 ? rawTitle.slice(0, 35) + '…' : rawTitle;
-        const label = `${year} — ${shortTitle}`;
+        const shortTitle = rawTitle.length > 38 ? rawTitle.slice(0, 37) + '…' : rawTitle;
+        const label = `${datePrefix} — ${shortTitle}`;
 
         ctx.save();
-        ctx.font = '500 11px -apple-system, BlinkMacSystemFont, sans-serif';
-        const paddingX = 8;
-        const pillHeight = 22;
+        ctx.font = '600 11px "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif';
+        const paddingX = 10;
+        const pillHeight = 24;
         const textW = ctx.measureText(label).width;
         const pillW = textW + paddingX * 2;
         let pillX = x - pillW / 2;
-        pillX = Math.max(8, Math.min(this.width - pillW - 8, pillX));
-        const pillY = Math.max(8, bottomY - pillHeight);
+        pillX = Math.max(10, Math.min(this.width - pillW - 10, pillX));
+        const pillY = Math.max(50, bottomY - pillHeight);
 
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.16)';
+        ctx.shadowBlur = 8;
+        ctx.shadowOffsetY = 2;
         ctx.fillStyle = bgColor;
         ctx.beginPath();
         if (ctx.roundRect) {
-            ctx.roundRect(pillX, pillY, pillW, pillHeight, 5);
+            ctx.roundRect(pillX, pillY, pillW, pillHeight, 6);
         } else {
             ctx.rect(pillX, pillY, pillW, pillHeight);
         }
         ctx.fill();
 
+        ctx.shadowColor = 'transparent';
         ctx.fillStyle = textColor;
         ctx.textAlign = 'left';
         ctx.textBaseline = 'middle';

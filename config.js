@@ -18,23 +18,78 @@ window.ENV = {
         { id: 4, pixelsPerYear: 365 * 24 * 60, showDays: true, showMonths: true, showHours: true }
     ],
 
+    CATEGORY_COLORS: {
+        tarih: '#B45309',
+        politika: '#BE123C',
+        bilim: '#047857',
+        teknoloji: '#1D4ED8',
+        'kültür': '#7C3AED',
+        spor: '#0E7490',
+        'diğer': '#475569'
+    },
+
+    THEME_COLORS: {
+        light: {
+            background: '#FFFFFF',
+            text: '#18181B',
+            textLight: '#52525B',
+            textVeryLight: '#71717A',
+            ruler: '#E4E0D8',
+            todayMarker: '#C83E37',
+            hoverMarker: '#2563EB',
+            yearLine: '#D4CFC4',
+            yearLineThick: '#78716C',
+            monthLine: '#ECE8DF',
+            dayLine: '#F3F0E8',
+            eventBar: '#71717A',
+            eventBarHover: '#C83E37',
+            badgeBg: 'rgba(255, 255, 255, 0.94)',
+            badgeBorder: '#E4E0D8',
+            badgeText: '#18181B',
+            hoverPillBg: '#18181B',
+            hoverPillText: '#FFFFFF'
+        },
+        dark: {
+            background: '#161920',
+            text: '#F4F4F5',
+            textLight: '#A1A1AA',
+            textVeryLight: '#71717A',
+            ruler: '#2A303D',
+            todayMarker: '#F87171',
+            hoverMarker: '#60A5FA',
+            yearLine: '#323949',
+            yearLineThick: '#64748B',
+            monthLine: '#232834',
+            dayLine: '#1D222D',
+            eventBar: '#94A3B8',
+            eventBarHover: '#F87171',
+            badgeBg: 'rgba(22, 25, 32, 0.94)',
+            badgeBorder: '#2E3545',
+            badgeText: '#F4F4F5',
+            hoverPillBg: '#F4F4F5',
+            hoverPillText: '#111318'
+        }
+    },
+
     COLORS: {
         background: '#FFFFFF',
-        text: '#212121',
-        textLight: '#757575',
-        textVeryLight: '#BDBDBD',
-
-        ruler: '#E0E0E0',
-        todayMarker: '#E53935',
-        hoverMarker: '#1E88E5',
-
-        yearLine: '#BDBDBD',
-        yearLineThick: '#757575',
-        monthLine: '#EEEEEE',
-        dayLine: '#F5F5F5',
-
-        eventBar: '#757575',
-        eventBarHover: '#1E88E5'
+        text: '#18181B',
+        textLight: '#52525B',
+        textVeryLight: '#71717A',
+        ruler: '#E4E0D8',
+        todayMarker: '#C83E37',
+        hoverMarker: '#2563EB',
+        yearLine: '#D4CFC4',
+        yearLineThick: '#78716C',
+        monthLine: '#ECE8DF',
+        dayLine: '#F3F0E8',
+        eventBar: '#71717A',
+        eventBarHover: '#C83E37',
+        badgeBg: 'rgba(255, 255, 255, 0.94)',
+        badgeBorder: '#E4E0D8',
+        badgeText: '#18181B',
+        hoverPillBg: '#18181B',
+        hoverPillText: '#FFFFFF'
     },
 
     LAYOUT: {

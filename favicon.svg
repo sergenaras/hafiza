@@ -1,7 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <title>Hafıza Cetveli - Zaman Çizgisi</title>
-  <rect x="5" y="42" width="90" height="16" fill="#4a90e2" rx="8"/>
-  <circle cx="28" cy="50" r="9" fill="white"/>
-  <circle cx="50" cy="50" r="9" fill="white"/>
-  <circle cx="72" cy="50" r="9" fill="#E53935"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>CetveldeNerede</title>
+  <rect width="64" height="64" rx="14" fill="#18181B"/>
+  <rect x="10" y="34" width="44" height="3" rx="1.5" fill="#F4F4F5" opacity="0.9"/>
+  <rect x="14" y="25" width="3" height="9" rx="1.5" fill="#A1A1AA"/>
+  <rect x="23" y="28" width="2.5" height="6" rx="1.25" fill="#A1A1AA"/>
+  <rect x="32" y="22" width="3" height="12" rx="1.5" fill="#F4F4F5"/>
+  <rect x="41" y="28" width="2.5" height="6" rx="1.25" fill="#A1A1AA"/>
+  <rect x="48" y="25" width="3" height="9" rx="1.5" fill="#A1A1AA"/>
+  <circle cx="33.5" cy="17" r="5" fill="#C83E37"/>
 </svg>
