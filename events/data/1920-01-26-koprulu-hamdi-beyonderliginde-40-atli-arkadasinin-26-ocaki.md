@@ -1,10 +1,10 @@
 ---
-title: "Köprülü Hamdi Beyönderliğinde 40 atlı arkadaşının 26 Ocak'ı..."
+title: "Köprülü Hamdi Beyönderliğinde 40 atlı arkadaşının 26 Ocak'ı 27 Ocak'a bağlayan gece Akbaş Cephaneliği…"
 date: 1920-01-26
 category: tarih
 ---
 
-Köprülü Hamdi Beyönderliğinde 40 atlı arkadaşının 26 Ocak'ı 27 Ocak'a bağlayan geceAkbaş Cephaneliği Baskını'nı düzenlemesi.
+Köprülü Hamdi Beyönderliğinde 40 atlı arkadaşının 26 Ocak'ı 27 Ocak'a bağlayan gece Akbaş Cephaneliği Baskını'nı düzenlemesi.
 
 ## Kaynaklar
 

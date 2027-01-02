@@ -1,12 +1,10 @@
 ---
-title: "Uluslararası rakamların kullanılmasıyla ilgili
-    yasa çıka..."
+title: "Uluslararası rakamların kullanılmasıyla ilgili yasa çıkartıldı"
 date: 1928-05-24
 category: tarih
 ---
 
-Uluslararası rakamların kullanılmasıyla ilgili
-    yasa çıkartıldı.
+Uluslararası rakamların kullanılmasıyla ilgili yasa çıkartıldı.
 
 ## Kaynaklar
 

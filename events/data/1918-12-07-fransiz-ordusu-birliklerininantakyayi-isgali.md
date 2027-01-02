@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininAntakya'yı işgali"
+title: "Fransız ordusu birliklerinin Antakya'yı işgali"
 date: 1918-12-07
 category: tarih
 ---
 
-Fransız ordusu birliklerininAntakya'yı işgali.
+Fransız ordusu birliklerinin Antakya'yı işgali.
 
 ## Kaynaklar
 

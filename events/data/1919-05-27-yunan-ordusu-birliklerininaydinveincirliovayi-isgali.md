@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininAydınveİncirliova'yı işgali"
+title: "Yunan ordusu birliklerinin Aydınveİncirliova'yı işgali"
 date: 1919-05-27
 category: tarih
 ---
 
-Yunan ordusu birliklerininAydınveİncirliova'yı işgali.
+Yunan ordusu birliklerinin Aydınveİncirliova'yı işgali.
 
 ## Kaynaklar
 

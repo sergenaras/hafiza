@@ -4,7 +4,7 @@ date: 1918-11-12
 category: tarih
 ---
 
-Bir Fransız tugayının İstanbul'a girişi. Ertesi günBritanya,FransaveYunanistansavaş gemilerinden oluşan bir filonun İstanbul önünde demirlemesi ve karaya ilave birliklerin çıkması.
+Bir Fransız tugayının İstanbul'a girişi. Ertesi gün Britanya,Fransave Yunanistansavaş gemilerinden oluşan bir filonun İstanbul önünde demirlemesi ve karaya ilave birliklerin çıkması.
 
 ## Kaynaklar
 

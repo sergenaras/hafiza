@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininTel AbyadveAkçakale'yi işgali"
+title: "İngiliz ordusu birliklerinin Tel Abyadve Akçakale'yi işgali"
 date: 1919-03-16
 category: tarih
 ---
 
-İngiliz ordusu birliklerininTel AbyadveAkçakale'yi işgali.
+İngiliz ordusu birliklerinin Tel Abyadve Akçakale'yi işgali.
 
 ## Kaynaklar
 

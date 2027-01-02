@@ -1,12 +1,10 @@
 ---
-title: "TBMM'si kuvvetleri, Sarıkamış'ı düşman istilâsından
-    kurt..."
+title: "TBMM'si kuvvetleri, Sarıkamış'ı düşman istilâsından kurtardı"
 date: 1920-09-29
 category: tarih
 ---
 
-TBMM'si kuvvetleri, Sarıkamış'ı düşman istilâsından
-    kurtardı.
+TBMM'si kuvvetleri, Sarıkamış'ı düşman istilâsından kurtardı.
 
 ## Kaynaklar
 

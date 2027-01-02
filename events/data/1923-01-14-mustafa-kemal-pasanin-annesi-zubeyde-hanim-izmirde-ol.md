@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa'nın
-    annesi Zübeyde Hanım, İzmir'de öl..."
+title: "Mustafa Kemal Paşa'nın annesi Zübeyde Hanım, İzmir'de öldü"
 date: 1923-01-14
 category: tarih
 ---
 
-Mustafa Kemal Paşa'nın
-    annesi Zübeyde Hanım, İzmir'de öldü.
+Mustafa Kemal Paşa'nın annesi Zübeyde Hanım, İzmir'de öldü.
 
 ## Kaynaklar
 

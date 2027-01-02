@@ -1,12 +1,10 @@
 ---
-title: "TBMM'si ile Rusya arasında "Moskova Antlaşması"
-    imzaland..."
+title: "TBMM'si ile Rusya arasında \"Moskova Antlaşması\" imzalandı"
 date: 1921-03-16
 category: tarih
 ---
 
-TBMM'si ile Rusya arasında "Moskova Antlaşması"
-    imzalandı.
+TBMM'si ile Rusya arasında "Moskova Antlaşması" imzalandı.
 
 ## Kaynaklar
 

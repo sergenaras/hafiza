@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerinin İngilizlerin yerini alarakMaraş..."
+title: "Fransız ordusu birliklerinin İngilizlerin yerini alarak Maraş'ı işgali"
 date: 1919-10-29
 category: tarih
 ---
 
-Fransız ordusu birliklerinin İngilizlerin yerini alarakMaraş'ı işgali.
+Fransız ordusu birliklerinin İngilizlerin yerini alarak Maraş'ı işgali.
 
 ## Kaynaklar
 

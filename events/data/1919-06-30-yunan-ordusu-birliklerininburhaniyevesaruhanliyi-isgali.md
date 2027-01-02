@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininBurhaniyeveSaruhanlı'yı işgali"
+title: "Yunan ordusu birliklerinin Burhaniyeve Saruhanlı'yı işgali"
 date: 1919-06-30
 category: tarih
 ---
 
-Yunan ordusu birliklerininBurhaniyeveSaruhanlı'yı işgali.
+Yunan ordusu birliklerinin Burhaniyeve Saruhanlı'yı işgali.
 
 ## Kaynaklar
 

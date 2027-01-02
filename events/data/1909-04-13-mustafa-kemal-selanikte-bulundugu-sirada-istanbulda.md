@@ -1,14 +1,10 @@
 ---
-title: "Mustafa Kemal,
-    Selanik'te bulunduğu sırada, İstanbul'da,..."
+title: "Mustafa Kemal, Selanik'te bulunduğu sırada, İstanbul'da, 31 Mart Olayı oldu"
 date: 1909-04-13
 category: tarih
 ---
 
-Mustafa Kemal,
-    Selanik'te bulunduğu sırada, İstanbul'da, 31 Mart Olayı oldu. Mahmut
-    Şevket Paşa komutasındaki Hareket Ordusu, Selanik'ten İstanbul'a
-    yürümeye başladı. Mustafa Kemal, bu ordunun kurmaybaşkanı idi.
+Mustafa Kemal, Selanik'te bulunduğu sırada, İstanbul'da, 31 Mart Olayı oldu. Mahmut Şevket Paşa komutasındaki Hareket Ordusu, Selanik'ten İstanbul'a yürümeye başladı. Mustafa Kemal, bu ordunun kurmaybaşkanı idi.
 
 ## Kaynaklar
 

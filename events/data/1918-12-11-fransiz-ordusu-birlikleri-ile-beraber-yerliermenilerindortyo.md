@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birlikleri ile beraber yerliErmenilerinDörtyo..."
+title: "Fransız ordusu birlikleri ile beraber yerli Ermenilerin Dörtyol'u işgali"
 date: 1918-12-11
 category: tarih
 ---
 
-Fransız ordusu birlikleri ile beraber yerliErmenilerinDörtyol'u işgali.
+Fransız ordusu birlikleri ile beraber yerli Ermenilerin Dörtyol'u işgali.
 
 ## Kaynaklar
 

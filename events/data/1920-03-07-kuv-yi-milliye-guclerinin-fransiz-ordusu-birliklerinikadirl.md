@@ -1,10 +1,10 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniKadirl..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Kadirli'yi terk etmek zorunda bırakmaları"
 date: 1920-03-07
 category: tarih
 ---
 
-Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniKadirli'yi terk etmek zorunda bırakmaları.
+Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Kadirli'yi terk etmek zorunda bırakmaları.
 
 ## Kaynaklar
 

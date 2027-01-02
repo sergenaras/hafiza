@@ -11,200 +11,175 @@ jobs:
       contents: write
       pull-requests: write
       issues: write
-    
+
     steps:
       - name: Check labels and skip if not supported
         id: check_labels
+        env:
+          LABELS_JSON: ${{ toJSON(github.event.issue.labels) }}
         run: |
-          LABELS_JSON='${{ toJSON(github.event.issue.labels) }}'
-          if echo "$LABELS_JSON" | grep -q '"name":"new-event"' || echo "$LABELS_JSON" | grep -q '"name":"upgrade-event"' || echo "$LABELS_JSON" | grep -q '"name":"delete-event"'; then
-            echo "continue=true" >> $GITHUB_OUTPUT
-          else
-            echo "continue=false" >> $GITHUB_OUTPUT
-          fi
-
-      - name: Exit if not supported label
-        if: steps.check_labels.outputs.continue == 'false'
-        run: |
-          echo "Bu issue desteklenmeyen etiket taşıyor. İşlem iptal ediliyor."
-          exit 0
+          python3 - <<'PY'
+          import json, os
+          labels = json.loads(os.environ.get('LABELS_JSON', '[]'))
+          names = {lbl.get('name') for lbl in labels if isinstance(lbl, dict)}
+          supported = {'new-event', 'upgrade-event', 'delete-event'}
+          ok = 'true' if (names & supported) else 'false'
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              f.write(f"continue={ok}\n")
+          PY
 
       - name: Checkout repository
+        if: steps.check_labels.outputs.continue == 'true'
         uses: actions/checkout@v4
 
       - name: Parse JSON data from issue body
+        if: steps.check_labels.outputs.continue == 'true'
         id: parse_json
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
         run: |
-          echo "=== ISSUE BODY START ==="
-          echo "$ISSUE_BODY"
-          echo "=== ISSUE BODY END ==="
-          
-          JSON_DATA=""
-          BASE64_DATA=""
-          OPERATION_TYPE=""
-          
-          # EVENT JSON verisi
-          if echo "$ISSUE_BODY" | grep -q 'EVENT_JSON_DATA_BASE64:'; then
-            echo "📦 EVENT JSON verisi bulundu"
-            # Kod bloğundan (```) base64 verisini çıkar
-            BASE64_DATA=$(echo "$ISSUE_BODY" | grep -oP 'EVENT_JSON_DATA_BASE64:\K[^\s`]+' | head -1)
-            
-            if [ -z "$BASE64_DATA" ]; then
-              echo "❌ Base64 verisi çıkarılamadı (EVENT)"
-              exit 1
-            fi
-            
-            if ! JSON_DATA=$(echo "$BASE64_DATA" | base64 -d 2>/dev/null); then
-              echo "❌ Base64 decode hatası"
-              exit 1
-            fi
-            
-            OPERATION_TYPE="event"
-          
-          # DELETE JSON verisi  
-          elif echo "$ISSUE_BODY" | grep -q 'DELETE_JSON_DATA_BASE64:'; then
-            echo "🗑️ DELETE JSON verisi bulundu"
-            # Kod bloğundan (```) base64 verisini çıkar
-            BASE64_DATA=$(echo "$ISSUE_BODY" | grep -oP 'DELETE_JSON_DATA_BASE64:\K[^\s`]+' | head -1)
+          python3 - <<'PY'
+          import base64, json, os, re, sys
+          from datetime import datetime
 
-            if [ -z "$BASE64_DATA" ]; then
-              echo "❌ Base64 verisi çıkarılamadı (DELETE)"
-              exit 1
-            fi
+          body = os.environ.get('ISSUE_BODY', '') or ''
+          op_type = 'unknown'
+          raw_b64 = None
 
-            if ! JSON_DATA=$(echo "$BASE64_DATA" | base64 -d 2>/dev/null); then
-              echo "❌ Base64 decode hatası"
-              exit 1
-            fi
-            
-            OPERATION_TYPE="delete"
-          
-          else
-            echo "❌ JSON verisi bulunamadı. Issue body'de 'EVENT_JSON_DATA_BASE64:' veya 'DELETE_JSON_DATA_BASE64:' anahtarı yok."
-            echo "OPERATION_TYPE=unknown" >> $GITHUB_OUTPUT
-            exit 0
-          fi
-          
-          echo "📄 JSON Data: $JSON_DATA"
-          
-          # jq ile parse et
-          TITLE=$(echo "$JSON_DATA" | jq -r '.title // ""')
-          DATE=$(echo "$JSON_DATA" | jq -r '.date // ""')
-          TIME=$(echo "$JSON_DATA" | jq -r '.time // ""')
-          CATEGORY=$(echo "$JSON_DATA" | jq -r '.category // ""')
-          DESCRIPTION=$(echo "$JSON_DATA" | jq -r '.description // ""')
-          SOURCES=$(echo "$JSON_DATA" | jq -r '.sources // ""')
-          TYPE=$(echo "$JSON_DATA" | jq -r '.type // ""')
-          ORIGINAL_FILENAME=$(echo "$JSON_DATA" | jq -r '.original_filename // ""')
-          FILENAME_TO_DELETE=$(echo "$JSON_DATA" | jq -r '.filename // ""')
-          
-          # Varsayılan değerler
-          TITLE="${TITLE:-Başlıksız Olay}"
-          DATE="${DATE:-$(date +%Y-%m-%d)}"
-          CATEGORY="${CATEGORY:-diğer}"
-          DESCRIPTION="${DESCRIPTION:-Açıklama eklenmedi}"
-          SOURCES="${SOURCES:-}"
-          
-          # Dosya adı oluştur
-          if [[ "$OPERATION_TYPE" == "event" ]]; then
-            if [[ "$TYPE" == "edit" && -n "$ORIGINAL_FILENAME" ]]; then
-              FILENAME="$ORIGINAL_FILENAME"
-              echo "📝 Düzenleme işlemi: $FILENAME"
-            else
-              SLUG=$(echo "$TITLE" | tr '[:upper:]' '[:lower:]' | \
-                     sed -e 's/ç/c/g' -e 's/ğ/g/g' -e 's/ı/i/g' \
-                         -e 's/ö/o/g' -e 's/ş/s/g' -e 's/ü/u/g' \
-                         -e 's/Ç/c/g' -e 's/Ğ/g/g' -e 's/I/i/g' \
-                         -e 's/İ/i/g' -e 's/Ö/o/g' -e 's/Ş/s/g' \
-                         -e 's/Ü/u/g' | \
-                     sed -e 's/[^a-z0-9]/-/g' -e 's/--*/-/g' -e 's/^-//' -e 's/-$//')
-              FILENAME="${DATE}-${SLUG}.md"
-              echo "🆕 Yeni olay: $FILENAME"
-            fi
-          elif [[ "$OPERATION_TYPE" == "delete" ]]; then
-            FILENAME="$FILENAME_TO_DELETE"
-            echo "🗑️ Silinecek dosya: $FILENAME"
-          fi
-          
-          # === DÜZELTME BAŞLANGICI: Güvenli multiline output ===
-          # GitHub Output'a yaz
-          echo "OPERATION_TYPE=$OPERATION_TYPE" >> $GITHUB_OUTPUT
-          echo "title=$TITLE" >> $GITHUB_OUTPUT
-          echo "date=$DATE" >> $GITHUB_OUTPUT
-          echo "time=$TIME" >> $GITHUB_OUTPUT
-          echo "category=$CATEGORY" >> $GITHUB_OUTPUT
-          
-          # $DESCRIPTION değişkeni çok satırlı olabileceği için
-          # bu 'grouping' yöntemi ( { ... } >> file ) kullanılmalıdır.
-          {
-            echo "description<<EOF"
-            echo "$DESCRIPTION"
-            echo "EOF"
-          } >> $GITHUB_OUTPUT
-          
-          # $SOURCES değişkeni de çok satırlı olabilir
-          {
-            echo "sources<<EOF"
-            echo "$SOURCES"
-            echo "EOF"
-          } >> $GITHUB_OUTPUT
-          
-          echo "filename=$FILENAME" >> $GITHUB_OUTPUT
-          echo "original_filename=$ORIGINAL_FILENAME" >> $GITHUB_OUTPUT
-          echo "type=$TYPE" >> $GITHUB_OUTPUT
-          # === DÜZELTME BİTİŞİ ===
-          
-          echo "=== PARSED VALUES ==="
-          echo "OPERATION_TYPE: $OPERATION_TYPE"
-          echo "TITLE: $TITLE"
-          echo "DATE: $DATE"
-          echo "CATEGORY: $CATEGORY"
-          echo "FILENAME: $FILENAME"
-          echo "TYPE: $TYPE"
-          echo "===================="
+          m_ev = re.search(r'EVENT_JSON_DATA_BASE64:([A-Za-z0-9+/=]+)', body)
+          m_del = re.search(r'DELETE_JSON_DATA_BASE64:([A-Za-z0-9+/=]+)', body)
+
+          if m_ev:
+              op_type = 'event'
+              raw_b64 = m_ev.group(1)
+          elif m_del:
+              op_type = 'delete'
+              raw_b64 = m_del.group(1)
+          else:
+              with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+                  f.write("OPERATION_TYPE=unknown\n")
+              sys.exit(0)
+
+          data = json.loads(base64.b64decode(raw_b64).decode('utf-8'))
+
+          title = str(data.get('title') or 'Başlıksız Olay').strip()
+          date_str = str(data.get('date') or datetime.utcnow().strftime('%Y-%m-%d')).strip()
+          time_str = str(data.get('time') or '').strip()
+          category = str(data.get('category') or 'diğer').strip()
+          description = str(data.get('description') or 'Açıklama eklenmedi').strip()
+          sources = str(data.get('sources') or '').strip()
+          ev_type = str(data.get('type') or '').strip()
+          orig_filename = str(data.get('original_filename') or '').strip()
+          del_filename = str(data.get('filename') or '').strip()
+
+          if not re.match(r'^\d{4}-\d{2}-\d{2}$', date_str):
+              raise ValueError(f"Geçersiz tarih formatı: {date_str}")
+
+          tr_map = str.maketrans("çğıöşüÇĞIİÖŞÜ", "cgiosucgiios")
+          filename_re = re.compile(r'^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md$')
+
+          if op_type == 'event':
+              if ev_type == 'edit' and orig_filename:
+                  filename = orig_filename
+              else:
+                  slug = re.sub(r'[^a-z0-9]+', '-', title.translate(tr_map).lower()).strip('-')[:60] or 'olay'
+                  filename = f"{date_str}-{slug}.md"
+          else:
+              filename = del_filename
+
+          if not filename_re.match(filename):
+              raise ValueError(f"Geçersiz veya güvensiz dosya adı: {filename}")
+
+          def write_out(fh, key, val):
+              if '\n' in val or '\r' in val:
+                  delim = 'EOF_MULTILINE_9F3A'
+                  fh.write(f"{key}<<{delim}\n{val}\n{delim}\n")
+              else:
+                  fh.write(f"{key}={val}\n")
+
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              write_out(f, 'OPERATION_TYPE', op_type)
+              write_out(f, 'title', title)
+              write_out(f, 'date', date_str)
+              write_out(f, 'time', time_str)
+              write_out(f, 'category', category)
+              write_out(f, 'description', description)
+              write_out(f, 'sources', sources)
+              write_out(f, 'filename', filename)
+              write_out(f, 'original_filename', orig_filename)
+              write_out(f, 'type', ev_type)
+          PY
 
       - name: Create or update event file
-        if: steps.parse_json.outputs.OPERATION_TYPE == 'event'
+        if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'event'
+        env:
+          EV_TITLE: ${{ steps.parse_json.outputs.title }}
+          EV_DATE: ${{ steps.parse_json.outputs.date }}
+          EV_TIME: ${{ steps.parse_json.outputs.time }}
+          EV_CATEGORY: ${{ steps.parse_json.outputs.category }}
+          EV_DESCRIPTION: ${{ steps.parse_json.outputs.description }}
+          EV_SOURCES: ${{ steps.parse_json.outputs.sources }}
+          EV_FILENAME: ${{ steps.parse_json.outputs.filename }}
         run: |
-          mkdir -p events/data
-          
-          echo "Dosya işleniyor: events/data/${{ steps.parse_json.outputs.filename }}"
-          
-          cat > "events/data/${{ steps.parse_json.outputs.filename }}" << MDEOF
-          ---
-          title: "${{ steps.parse_json.outputs.title }}"
-          date: "${{ steps.parse_json.outputs.date }}"
-          time: "${{ steps.parse_json.outputs.time }}"
-          category: "${{ steps.parse_json.outputs.category }}"
-          ---
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
 
-          ${{ steps.parse_json.outputs.description }}
+          filename = os.environ['EV_FILENAME']
+          if not re.match(r'^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md$', filename):
+              raise ValueError(f"Geçersiz dosya adı: {filename}")
 
-          ## Kaynaklar
-          ${{ steps.parse_json.outputs.sources }}
-          MDEOF
-          
-          echo "✅ Dosya oluşturuldu/güncellendi: events/data/${{ steps.parse_json.outputs.filename }}"
-          echo "--- DOSYA İÇERİĞİ ---"
-          cat "events/data/${{ steps.parse_json.outputs.filename }}"
-          echo "--- SON ---"
+          target = (Path('events/data') / filename).resolve()
+          base = Path('events/data').resolve()
+          if target.parent != base:
+              raise ValueError("Path traversal engellendi")
+
+          target.parent.mkdir(parents=True, exist_ok=True)
+          yaml_lines = [
+              "---",
+              f"title: {json.dumps(os.environ['EV_TITLE'], ensure_ascii=False)}",
+              f"date: {json.dumps(os.environ['EV_DATE'], ensure_ascii=False)}",
+              f"time: {json.dumps(os.environ.get('EV_TIME', ''), ensure_ascii=False)}",
+              f"category: {json.dumps(os.environ['EV_CATEGORY'], ensure_ascii=False)}",
+              "---",
+              "",
+              os.environ['EV_DESCRIPTION'].strip(),
+              "",
+              "## Kaynaklar",
+              os.environ.get('EV_SOURCES', '').strip(),
+              ""
+          ]
+          target.write_text("\n".join(yaml_lines), encoding='utf-8')
+          print(f"✅ Dosya yazıldı: {target}")
+          PY
 
       - name: Delete event file
-        if: steps.parse_json.outputs.OPERATION_TYPE == 'delete'
+        if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'delete'
+        env:
+          EV_FILENAME: ${{ steps.parse_json.outputs.filename }}
         run: |
-          echo "Silinecek dosya: events/data/${{ steps.parse_json.outputs.filename }}"
-          
-          if [ -f "events/data/${{ steps.parse_json.outputs.filename }}" ]; then
-            rm "events/data/${{ steps.parse_json.outputs.filename }}"
-            echo "✅ Dosya silindi: events/data/${{ steps.parse_json.outputs.filename }}"
-          else
-            echo "❌ Uyarı: Dosya bulunamadı: events/data/${{ steps.parse_json.outputs.filename }}. Belki zaten silinmiştir."
-          fi
+          python3 - <<'PY'
+          import os, re
+          from pathlib import Path
+
+          filename = os.environ['EV_FILENAME']
+          if not re.match(r'^\d{4}-\d{2}-\d{2}-[a-z0-9-]+\.md$', filename):
+              raise ValueError(f"Geçersiz dosya adı: {filename}")
+
+          target = (Path('events/data') / filename).resolve()
+          base = Path('events/data').resolve()
+          if target.parent != base:
+              raise ValueError("Path traversal engellendi")
+
+          if target.is_file():
+              target.unlink()
+              print(f"✅ Dosya silindi: {target}")
+          else:
+              print(f"⚠️ Dosya bulunamadı: {target}")
+          PY
 
       - name: Create Pull Request for Edit Event
-        if: steps.parse_json.outputs.OPERATION_TYPE == 'event' && steps.parse_json.outputs.type == 'edit'
+        if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'event' && steps.parse_json.outputs.type == 'edit'
         uses: peter-evans/create-pull-request@v5
         with:
           commit-message: "📝 Olay güncelle: ${{ steps.parse_json.outputs.title }}"
@@ -213,23 +188,21 @@ jobs:
           title: "📝 Olay Güncelleme: ${{ steps.parse_json.outputs.title }}"
           body: |
             ## 📅 Olay Güncellendi
-            
+
             **Issue:** #${{ github.event.issue.number }}
             **Dosya:** `${{ steps.parse_json.outputs.filename }}`
             **Tarih:** ${{ steps.parse_json.outputs.date }}
             **Kategori:** ${{ steps.parse_json.outputs.category }}
-            
+
             ---
             Bu PR, issue #${{ github.event.issue.number }} (kapatıldığı için) tarafından otomatik olarak oluşturuldu.
-            
-            **Lütfen "Merge pull request" butonuna basarak onaylayın.**
           labels: |
             event
             automated
             update
 
       - name: Create Pull Request for New Event
-        if: steps.parse_json.outputs.OPERATION_TYPE == 'event' && steps.parse_json.outputs.type != 'edit'
+        if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'event' && steps.parse_json.outputs.type != 'edit'
         uses: peter-evans/create-pull-request@v5
         with:
           commit-message: "✨ Yeni olay ekle: ${{ steps.parse_json.outputs.title }}"
@@ -238,23 +211,21 @@ jobs:
           title: "✨ Yeni Olay: ${{ steps.parse_json.outputs.title }}"
           body: |
             ## 📅 Olay Eklendi
-            
+
             **Issue:** #${{ github.event.issue.number }}
             **Dosya:** `${{ steps.parse_json.outputs.filename }}`
             **Tarih:** ${{ steps.parse_json.outputs.date }}
             **Kategori:** ${{ steps.parse_json.outputs.category }}
-            
+
             ---
             Bu PR, issue #${{ github.event.issue.number }} (kapatıldığı için) tarafından otomatik olarak oluşturuldu.
-            
-            **Lütfen "Merge pull request" butonuna basarak onaylayın.**
           labels: |
             event
             automated
             new
 
       - name: Create Pull Request for Delete
-        if: steps.parse_json.outputs.OPERATION_TYPE == 'delete'
+        if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'delete'
         uses: peter-evans/create-pull-request@v5
         with:
           commit-message: "🗑️ Olay sil: ${{ steps.parse_json.outputs.filename }}"
@@ -263,42 +234,40 @@ jobs:
           title: "🗑️ Olay Sil: ${{ steps.parse_json.outputs.filename }}"
           body: |
             ## ⛔ Olay Silme İsteği
-            
+
             **Issue:** #${{ github.event.issue.number }}
             **Silinen Dosya:** `${{ steps.parse_json.outputs.filename }}`
-            
+
             ---
             ⚠️ **DİKKAT:** Bu işlem geri alınamaz!
-            
-            Bu PR, issue #${{ github.event.issue.number }} (kapatıldığı için) tarafından otomatik olarak oluşturuldu.
-            
-            **Lütfen "Merge pull request" butonuna basarak silme işlemini onaylayın.**
           labels: |
             event
             deletion
             automated
 
       - name: Comment on issue
+        if: steps.check_labels.outputs.continue == 'true' && (steps.parse_json.outputs.OPERATION_TYPE == 'event' || steps.parse_json.outputs.OPERATION_TYPE == 'delete')
         uses: actions/github-script@v7
+        env:
+          OP_TYPE: ${{ steps.parse_json.outputs.OPERATION_TYPE }}
+          EV_TYPE: ${{ steps.parse_json.outputs.type }}
+          EV_FILENAME: ${{ steps.parse_json.outputs.filename }}
         with:
           script: |
-            const operationType = '${{ steps.parse_json.outputs.OPERATION_TYPE }}';
-            const eventType = '${{ steps.parse_json.outputs.type }}';
-            
-            let prNumber;
+            const operationType = process.env.OP_TYPE;
+            const eventType = process.env.EV_TYPE;
+            const filename = process.env.EV_FILENAME;
+
             let message;
-            
             if (operationType === 'event') {
-              if (eventType === 'edit') {
-                message = `✅ Issue kapatıldı. Olay güncelleme için Pull Request oluşturuldu!\n\n📁 **Dosya:** \`${{ steps.parse_json.outputs.filename }}\``;
-              } else {
-                message = `✅ Issue kapatıldı. Yeni olay için Pull Request oluşturuldu!\n\n📁 **Dosya:** \`${{ steps.parse_json.outputs.filename }}\``;
-              }
+              message = eventType === 'edit'
+                ? `✅ Issue kapatıldı. Olay güncelleme için Pull Request oluşturuldu!\n\n📁 **Dosya:** \`${filename}\``
+                : `✅ Issue kapatıldı. Yeni olay için Pull Request oluşturuldu!\n\n📁 **Dosya:** \`${filename}\``;
             } else {
-              message = `✅ Issue kapatıldı. Silme işlemi için Pull Request oluşturuldu!\n\n🗑️ **Silinen Dosya:** \`${{ steps.parse_json.outputs.filename }}\``;
+              message = `✅ Issue kapatıldı. Silme işlemi için Pull Request oluşturuldu!\n\n🗑️ **Silinen Dosya:** \`${filename}\``;
             }
 
-            github.rest.issues.createComment({
+            await github.rest.issues.createComment({
               issue_number: context.issue.number,
               owner: context.repo.owner,
               repo: context.repo.repo,

@@ -1,10 +1,10 @@
 ---
-title: "Osmanlı padişahıVI"
+title: "Osmanlı padişahı VI"
 date: 1922-11-17
 category: tarih
 ---
 
-Osmanlı padişahıVI. Mehmed Vahideddin'in İstanbul'dan ayrılması.
+Osmanlı padişahı VI. Mehmed Vahideddin'in İstanbul'dan ayrılması.
 
 ## Kaynaklar
 

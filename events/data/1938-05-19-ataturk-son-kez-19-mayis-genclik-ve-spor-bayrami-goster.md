@@ -1,13 +1,10 @@
 ---
-title: "Atatürk, son kez 19 Mayıs Gençlik ve Spor
-    Bayramı göster..."
+title: "Atatürk, son kez 19 Mayıs Gençlik ve Spor Bayramı gösterilerini izledi"
 date: 1938-05-19
 category: tarih
 ---
 
-Atatürk, son kez 19 Mayıs Gençlik ve Spor
-    Bayramı gösterilerini izledi. Rahatsız olmasına karşın Hatay sorunuyla
-    ilgili güney gezisine çıktı.
+Atatürk, son kez 19 Mayıs Gençlik ve Spor Bayramı gösterilerini izledi. Rahatsız olmasına karşın Hatay sorunuyla ilgili güney gezisine çıktı.
 
 ## Kaynaklar
 

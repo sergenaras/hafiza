@@ -1,12 +1,10 @@
 ---
-title: "Cumhurbaşkanı
-    Gazi Mustafa Kemal'in emriyle Türk Dil Kur..."
+title: "Cumhurbaşkanı Gazi Mustafa Kemal'in emriyle Türk Dil Kurumu kuruldu"
 date: 1932-07-12
 category: tarih
 ---
 
-Cumhurbaşkanı
-    Gazi Mustafa Kemal'in emriyle Türk Dil Kurumu kuruldu.
+Cumhurbaşkanı Gazi Mustafa Kemal'in emriyle Türk Dil Kurumu kuruldu.
 
 ## Kaynaklar
 

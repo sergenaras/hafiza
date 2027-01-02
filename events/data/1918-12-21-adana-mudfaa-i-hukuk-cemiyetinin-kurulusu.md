@@ -1,5 +1,5 @@
 ---
-title: ""Adana Müdâfaa-i Hukuk Cemiyeti"nin kuruluşu"
+title: "\"Adana Müdâfaa-i Hukuk Cemiyeti\"nin kuruluşu"
 date: 1918-12-21
 category: tarih
 ---

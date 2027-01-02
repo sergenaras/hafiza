@@ -1,5 +1,5 @@
 ---
-title: "Damat Ferit Paşa'nın İzmir'in işgali nedeniyle dağıtılmış ol..."
+title: "Damat Ferit Paşa'nın İzmir'in işgali nedeniyle dağıtılmış olan kabinenin yerine ilk sadaretinin ikinci…"
 date: 1919-05-19
 category: tarih
 ---

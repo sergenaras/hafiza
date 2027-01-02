@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininYatağanveÇine'yi işgali"
+title: "İtalyan birliklerinin Yatağanve Çine'yi işgali"
 date: 1919-06-05
 category: tarih
 ---
 
-İtalyan birliklerininYatağanveÇine'yi işgali.
+İtalyan birliklerinin Yatağanve Çine'yi işgali.
 
 ## Kaynaklar
 

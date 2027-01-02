@@ -1,12 +1,10 @@
 ---
-title: "Çanakkale'deki yönetimin TBMM'si Hükümeti'ne
-    geçmesi"
+title: "Çanakkale'deki yönetimin TBMM'si Hükümeti'ne geçmesi"
 date: 1922-11-26
 category: tarih
 ---
 
-Çanakkale'deki yönetimin TBMM'si Hükümeti'ne
-    geçmesi.
+Çanakkale'deki yönetimin TBMM'si Hükümeti'ne geçmesi.
 
 ## Kaynaklar
 

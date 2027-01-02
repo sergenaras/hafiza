@@ -1,5 +1,5 @@
 ---
-title: "Mudanya Mütarekesi'nin imzalanması ile savaşın fiilen sona e..."
+title: "Mudanya Mütarekesi'nin imzalanması ile savaşın fiilen sona erişi"
 date: 1922-10-11
 category: tarih
 ---

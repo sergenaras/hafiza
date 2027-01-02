@@ -1,10 +1,10 @@
 ---
-title: "SonMüttefikbirliklerinin İstanbul'dan ayrılması"
+title: "Son Müttefikbirliklerinin İstanbul'dan ayrılması"
 date: 1923-09-23
 category: tarih
 ---
 
-SonMüttefikbirliklerinin İstanbul'dan ayrılması.
+Son Müttefikbirliklerinin İstanbul'dan ayrılması.
 
 ## Kaynaklar
 

@@ -1,12 +1,10 @@
 ---
-title: "Fransızların çekilmesiyle Türk Ordusu'nun Adana'ya
-    giriş..."
+title: "Fransızların çekilmesiyle Türk Ordusu'nun Adana'ya girişi"
 date: 1922-01-05
 category: tarih
 ---
 
-Fransızların çekilmesiyle Türk Ordusu'nun Adana'ya
-    girişi.
+Fransızların çekilmesiyle Türk Ordusu'nun Adana'ya girişi.
 
 ## Kaynaklar
 

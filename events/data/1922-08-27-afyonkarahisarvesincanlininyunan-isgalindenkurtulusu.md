@@ -1,10 +1,10 @@
 ---
-title: "AfyonkarahisarveSincanlı'nınYunan işgalindenkurtuluşu"
+title: "Afyonkarahisarve Sincanlı'nın Yunan işgalindenkurtuluşu"
 date: 1922-08-27
 category: tarih
 ---
 
-AfyonkarahisarveSincanlı'nınYunan işgalindenkurtuluşu.
+Afyonkarahisarve Sincanlı'nın Yunan işgalindenkurtuluşu.
 
 ## Kaynaklar
 

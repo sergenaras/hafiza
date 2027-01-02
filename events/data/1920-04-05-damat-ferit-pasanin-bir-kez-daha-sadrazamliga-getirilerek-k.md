@@ -1,5 +1,5 @@
 ---
-title: "Damat Ferit Paşa'nın bir kez daha sadrazamlığa getirilerek k..."
+title: "Damat Ferit Paşa'nın bir kez daha sadrazamlığa getirilerek kabinesini kurması"
 date: 1920-04-05
 category: tarih
 ---

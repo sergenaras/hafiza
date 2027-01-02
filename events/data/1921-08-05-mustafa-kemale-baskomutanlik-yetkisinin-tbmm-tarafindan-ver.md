@@ -1,5 +1,5 @@
 ---
-title: "Mustafa Kemal'e başkomutanlık yetkisinin TBMM tarafından ver..."
+title: "Mustafa Kemal'e başkomutanlık yetkisinin TBMM tarafından verilmesi"
 date: 1921-08-05
 category: tarih
 ---

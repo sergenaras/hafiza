@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininMilas'ı işgali"
+title: "İtalyan birliklerinin Milas'ı işgali"
 date: 1919-06-02
 category: tarih
 ---
 
-İtalyan birliklerininMilas'ı işgali.
+İtalyan birliklerinin Milas'ı işgali.
 
 ## Kaynaklar
 

@@ -1,12 +1,10 @@
 ---
-title: "Gazi Mustafa Kemal Paşa, ikinci kez Cumhurbaşkanı
-    seçild..."
+title: "Gazi Mustafa Kemal Paşa, ikinci kez Cumhurbaşkanı seçildi"
 date: 1927-01-01
 category: tarih
 ---
 
-Gazi Mustafa Kemal Paşa, ikinci kez Cumhurbaşkanı
-    seçildi.
+Gazi Mustafa Kemal Paşa, ikinci kez Cumhurbaşkanı seçildi.
 
 ## Kaynaklar
 

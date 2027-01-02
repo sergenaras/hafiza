@@ -1,5 +1,5 @@
 ---
-title: "Balıkesir,Balya,Gönen,Savaştepe,Kepsut,Söke,İnegöl,Yenişehir..."
+title: "Balıkesir,Balya,Gönen,Savaştepe,Kepsut,Söke,İnegöl,Yenişehir,Akhisar,Ahmetli,Gölmarmara'nın Yunan…"
 date: 1922-09-06
 category: tarih
 ---

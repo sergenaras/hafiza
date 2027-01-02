@@ -1,10 +1,10 @@
 ---
-title: "Fransız donanmasının ikigambotununZonguldakveKaradeniz Ereğl..."
+title: "Fransız donanmasının ikigambotunun Zonguldakve Karadeniz Ereğlisi'ne asker çıkarması"
 date: 1919-03-08
 category: tarih
 ---
 
-Fransız donanmasının ikigambotununZonguldakveKaradeniz Ereğlisi'ne asker çıkarması.
+Fransız donanmasının ikigambotunun Zonguldakve Karadeniz Ereğlisi'ne asker çıkarması.
 
 ## Kaynaklar
 

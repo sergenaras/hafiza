@@ -1,12 +1,10 @@
 ---
-title: "Hatay Millet Meclisi toplandı; Tayfun Sökmen'i
-    Devlet Ba..."
+title: "Hatay Millet Meclisi toplandı; Tayfun Sökmen'i Devlet Başkanı seçti"
 date: 1938-09-02
 category: tarih
 ---
 
-Hatay Millet Meclisi toplandı; Tayfun Sökmen'i
-    Devlet Başkanı seçti.
+Hatay Millet Meclisi toplandı; Tayfun Sökmen'i Devlet Başkanı seçti.
 
 ## Kaynaklar
 

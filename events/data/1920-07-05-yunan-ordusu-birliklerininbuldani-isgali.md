@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininBuldan'ı işgali"
+title: "Yunan ordusu birliklerinin Buldan'ı işgali"
 date: 1920-07-05
 category: tarih
 ---
 
-Yunan ordusu birliklerininBuldan'ı işgali.
+Yunan ordusu birliklerinin Buldan'ı işgali.
 
 ## Kaynaklar
 

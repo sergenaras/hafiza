@@ -1,10 +1,10 @@
 ---
-title: "Hilafet Ordusu hareketininBolu'ya yayılması"
+title: "Hilafet Ordusu hareketinin Bolu'ya yayılması"
 date: 1920-04-18
 category: tarih
 ---
 
-Hilafet Ordusu hareketininBolu'ya yayılması
+Hilafet Ordusu hareketinin Bolu'ya yayılması
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininBurdur'u işgali"
+title: "İtalyan birliklerinin Burdur'u işgali"
 date: 1919-06-28
 category: tarih
 ---
 
-İtalyan birliklerininBurdur'u işgali.
+İtalyan birliklerinin Burdur'u işgali.
 
 ## Kaynaklar
 

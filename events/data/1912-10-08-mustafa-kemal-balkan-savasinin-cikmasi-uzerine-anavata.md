@@ -1,13 +1,10 @@
 ---
-title: "Mustafa Kemal, Balkan Savaşı'nın çıkması üzerine
-    anavata..."
+title: "Mustafa Kemal, Balkan Savaşı'nın çıkması üzerine anavatana dönerek, Bolayır'da kurulan kolordunun…"
 date: 1912-10-08
 category: tarih
 ---
 
-Mustafa Kemal, Balkan Savaşı'nın çıkması üzerine
-    anavatana dönerek, Bolayır'da kurulan kolordunun harekât şubesi
-    müdürlğüne getirildi.
+Mustafa Kemal, Balkan Savaşı'nın çıkması üzerine anavatana dönerek, Bolayır'da kurulan kolordunun harekât şubesi müdürlğüne getirildi.
 
 ## Kaynaklar
 

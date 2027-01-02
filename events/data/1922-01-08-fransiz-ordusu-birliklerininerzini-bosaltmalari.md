@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininErzin'i boşaltmaları"
+title: "Fransız ordusu birliklerinin Erzin'i boşaltmaları"
 date: 1922-01-08
 category: tarih
 ---
 
-Fransız ordusu birliklerininErzin'i boşaltmaları.
+Fransız ordusu birliklerinin Erzin'i boşaltmaları.
 
 ## Kaynaklar
 

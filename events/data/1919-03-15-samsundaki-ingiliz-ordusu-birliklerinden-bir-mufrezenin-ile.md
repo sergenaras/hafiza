@@ -1,10 +1,10 @@
 ---
-title: "Samsun'daki İngiliz ordusu birliklerinden bir müfrezenin ile..."
+title: "Samsun'daki İngiliz ordusu birliklerinden bir müfrezenin ilerleyerek Merzifon'u işgali"
 date: 1919-03-15
 category: tarih
 ---
 
-Samsun'daki İngiliz ordusu birliklerinden bir müfrezenin ilerleyerekMerzifon'u işgali.
+Samsun'daki İngiliz ordusu birliklerinden bir müfrezenin ilerleyerek Merzifon'u işgali.
 
 ## Kaynaklar
 

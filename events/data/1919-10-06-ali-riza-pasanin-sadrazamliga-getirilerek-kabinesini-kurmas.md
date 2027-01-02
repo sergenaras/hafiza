@@ -1,5 +1,5 @@
 ---
-title: "Ali Rıza Paşa'nın sadrazamlığa getirilerek kabinesini kurmas..."
+title: "Ali Rıza Paşa'nın sadrazamlığa getirilerek kabinesini kurması"
 date: 1919-10-06
 category: tarih
 ---

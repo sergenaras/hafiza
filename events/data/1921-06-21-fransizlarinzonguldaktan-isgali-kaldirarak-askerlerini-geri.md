@@ -1,10 +1,10 @@
 ---
-title: "FransızlarınZonguldak'tan işgali kaldırarak askerlerini geri..."
+title: "Fransızların Zonguldak'tan işgali kaldırarak askerlerini geri çekmeleri"
 date: 1921-06-21
 category: tarih
 ---
 
-FransızlarınZonguldak'tan işgali kaldırarak askerlerini geri çekmeleri
+Fransızların Zonguldak'tan işgali kaldırarak askerlerini geri çekmeleri
 
 ## Kaynaklar
 

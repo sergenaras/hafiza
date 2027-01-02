@@ -4,8 +4,7 @@ date: 1923-01-20
 category: tarih
 ---
 
-Mustafa Kemal Paşa, Lâtife Hanım'la evlendi.
-    5 Ağustos 1925 günü boşanarak ayrıldılar.
+Mustafa Kemal Paşa, Lâtife Hanım'la evlendi. 5 Ağustos 1925 günü boşanarak ayrıldılar.
 
 ## Kaynaklar
 

@@ -2,14 +2,487 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <title>Hafıza Cetveli</title>
-    
-    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+    <title>CetveldeNerede — Tarih ve Olay Zaman Çizelgesi</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.4/dist/purify.min.js"></script>
 
     <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+            overflow: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        .header {
+            min-height: 60px;
+            background: white;
+            border-bottom: 1px solid #e0e0e0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 24px;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .logo {
+            font-size: 20px;
+            font-weight: 600;
+            color: #111;
+            white-space: nowrap;
+        }
+
+        .header-controls {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .main-content {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: 1fr auto;
+            gap: 16px;
+            padding: 16px;
+            overflow: hidden;
+            min-height: 0;
+        }
+
+        .panel {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            min-height: 0;
+        }
+
+        .panel-header {
+            padding: 12px 16px;
+            border-bottom: 1px solid #e0e0e0;
+            font-weight: 600;
+            color: #111;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .panel-header-title-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .event-count-badge {
+            font-size: 12px;
+            font-weight: 500;
+            color: #4a90e2;
+            background: #e3f2fd;
+            padding: 2px 8px;
+            border-radius: 12px;
+        }
+
+        .details-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .panel-header-btn {
+            font-size: 12px;
+            font-weight: 500;
+            color: #4a90e2;
+            background: #f0f7ff;
+            border: 1px solid #d0e4fc;
+            border-radius: 4px;
+            padding: 4px 10px;
+            cursor: pointer;
+            display: none;
+        }
+
+        .panel-header-btn:hover {
+            background: #e3f2fd;
+        }
+
+        .panel-body {
+            padding: 16px;
+            overflow-y: auto;
+            flex: 1;
+            min-height: 0;
+        }
+
+        .panel-details {
+            grid-column: 1 / 2;
+            grid-row: 1 / 2;
+        }
+
+        .panel-list {
+            grid-column: 2 / 3;
+            grid-row: 1 / 2;
+        }
+
+        .list-toolbar {
+            padding: 10px 16px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            background: #fafafa;
+        }
+
+        .search-wrapper {
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 7px 30px 7px 10px;
+            border: 1px solid #d4d4d4;
+            border-radius: 6px;
+            font-size: 13px;
+            background: white;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: #4a90e2;
+        }
+
+        .search-clear-btn {
+            position: absolute;
+            right: 8px;
+            background: none;
+            border: none;
+            color: #888;
+            font-size: 16px;
+            cursor: pointer;
+            display: none;
+            line-height: 1;
+            padding: 2px 4px;
+        }
+
+        .search-clear-btn:hover {
+            color: #333;
+        }
+
+        .filter-controls {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        #sortOrderFilter,
+        #categoryFilter {
+            flex: 1;
+            min-width: 110px;
+            font-size: 13px;
+            padding: 5px 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            background: white;
+        }
+
+        .event-list {
+            list-style: none;
+        }
+
+        .event-list-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 10px 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            border-bottom: 1px solid #f2f2f2;
+        }
+
+        .event-list-item:not(.selected):hover {
+            background-color: #f9f9f9;
+        }
+
+        .event-list-item.selected {
+            background-color: #e3f2fd;
+        }
+
+        .event-list-item-content {
+            flex: 1;
+            min-width: 0;
+            transition: background-color 0.2s;
+        }
+
+        .event-list-item-actions {
+            display: none;
+            gap: 4px;
+            flex-shrink: 0;
+        }
+
+        .event-list-item:hover .event-list-item-actions,
+        .event-list-item:focus-within .event-list-item-actions,
+        .event-list-item.selected .event-list-item-actions {
+            display: flex;
+        }
+
+        .event-action-btn {
+            font-size: 11px;
+            padding: 4px 8px;
+            border-radius: 4px;
+            text-decoration: none;
+            color: white;
+            cursor: pointer;
+            border: none;
+            white-space: nowrap;
+        }
+
+        .btn-edit {
+            background-color: #4a90e2;
+        }
+        .btn-edit:hover {
+            background-color: #357abd;
+        }
+
+        .btn-delete {
+            background-color: #d9534f;
+        }
+        .btn-delete:hover {
+            background-color: #c9302c;
+        }
+
+        .event-list-item-title {
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 1.35;
+            overflow-wrap: break-word;
+        }
+
+        .event-list-item-date {
+            font-size: 12px;
+            color: #666;
+            margin-top: 3px;
+        }
+
+        .panel-timeline {
+            grid-column: 1 / 3;
+            grid-row: 2 / 3;
+            height: 290px;
+            position: relative;
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .timeline-zoom-controls {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            z-index: 10;
+        }
+
+        .zoom-btn {
+            width: 34px;
+            height: 34px;
+            font-size: 20px;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.92);
+            border: 1px solid #ddd;
+            border-radius: 50%;
+            cursor: pointer;
+            color: #333;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            touch-action: manipulation;
+        }
+
+        .zoom-btn:hover:not(:disabled) {
+            background: white;
+            border-color: #4a90e2;
+        }
+
+        .zoom-btn:disabled {
+            opacity: 0.4;
+            cursor: not-allowed;
+        }
+
+        #timelineCanvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            cursor: grab;
+        }
+
+        #timelineCanvas.grabbing {
+            cursor: grabbing;
+        }
+
+        #details-content .placeholder {
+            color: #888;
+            font-style: italic;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        #details-content h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            line-height: 1.3;
+            overflow-wrap: anywhere;
+        }
+
+        .details-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+
+        .details-date {
+            font-size: 14px;
+            color: #555;
+            white-space: nowrap;
+        }
+
+        .details-category {
+            font-size: 13px;
+            color: #1565c0;
+            font-weight: 500;
+            background-color: #e3f2fd;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+
+        #details-content .description,
+        #details-content .sources {
+            font-size: 15px;
+            line-height: 1.65;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        #details-content .sources a {
+            color: #1565c0;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        #details-content .sources h2 {
+            font-size: 17px;
+            margin-top: 24px;
+            margin-bottom: 10px;
+            border-top: 1px solid #eee;
+            padding-top: 16px;
+        }
+
+        #details-content .description h2 {
+            font-size: 18px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        #details-content .description hr {
+            border: 0;
+            border-top: 1px solid #eee;
+            margin: 20px 0;
+        }
+
+        #details-content .description p {
+            margin-bottom: 1em;
+        }
+
+        #details-content .description p:last-child {
+            margin-bottom: 0;
+        }
+
+        .date-input {
+            padding: 7px 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        .btn {
+            padding: 8px 14px;
+            background: #f5f5ff;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 13px;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #333;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: #e5e5e5;
+        }
+
+        .btn-primary {
+            background: #4a90e2;
+            color: white;
+            border-color: #4a90e2;
+        }
+
+        .btn-primary:hover {
+            background: #357abd;
+        }
+
+        .btn-secondary {
+            background: #f5f5f5;
+            color: #333;
+            border: 1px solid #ddd;
+        }
+
+        .btn-secondary:hover {
+            background: #e5e5e5;
+        }
+
+        #langSwitcher {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background: #f5f5ff;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 8px 12px;
+            font-size: 13px;
+            cursor: pointer;
+            color: #333;
+        }
+
+        #langSwitcher:hover {
+            background-color: #e5e5e5;
+        }
+
         /* Modal Styles */
         .modal {
             display: none;
@@ -20,26 +493,30 @@
             width: 100%;
             height: 100%;
             background-color: rgba(0,0,0,0.5);
+            padding: 16px;
         }
 
         .modal-content {
             background-color: #fefefe;
-            margin: 5% auto;
+            margin: 3% auto;
             padding: 0;
             border-radius: 8px;
-            width: 90%;
+            width: 100%;
             max-width: 600px;
-            max-height: 80vh;
-            overflow-y: auto;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            max-height: 88vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.18);
         }
 
         .modal-header {
             padding: 16px 20px;
             border-bottom: 1px solid #e0e0e0;
             display: flex;
-            justify-content: between;
+            justify-content: space-between;
             align-items: center;
+            flex-shrink: 0;
         }
 
         .modal-header h2 {
@@ -49,26 +526,31 @@
         }
 
         .close {
-            color: #aaa;
+            color: #777;
             font-size: 24px;
             font-weight: bold;
             cursor: pointer;
             background: none;
             border: none;
             padding: 0;
-            width: 30px;
-            height: 30px;
+            width: 32px;
+            height: 32px;
             display: flex;
             align-items: center;
             justify-content: center;
+            border-radius: 4px;
         }
 
         .close:hover {
             color: #000;
+            background: #f0f0f0;
         }
 
         .modal-body {
-            padding: 20px;
+            padding: 20px 20px 0 20px;
+            overflow-y: auto;
+            flex: 1;
+            min-height: 0;
         }
 
         .form-group {
@@ -99,436 +581,167 @@
         }
 
         .form-actions {
+            position: sticky;
+            bottom: 0;
+            background: #fefefe;
             display: flex;
             gap: 10px;
             justify-content: flex-end;
-            margin-top: 20px;
-            padding-top: 16px;
+            margin-top: 12px;
+            padding: 14px 0 18px 0;
             border-top: 1px solid #e0e0e0;
-        }
-
-        .btn-secondary {
-            background: #f5f5f5;
-            color: #333;
-            border: 1px solid #ddd;
-        }
-
-        .btn-secondary:hover {
-            background: #e5e5e5;
         }
 
         .required {
             color: #d9534f;
         }
 
-        /* Önceki CSS'ler burada devam edecek */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+        /* Responsive Layout */
+        @media (max-width: 900px) {
+            body {
+                height: auto;
+                min-height: 100vh;
+                overflow-y: auto;
+            }
+
+            .header {
+                padding: 10px 16px;
+                flex-wrap: wrap;
+            }
+
+            .main-content {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto auto;
+                overflow: visible;
+                padding: 12px;
+                gap: 12px;
+            }
+
+            .panel-details {
+                grid-column: 1;
+                grid-row: 2;
+                min-height: 220px;
+            }
+
+            .panel-list {
+                grid-column: 1;
+                grid-row: 3;
+            }
+
+            .panel-list .panel-body {
+                max-height: 45vh;
+            }
+
+            .panel-timeline {
+                grid-column: 1;
+                grid-row: 1;
+                height: 240px;
+            }
         }
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
-            background: #f4f4f4;
-            color: #333;
-            overflow: hidden;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-            display: flex;
-            flex-direction: column;
-            height: 100vh;
-        }
+        @media (max-width: 600px) {
+            .header {
+                padding: 10px 12px;
+            }
 
-        .header {
-            height: 60px;
-            background: white;
-            border-bottom: 1px solid #e0e0e0;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 0 24px;
-            flex-shrink: 0;
-        }
+            .header-controls {
+                width: 100%;
+                gap: 8px;
+            }
 
-        .logo {
-            font-size: 20px;
-            font-weight: 500;
-        }
+            .header-controls .date-input {
+                flex: 1;
+                min-width: 120px;
+            }
 
-        .header-controls {
-            display: flex;
-            gap: 12px;
-            align-items: center;
-        }
+            .btn {
+                padding: 8px 10px;
+                font-size: 12px;
+            }
 
-        .main-content {
-            flex: 1;
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            grid-template-rows: 1fr auto; 
-            gap: 16px;
-            padding: 16px;
-            overflow: hidden;
-        }
+            .panel-header {
+                padding: 10px 12px;
+            }
 
-        .panel {
-            background: white;
-            border: 1px solid #e0e0e0;
-            border-radius: 8px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-            display: flex;
-            flex-direction: column;
-            overflow: hidden;
-        }
+            .panel-body {
+                padding: 12px;
+            }
 
-        .panel-header {
-            padding: 12px 16px;
-            border-bottom: 1px solid #e0e0e0;
-            font-weight: 600;
-            color: #111;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-        
-        .panel-header-link {
-            font-size: 12px;
-            font-weight: 500;
-            color: #4a90e2;
-            text-decoration: none;
-            display: none; 
-        }
-        .panel-header-link:hover {
-            text-decoration: underline;
-        }
-        
-        .panel-body {
-            padding: 16px;
-            overflow-y: auto;
-            flex: 1;
-        }
+            .list-toolbar {
+                padding: 10px 12px;
+            }
 
-        .panel-details {
-            grid-column: 1 / 2;
-            grid-row: 1 / 2;
-        }
+            .event-list-item-actions {
+                display: flex;
+            }
 
-        .panel-list {
-            grid-column: 2 / 3;
-            grid-row: 1 / 2;
-        }
+            .modal {
+                padding: 8px;
+            }
 
-        .filter-controls {
-            display: flex;
-            gap: 8px;
+            .modal-content {
+                margin: 2% auto;
+                max-height: 94vh;
+            }
         }
-        
-        #sortOrderFilter,
-        #categoryFilter {
-            font-size: 13px;
-            padding: 4px 8px;
-            border-radius: 6px;
-            border: 1px solid #ccc;
-        }
-
-        .event-list {
-            list-style: none;
-        }
-        
-        .event-list-item {
-            position: relative; 
-        }
-
-        .event-list-item-content {
-            padding: 12px 8px;
-            cursor: pointer;
-            transition: background-color: 0.2s;
-            border-radius: 4px;
-        }
-        
-        .event-list-item:not(.selected) .event-list-item-content:hover {
-             background-color: #f9f9f9;
-        }
-        
-        .event-list-item.selected .event-list-item-content {
-            background-color: #e3f2fd; 
-        }
-
-        .event-list-item-actions {
-            position: absolute;
-            right: 10px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: none; 
-            gap: 5px;
-        }
-
-        .event-list-item:hover .event-list-item-actions {
-            display: flex; 
-        }
-
-        .event-action-btn {
-            font-size: 11px;
-            padding: 4px 8px;
-            border-radius: 4px;
-            text-decoration: none;
-            color: white;
-            cursor: pointer;
-            border: none;
-        }
-        
-        .btn-edit {
-            background-color: #4a90e2; 
-        }
-        .btn-edit:hover {
-            background-color: #357abd;
-        }
-
-        .btn-delete {
-            background-color: #d9534f; 
-        }
-        .btn-delete:hover {
-            background-color: #c9302c;
-        }
-        
-        .event-list-item-title {
-            font-weight: 500;
-            font-size: 14px;
-        }
-        .event-list-item-date {
-            font-size: 12px;
-            color: #777;
-            margin-top: 4px;
-        }
-
-        .panel-timeline {
-            grid-column: 1 / 3;
-            grid-row: 2 / 3;
-            height: 300px;
-            position: relative; 
-        }
-        
-        .timeline-zoom-controls {
-            position: absolute;
-            top: 16px;
-            right: 16px;
-            display: flex;
-            flex-direction: column;
-            gap: 8px;
-            z-index: 10;
-        }
-        .zoom-btn {
-            width: 32px;
-            height: 32px;
-            font-size: 20px;
-            font-weight: bold;
-            background: rgba(255, 255, 255, 0.9);
-            border: 1px solid #ddd;
-            border-radius: 50%;
-            cursor: pointer;
-            color: #333;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
-            touch-action: manipulation;
-        }
-        .zoom-btn:hover {
-            background: white;
-        }
-
-        #timelineCanvas {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            cursor: grab;
-        }
-
-        #timelineCanvas.grabbing {
-            cursor: grabbing;
-        }
-        
-        /* --- YENİ DETAY STİLLERİ --- */
-        #details-content .placeholder {
-            color: #888;
-            font-style: italic;
-            text-align: center;
-            margin-top: 40px;
-        }
-        #details-content h2 {
-            font-size: 22px;
-            margin-bottom: 8px;
-        }
-        
-        /* Tarih ve Kategoriyi yan yana getirmek için flex container */
-        .details-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 16px;
-        }
-        
-        .details-date {
-            font-size: 14px;
-            color: #555;
-            white-space: nowrap;
-        }
-        
-        .details-category {
-            font-size: 13px;
-            color: #4a90e2;
-            font-weight: 500;
-            background-color: #e3f2fd;
-            padding: 4px 8px;
-            border-radius: 4px;
-            text-align: right;
-            margin-left: 10px;
-        }
-        
-        #details-content .description,
-        #details-content .sources {
-            font-size: 15px;
-            line-height: 1.6;
-        }
-        #details-content .sources h2 {
-            font-size: 18px;
-            margin-top: 24px;
-            margin-bottom: 10px;
-            border-top: 1px solid #eee;
-            padding-top: 16px;
-        }
-        /* --- BİTİŞ --- */
-
-        #details-content .description h2 {
-            font-size: 18px;
-            margin-top: 20px;
-            margin-bottom: 10px;
-        }
-        #details-content .description hr {
-            border: 0;
-            border-top: 1px solid #eee;
-            margin: 20px 0;
-        }
-        #details-content .description p {
-            margin-bottom: 1em;
-        }
-        #details-content .description p:last-child {
-            margin-bottom: 0;
-        }
-
-        .date-input {
-            padding: 8px 12px;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            font-size: 13px;
-        }
-
-        .btn {
-            padding: 8px 16px;
-            background: #f5f5ff;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            font-size: 13px;
-            cursor: pointer;
-            transition: all 0.2s;
-            color: #333;
-        }
-
-        .btn:hover {
-            background: #e5e5e5;
-        }
-
-        .btn-primary {
-            background: #4a90e2;
-            color: white;
-            border-color: #4a90e2;
-        }
-        .btn-primary:hover {
-            background: #357abd;
-        }
-        
-        .hidden-elements {
-            display: none;
-        }
-        
-        .lang-switcher-wrapper {
-            position: relative;
-        }
-        #langSwitcher {
-            -webkit-appearance: none;
-            -moz-appearance: none;
-            appearance: none;
-            background: transparent;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            padding: 8px 12px;
-            font-size: 13px;
-            cursor: pointer;
-            background-color: #f5f5ff;
-            color: #333;
-        }
-        #langSwitcher:hover {
-            background-color: #e5e5e5;
-        }
-        
     </style>
 </head>
 <body>
-    <div id="eventModal" class="modal">
+    <div id="eventModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-content">
             <div class="modal-header">
-                <h2 id="modalTitle">Yeni Olay Ekle</h2>
-                <button class="close">&times;</button>
+                <h2 id="modalTitle" data-i18n="modal.newTitle">Yeni Olay Ekle</h2>
+                <button type="button" class="close" id="closeModalBtn" data-i18n-aria-label="closeModal" aria-label="Kapat">&times;</button>
             </div>
             <div class="modal-body">
                 <form id="eventForm">
                     <div class="form-group">
-                        <label for="eventTitle">Başlık <span class="required">*</span></label>
+                        <label for="eventTitle"><span data-i18n="modal.title">Başlık</span> <span class="required">*</span></label>
                         <input type="text" id="eventTitle" required>
                     </div>
-                    
+
                     <div class="form-group">
-                        <label for="eventDate">Tarih (YYYY-AA-GG) <span class="required">*</span></label>
+                        <label for="eventDate"><span data-i18n="modal.date">Tarih</span> <span class="required">*</span></label>
                         <input type="date" id="eventDate" required>
                     </div>
-                    
+
                     <div class="form-group">
-                        <label for="eventTime">Saat (SS:DD) - İsteğe bağlı</label>
+                        <label for="eventTime" data-i18n="modal.time">Saat (İsteğe bağlı)</label>
                         <input type="time" id="eventTime">
                     </div>
-                    
+
                     <div class="form-group">
-                        <label for="eventCategory">Kategori <span class="required">*</span></label>
+                        <label for="eventCategory"><span data-i18n="modal.category">Kategori</span> <span class="required">*</span></label>
                         <select id="eventCategory" required>
-                            <option value="">Seçiniz</option>
-                            <option value="teknoloji">Teknoloji</option>
-                            <option value="bilim">Bilim</option>
-                            <option value="tarih">Tarih</option>
-                            <option value="kültür">Kültür</option>
-                            <option value="spor">Spor</option>
-                            <option value="politika">Politika</option>
-                            <option value="diğer">Diğer</option>
+                            <option value="" data-i18n="modal.selectPlaceholder">Seçiniz</option>
+                            <option value="teknoloji" data-i18n="categories.teknoloji">Teknoloji</option>
+                            <option value="bilim" data-i18n="categories.bilim">Bilim</option>
+                            <option value="tarih" data-i18n="categories.tarih">Tarih</option>
+                            <option value="kültür" data-i18n="categories.kültür">Kültür</option>
+                            <option value="spor" data-i18n="categories.spor">Spor</option>
+                            <option value="politika" data-i18n="categories.politika">Politika</option>
+                            <option value="diğer" data-i18n="categories.diğer">Diğer</option>
                         </select>
                     </div>
-                    
+
                     <div class="form-group" id="otherCategoryGroup" style="display: none;">
-                        <label for="eventOtherCategory">Özel Kategori</label>
+                        <label for="eventOtherCategory" data-i18n="modal.otherCategory">Özel Kategori</label>
                         <input type="text" id="eventOtherCategory">
                     </div>
-                    
+
                     <div class="form-group">
-                        <label for="eventDescription">Açıklama <span class="required">*</span></label>
+                        <label for="eventDescription"><span data-i18n="modal.description">Açıklama</span> <span class="required">*</span></label>
                         <textarea id="eventDescription" required></textarea>
                     </div>
-                    
+
                     <div class="form-group">
-                        <label for="eventSources">Kaynaklar <span class="required">*</span></label>
-                        <textarea id="eventSources" placeholder="- https://example.com&#10;- https://anotherexample.com" required></textarea>
+                        <label for="eventSources"><span data-i18n="modal.sources">Kaynaklar</span> <span class="required">*</span></label>
+                        <textarea id="eventSources" data-i18n-placeholder="modal.sourcesPlaceholder" placeholder="- https://ornek.com&#10;- https://digerornek.com" required></textarea>
                     </div>
-                    
+
                     <div class="form-actions">
-                        <button type="button" class="btn btn-secondary" id="cancelBtn">İptal</button>
-                        <button type="submit" class="btn btn-primary" id="submitBtn">Oluştur</button>
+                        <button type="button" class="btn btn-secondary" id="cancelBtn" data-i18n="modal.cancel">İptal</button>
+                        <button type="submit" class="btn btn-primary" id="submitBtn" data-i18n="modal.create">Oluştur</button>
                     </div>
                 </form>
             </div>
@@ -536,36 +749,41 @@
     </div>
 
     <header class="header">
-        <div class="logo" data-i18n="appName">Hafıza Cetveli</div>
+        <div class="logo" data-i18n="appName">CetveldeNerede</div>
         <div class="header-controls">
-            
-            <div class="lang-switcher-wrapper">
-                <select id="langSwitcher" onchange="window.switchLanguage(this.value)">
-                    <option value="tr">🇹🇷 TR</option>
-                    <option value="en">🇬🇧 EN</option>
-                </select>
-            </div>
-            
-            <input type="date" id="dateInput" class="date-input" />
-            
-            <button class="btn btn-primary" onclick="window.goToDate()" data-i18n="goToDate">
+            <select id="langSwitcher" aria-label="Language" onchange="window.switchLanguage(this.value)">
+                <option value="tr">🇹🇷 TR</option>
+                <option value="en">🇬🇧 EN</option>
+            </select>
+
+            <input type="date" id="dateInput" class="date-input" aria-label="Tarih" />
+
+            <button type="button" class="btn btn-primary" onclick="window.goToDate()" data-i18n="goToDate">
                 Tarihe Git
             </button>
-            
-            <button class="btn btn-primary" onclick="window.openEventModal('new')" data-i18n="addEvent">
+
+            <button type="button" class="btn" onclick="window.goToLatestEvent()" data-i18n="goToLatest">
+                Son Olay
+            </button>
+
+            <button type="button" class="btn btn-primary" onclick="window.openEventModal('new')" data-i18n="addEvent">
                 + Olay Ekle
             </button>
         </div>
     </header>
 
     <main class="main-content">
-        
         <section class="panel panel-details">
             <div class="panel-header">
                 <span data-i18n="panel.detailsTitle">Olay Detayları</span>
-                <a id="editEventLink" href="#" class="panel-header-link" data-i18n="panel.editLink">
-                    (Bu Olayı Düzenle)
-                </a>
+                <div class="details-actions">
+                    <button id="shareEventBtn" type="button" class="panel-header-btn" data-i18n="panel.shareLink">
+                        Bağlantıyı Kopyala
+                    </button>
+                    <button id="editEventLink" type="button" class="panel-header-btn" data-i18n="panel.editLink">
+                        Düzenle
+                    </button>
+                </div>
             </div>
             <div class="panel-body" id="details-content">
                 <p class="placeholder" data-i18n="panel.detailsPlaceholder">
@@ -576,147 +794,200 @@
 
         <section class="panel panel-list">
             <div class="panel-header">
-                <span data-i18n="panel.listTitle">Olay Listesi</span>
-                
+                <div class="panel-header-title-group">
+                    <span data-i18n="panel.listTitle">Olay Listesi</span>
+                    <span id="eventCountBadge" class="event-count-badge">0</span>
+                </div>
+            </div>
+            <div class="list-toolbar">
+                <div class="search-wrapper">
+                    <input
+                        type="search"
+                        id="searchInput"
+                        class="search-input"
+                        data-i18n-placeholder="panel.searchPlaceholder"
+                        placeholder="Başlık, açıklama veya yıl ara..."
+                    />
+                    <button
+                        type="button"
+                        id="clearSearchBtn"
+                        class="search-clear-btn"
+                        data-i18n-aria-label="panel.clearSearch"
+                        aria-label="Aramayı temizle"
+                    >&times;</button>
+                </div>
                 <div class="filter-controls">
-                    <select id="sortOrderFilter" onchange="window.sortList()">
-                        </select>
+                    <select id="sortOrderFilter" onchange="window.sortList()"></select>
                     <select id="categoryFilter" onchange="window.filterCategory()">
                         <option value="tumu" data-i18n="loading">Yükleniyor...</option>
                     </select>
                 </div>
             </div>
-            <div class="panel-body">
-                <ul class="event-list" id="eventListContainer">
-                    </ul>
+            <div class="panel-body" id="eventListScrollBody">
+                <ul class="event-list" id="eventListContainer"></ul>
             </div>
         </section>
 
         <section class="panel-timeline">
-            <canvas id="timelineCanvas"></canvas>
-            
+            <canvas
+                id="timelineCanvas"
+                role="img"
+                data-i18n-aria-label="timeline.canvasAriaLabel"
+                aria-label="Etkileşimli tarih ve olay zaman çizelgesi"
+            ></canvas>
+
             <div class="timeline-zoom-controls">
-                <button id="zoomInBtn" class="zoom-btn" onclick="window.timeline.zoomIn()">+</button>
-                <button id="zoomOutBtn" class="zoom-btn" onclick="window.timeline.zoomOut()">-</button>
+                <button id="zoomInBtn" type="button" class="zoom-btn" onclick="window.timeline && window.timeline.zoomIn()" aria-label="Yakınlaştır">+</button>
+                <button id="zoomOutBtn" type="button" class="zoom-btn" onclick="window.timeline && window.timeline.zoomOut()" aria-label="Uzaklaştır">-</button>
             </div>
-            
-            <div id="zoomIndicator" style="position: absolute; top: 20px; left: 50%; transform: translateX(-50%); background: rgba(0,0,0,0.7); color: white; padding: 10px 20px; border-radius: 8px; z-index: 20; opacity: 0; transition: opacity 0.3s ease-out; pointer-events: none;">
+
+            <div id="zoomIndicator" style="position: absolute; top: 16px; left: 50%; transform: translateX(-50%); background: rgba(0,0,0,0.75); color: white; padding: 8px 16px; border-radius: 8px; z-index: 20; opacity: 0; transition: opacity 0.3s ease-out; pointer-events: none; font-size: 13px;">
                 x1
             </div>
         </section>
-        
     </main>
 
     <script src="config.js"></script>
     <script src="i18n.js"></script>
-    
-    <script type="module">
-        // === DÜZELTME 3: Markdown formatı kaldırıldı ===
-        import Timeline from 'https://cdn.jsdelivr.net/gh/sergenaras/timeline-canvas@main/src/timeline.js';
 
-        // Global değişkenler
-        let allEvents = []; 
-        let currentSelectedEvent = null; 
-        const GITHUB_REPO_URL = `https://github.com/${window.ENV.GITHUB_USERNAME}/${window.ENV.REPO_NAME}`;
+    <script type="module">
+        import Timeline from './timeline.js';
+
+        let allEvents = [];
+        let filteredEvents = [];
+        let currentSelectedEvent = null;
         let currentSortOrder = 'newest';
+        let currentCategory = 'tumu';
+        let currentSearchQuery = '';
+        let zoomIndicatorTimer = null;
+
+        const GITHUB_REPO_URL = `https://github.com/${window.ENV.GITHUB_USERNAME}/${window.ENV.REPO_NAME}`;
         const standardCategories = ['teknoloji', 'bilim', 'tarih', 'kültür', 'spor', 'politika', 'diğer'];
+
+        // DOMPurify external link hardening
+        if (window.DOMPurify) {
+            window.DOMPurify.addHook('afterSanitizeAttributes', (node) => {
+                if (node.tagName === 'A') {
+                    node.setAttribute('target', '_blank');
+                    node.setAttribute('rel', 'noopener noreferrer');
+                }
+            });
+        }
+
+        function escapeHTML(str) {
+            if (!str) return '';
+            const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        function toBase64Utf8(str) {
+            const bytes = new TextEncoder().encode(str);
+            let binary = '';
+            bytes.forEach(b => { binary += String.fromCharCode(b); });
+            return btoa(binary);
+        }
+
+        function getTimelineTranslations() {
+            const lang = window.i18n.currentLanguage;
+            const tr = window.i18n.translations[lang] || window.i18n.translations.tr;
+            return {
+                zoomLevel1: tr.zoomLevel1,
+                zoomLevel2: tr.zoomLevel2,
+                zoomLevel3: tr.zoomLevel3,
+                zoomLevel4: tr.zoomLevel4,
+                months: tr.months,
+                now: tr.now,
+                today: tr.today
+            };
+        }
+
+        function updateZoomButtons(zoomLevel, maxZoomLevel) {
+            const zoomInBtn = document.getElementById('zoomInBtn');
+            const zoomOutBtn = document.getElementById('zoomOutBtn');
+            if (!zoomInBtn || !zoomOutBtn) return;
+            zoomOutBtn.disabled = zoomLevel <= 0;
+            zoomInBtn.disabled = zoomLevel >= maxZoomLevel;
+        }
 
         // --- Modal Yönetimi ---
         const modal = document.getElementById('eventModal');
-        const closeBtn = document.querySelector('.close');
+        const closeBtn = document.getElementById('closeModalBtn');
         const cancelBtn = document.getElementById('cancelBtn');
         const eventForm = document.getElementById('eventForm');
         const eventCategory = document.getElementById('eventCategory');
         const otherCategoryGroup = document.getElementById('otherCategoryGroup');
-        let currentModalMode = 'new'; // 'new' veya 'edit'
+        let currentModalMode = 'new';
         let currentEditingEvent = null;
 
-        // Modal'ı aç
         function openEventModal(mode, event = null) {
             currentModalMode = mode;
             currentEditingEvent = event;
-            
+
             const modalTitle = document.getElementById('modalTitle');
             const submitBtn = document.getElementById('submitBtn');
-            
+
             if (mode === 'edit' && event) {
-                modalTitle.textContent = 'Olayı Düzenle';
-                submitBtn.textContent = 'Güncelle';
-                
-                // Formu doldur
+                modalTitle.textContent = window.t('modal.editTitle');
+                submitBtn.textContent = window.t('modal.update');
+
                 document.getElementById('eventTitle').value = event.title || '';
                 document.getElementById('eventDate').value = formatDateToYYYYMMDD(new Date(event.date));
                 document.getElementById('eventTime').value = event.original_time || '';
                 document.getElementById('eventDescription').value = event.description || '';
                 document.getElementById('eventSources').value = event.sources || '';
-                
-                // Kategori "diğer" ise özel kategori alanını göster
+
                 if (!standardCategories.includes(event.category)) {
-                    document.getElementById('eventCategory').value = 'diğer';
+                    eventCategory.value = 'diğer';
                     otherCategoryGroup.style.display = 'block';
-                    document.getElementById('eventOtherCategory').value = event.category;
+                    document.getElementById('eventOtherCategory').value = event.category || '';
                 } else {
-                    // Standart kategori ise "diğer" alanını temizle ve gizle
-                    document.getElementById('eventCategory').value = event.category || '';
+                    eventCategory.value = event.category || '';
                     otherCategoryGroup.style.display = 'none';
                     document.getElementById('eventOtherCategory').value = '';
                 }
             } else {
-                modalTitle.textContent = 'Yeni Olay Ekle';
-                submitBtn.textContent = 'Oluştur';
-                
-                // Formu temizle
+                modalTitle.textContent = window.t('modal.newTitle');
+                submitBtn.textContent = window.t('modal.create');
                 eventForm.reset();
                 otherCategoryGroup.style.display = 'none';
-                
-                // Varsayılan tarihi bugün yap
-                const today = new Date();
-                document.getElementById('eventDate').value = formatDateToYYYYMMDD(today);
+                document.getElementById('eventDate').value = formatDateToYYYYMMDD(new Date());
             }
-            
+
             modal.style.display = 'block';
+            setTimeout(() => document.getElementById('eventTitle').focus(), 20);
         }
 
-        // Modal'ı kapat
         function closeEventModal() {
             modal.style.display = 'none';
             currentEditingEvent = null;
         }
 
-        // Kategori değiştiğinde
         eventCategory.addEventListener('change', function() {
-            if (this.value === 'diğer') {
-                otherCategoryGroup.style.display = 'block';
-            } else {
-                otherCategoryGroup.style.display = 'none';
-            }
+            otherCategoryGroup.style.display = this.value === 'diğer' ? 'block' : 'none';
         });
 
-        // Form gönderimi
         eventForm.addEventListener('submit', function(e) {
             e.preventDefault();
             submitEventForm();
         });
 
-        // Form verilerini gönder
         function submitEventForm() {
             const formData = {
                 title: document.getElementById('eventTitle').value,
                 date: document.getElementById('eventDate').value,
                 time: document.getElementById('eventTime').value,
-                category: document.getElementById('eventCategory').value,
+                category: eventCategory.value,
                 other_category: document.getElementById('eventOtherCategory').value,
                 description: document.getElementById('eventDescription').value,
                 sources: document.getElementById('eventSources').value
             };
 
-            // Kategori belirle
             let finalCategory = formData.category;
             if (formData.category === 'diğer' && formData.other_category) {
                 finalCategory = formData.other_category.trim() || 'diğer';
             }
 
-            // JSON verisini hazırla
             const eventData = {
                 type: currentModalMode === 'edit' ? 'edit' : 'new',
                 title: formData.title,
@@ -728,28 +999,23 @@
                 timestamp: new Date().toISOString()
             };
 
-            // Düzenleme modunda ise orijinal dosya adını ekle
             if (currentModalMode === 'edit' && currentEditingEvent) {
                 eventData.original_filename = currentEditingEvent.filename;
                 eventData.original_title = currentEditingEvent.title;
             }
 
-            // GitHub Issue oluştur
             createGitHubIssue(eventData);
         }
 
-        // GitHub Issue oluştur
         function createGitHubIssue(eventData) {
             const issueType = eventData.type === 'edit' ? 'upgrade-event' : 'new-event';
-            const issueTitle = eventData.type === 'edit' 
+            const issueTitle = eventData.type === 'edit'
                 ? `Olay Düzenle: ${eventData.original_title || eventData.title}`
                 : `Yeni Olay: ${eventData.title}`;
 
-            // JSON verisini base64 encode et (daha temiz)
             const jsonData = JSON.stringify(eventData, null, 2);
-            const base64Data = btoa(unescape(encodeURIComponent(jsonData)));
+            const base64Data = toBase64Utf8(jsonData);
 
-            // Issue body'si oluştur (HTML YORUMU YERİNE <details> KULLANILDI)
             const issueBody = `<details>\n<summary>Otomatik Veri (Lütfen Dokunmayın)</summary>\n\n` +
                              "```json_event\n" +
                              `EVENT_JSON_DATA_BASE64:${base64Data}\n` +
@@ -768,42 +1034,105 @@
                 `body=${encodeURIComponent(issueBody)}&` +
                 `labels=${issueType}`;
 
-            window.open(issueUrl, '_blank');
+            window.open(issueUrl, '_blank', 'noopener,noreferrer');
             closeEventModal();
         }
 
-        // Event Listener'lar
         closeBtn.onclick = closeEventModal;
         cancelBtn.onclick = closeEventModal;
 
-        // Modal dışına tıklayınca kapat
-        window.onclick = function(event) {
+        window.addEventListener('click', (event) => {
             if (event.target === modal) {
                 closeEventModal();
             }
-        }
+        });
 
-        // --- Mevcut JavaScript kodları ---
+        // Search input listeners
+        const searchInput = document.getElementById('searchInput');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+        searchInput.addEventListener('input', (e) => {
+            currentSearchQuery = e.target.value;
+            clearSearchBtn.style.display = currentSearchQuery ? 'block' : 'none';
+            filterCategory(true);
+        });
+        clearSearchBtn.addEventListener('click', () => {
+            searchInput.value = '';
+            currentSearchQuery = '';
+            clearSearchBtn.style.display = 'none';
+            filterCategory(true);
+            searchInput.focus();
+        });
+
+        // Keyboard shortcuts
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.style.display === 'block') {
+                closeEventModal();
+                return;
+            }
+
+            if (modal.style.display === 'block') return;
+
+            const activeTag = document.activeElement ? document.activeElement.tagName : '';
+            const isTyping = ['INPUT', 'TEXTAREA', 'SELECT'].includes(activeTag);
+
+            if (e.key === '/' && !isTyping) {
+                e.preventDefault();
+                searchInput.focus();
+                return;
+            }
+
+            if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && !isTyping && filteredEvents.length > 0) {
+                e.preventDefault();
+                const currentIdx = currentSelectedEvent
+                    ? filteredEvents.findIndex(ev => ev.filename === currentSelectedEvent.filename)
+                    : -1;
+                let nextIdx = currentIdx;
+                if (e.key === 'ArrowDown') {
+                    nextIdx = currentIdx < filteredEvents.length - 1 ? currentIdx + 1 : 0;
+                } else {
+                    nextIdx = currentIdx > 0 ? currentIdx - 1 : filteredEvents.length - 1;
+                }
+                selectEvent(filteredEvents[nextIdx]);
+            }
+        });
+
+        // Share button listener
+        document.getElementById('shareEventBtn').addEventListener('click', async () => {
+            if (!currentSelectedEvent || !currentSelectedEvent.filename) return;
+            const url = new URL(window.location.href);
+            url.searchParams.set('event', currentSelectedEvent.filename);
+            try {
+                await navigator.clipboard.writeText(url.toString());
+            } catch (err) {
+                // Fallback ignored if clipboard blocked
+            }
+            const btn = document.getElementById('shareEventBtn');
+            btn.textContent = window.t('panel.linkCopied');
+            setTimeout(() => {
+                btn.textContent = window.t('panel.shareLink');
+            }, 1500);
+        });
+
+        // --- App Init ---
         window.addEventListener('DOMContentLoaded', () => {
             initI18n();
-            
-            const today = new Date();
-            const dateStr = today.toISOString().split('T')[0];
-            document.getElementById('dateInput').value = dateStr;
-            
             document.getElementById('langSwitcher').value = window.i18n.currentLanguage;
-
             loadDataAndInitTimeline();
         });
-        
+
         async function loadDataAndInitTimeline() {
-            const timeline = new Timeline('timelineCanvas');
+            const timeline = new Timeline('timelineCanvas', {
+                translations: getTimelineTranslations()
+            });
             window.timeline = timeline;
+
+            window.addEventListener('resize', () => timeline.resize());
+            updateZoomButtons(0, window.ENV.ZOOM_LEVELS.length - 1);
 
             try {
                 const response = await fetch(`${window.ENV.EVENTS_JSON_URL}?t=${Date.now()}`);
-                if (!response.ok) throw new Error('Failed to fetch');
-                
+                if (!response.ok) throw new Error('Failed to fetch events');
+
                 const data = await response.json();
                 const events = (data.events || []).map(event => ({
                     ...event,
@@ -814,61 +1143,78 @@
                     sources: event.sources,
                     category: event.category || 'diğer'
                 }));
-                
+
                 events.sort((a, b) => a.date - b.date);
-                
-                timeline.setData(events); 
-                
+                timeline.setData(events);
+
                 timeline.on('eventClick', (event) => {
                     selectEvent(event);
                 });
-                
+
                 timeline.on('zoom', (zoomInfo) => {
+                    updateZoomButtons(zoomInfo.zoomLevel, zoomInfo.maxZoomLevel);
                     const indicator = document.getElementById('zoomIndicator');
                     indicator.textContent = `×${zoomInfo.levelId} - ${zoomInfo.levelName}`;
                     indicator.style.opacity = 1;
-                    setTimeout(() => { indicator.style.opacity = 0; }, 1500);
+                    clearTimeout(zoomIndicatorTimer);
+                    zoomIndicatorTimer = setTimeout(() => { indicator.style.opacity = 0; }, 1500);
                 });
 
                 initializeUI(events);
 
+                // Select event from ?event= query param or latest event on initial load
+                if (events.length > 0) {
+                    const params = new URLSearchParams(window.location.search);
+                    const targetFilename = params.get('event');
+                    const matched = targetFilename
+                        ? events.find(ev => ev.filename === targetFilename)
+                        : null;
+                    const initialEvent = matched || events[events.length - 1];
+                    selectEvent(initialEvent, { instant: true });
+                }
             } catch (error) {
                 console.error('Error loading events:', error);
+                const listContainer = document.getElementById('eventListContainer');
+                if (listContainer) {
+                    listContainer.innerHTML = `<li style="padding: 12px 8px; color: #c62828;">${escapeHTML(window.t('errorLoading'))}</li>`;
+                }
             }
         }
 
         function initializeUI(events) {
-            allEvents = events; 
+            allEvents = events;
             populateSortFilter();
             populateCategoryFilter(allEvents);
-            filterCategory();
+            filterCategory(false);
         }
 
         function populateSortFilter() {
             const sortSelect = document.getElementById('sortOrderFilter');
-            sortSelect.innerHTML = ''; 
+            sortSelect.innerHTML = '';
+
             const oldestOption = document.createElement('option');
             oldestOption.value = 'oldest';
             oldestOption.textContent = window.t('sort.oldest');
             sortSelect.appendChild(oldestOption);
+
             const newestOption = document.createElement('option');
             newestOption.value = 'newest';
             newestOption.textContent = window.t('sort.newest');
             sortSelect.appendChild(newestOption);
+
             sortSelect.value = currentSortOrder;
         }
 
         function populateCategoryFilter(events) {
             const filterSelect = document.getElementById('categoryFilter');
             const categories = new Set(events.map(event => event.category || 'diğer'));
-            filterSelect.innerHTML = ''; 
-            
+            filterSelect.innerHTML = '';
+
             const allOption = document.createElement('option');
             allOption.value = 'tumu';
             allOption.textContent = window.t('categories.all') || 'Tümü';
             filterSelect.appendChild(allOption);
-            
-            // Kategorileri i18n'e göre sırala
+
             const sortedCategories = [...categories].sort((a, b) => {
                 const aTrans = window.t(`categories.${a}`) || a;
                 const bTrans = window.t(`categories.${b}`) || b;
@@ -878,41 +1224,48 @@
             sortedCategories.forEach(category => {
                 const option = document.createElement('option');
                 option.value = category;
-                
-                // Kategori çevirisini yap, yoksa orijinali kullan
                 const categoryKey = `categories.${category}`;
                 let translated = window.t(categoryKey);
-                if (translated === categoryKey) {
-                    translated = category;
-                }
-                
+                if (translated === categoryKey) translated = category;
                 option.textContent = translated;
                 filterSelect.appendChild(option);
             });
+
+            filterSelect.value = (currentCategory === 'tumu' || categories.has(currentCategory))
+                ? currentCategory
+                : 'tumu';
         }
 
         function populateEventList(eventsToShow) {
             const listContainer = document.getElementById('eventListContainer');
-            listContainer.innerHTML = ''; 
-            
+            const countBadge = document.getElementById('eventCountBadge');
+            listContainer.innerHTML = '';
+
+            if (countBadge) {
+                countBadge.textContent = String(eventsToShow.length);
+            }
+
             if (eventsToShow.length === 0) {
-                listContainer.innerHTML = `<li style="padding: 12px 8px; color: #888;">${window.t('panel.noEventsFound')}</li>`;
+                const msgKey = currentSearchQuery.trim() ? 'panel.noSearchResults' : 'panel.noEventsFound';
+                listContainer.innerHTML = `<li style="padding: 12px 8px; color: #888;">${escapeHTML(window.t(msgKey))}</li>`;
                 return;
             }
-            
+
+            const fragment = document.createDocumentFragment();
             eventsToShow.forEach(event => {
                 const li = document.createElement('li');
                 li.className = 'event-list-item';
-                
+                if (event.filename) {
+                    li.dataset.filename = event.filename;
+                }
                 if (currentSelectedEvent && currentSelectedEvent.filename === event.filename) {
                     li.classList.add('selected');
                 }
 
+                li.onclick = () => selectEvent(event);
+
                 const contentDiv = document.createElement('div');
                 contentDiv.className = 'event-list-item-content';
-                contentDiv.onclick = () => {
-                    selectEvent(event);
-                };
 
                 const titleDiv = document.createElement('div');
                 titleDiv.className = 'event-list-item-title';
@@ -921,7 +1274,7 @@
                 const dateDiv = document.createElement('div');
                 dateDiv.className = 'event-list-item-date';
                 dateDiv.textContent = window.formatDate(event.date, 'full');
-                
+
                 contentDiv.appendChild(titleDiv);
                 contentDiv.appendChild(dateDiv);
 
@@ -929,14 +1282,16 @@
                 actionsDiv.className = 'event-list-item-actions';
 
                 const editBtn = document.createElement('button');
+                editBtn.type = 'button';
                 editBtn.className = 'event-action-btn btn-edit';
                 editBtn.textContent = window.t('buttons.edit');
                 editBtn.onclick = (e) => {
                     e.stopPropagation();
                     openEventModal('edit', event);
                 };
-                
+
                 const deleteBtn = document.createElement('button');
+                deleteBtn.type = 'button';
                 deleteBtn.className = 'event-action-btn btn-delete';
                 deleteBtn.textContent = window.t('buttons.delete');
                 deleteBtn.onclick = (e) => handleDeleteClick(e, event);
@@ -946,109 +1301,143 @@
 
                 li.appendChild(contentDiv);
                 li.appendChild(actionsDiv);
-                
-                listContainer.appendChild(li);
+                fragment.appendChild(li);
             });
+
+            listContainer.appendChild(fragment);
         }
-        
+
         function updateDetailsPanel(event) {
             const detailsContainer = document.getElementById('details-content');
             const editLink = document.getElementById('editEventLink');
-            
+            const shareBtn = document.getElementById('shareEventBtn');
+
             if (!event) {
-                detailsContainer.innerHTML = `
-                    <p class="placeholder">
-                        ${window.t('panel.detailsPlaceholder')}
-                    </p>`;
+                detailsContainer.innerHTML = `<p class="placeholder">${escapeHTML(window.t('panel.detailsPlaceholder'))}</p>`;
                 editLink.style.display = 'none';
+                shareBtn.style.display = 'none';
                 return;
             }
 
             const categoryKey = `categories.${event.category || 'diğer'}`;
             let translatedCategory = window.t(categoryKey);
-
-            // Eğer çeviri başarısız olduysa (yani anahtarın kendisini döndürdüyse),
-            // doğrudan orijinal kategori adını (örn: "Test") kullan.
             if (translatedCategory === categoryKey) {
-                translatedCategory = event.category;
+                translatedCategory = event.category || 'diğer';
             }
 
             const formattedDescription = escapeAndFormat(event.description);
-            
-            let formattedSources = "";
-            if (event.sources && event.sources.trim() !== "") {
-                const sourcesTitleKey = window.i18n.currentLanguage === 'tr' ? '## Kaynaklar' : '## Sources';
-                formattedSources = escapeAndFormat(`${sourcesTitleKey}\n${event.sources}`);
+
+            let formattedSources = '';
+            if (event.sources && event.sources.trim() !== '') {
+                const sourcesTitle = window.t('details.sourcesTitle');
+                formattedSources = escapeAndFormat(`## ${sourcesTitle}\n${event.sources}`);
             }
 
             detailsContainer.innerHTML = `
-                <h2>${event.title}</h2>
+                <h2>${escapeHTML(event.title)}</h2>
                 <div class="details-header">
-                    <div class="details-date">${window.formatDate(event.date, 'full')}</div>
-                    <div class="details-category">${translatedCategory}</div>
+                    <div class="details-date">${escapeHTML(window.formatDate(event.date, 'full'))}</div>
+                    <div class="details-category">${escapeHTML(translatedCategory)}</div>
                 </div>
                 <div class="description">${formattedDescription}</div>
                 <div class="sources">${formattedSources}</div>
             `;
-            
+
             if (event.filename) {
                 editLink.onclick = (e) => {
-                    e.preventDefault(); 
+                    e.preventDefault();
                     openEventModal('edit', event);
                 };
-                editLink.style.display = 'block'; 
+                editLink.style.display = 'inline-block';
+                shareBtn.textContent = window.t('panel.shareLink');
+                shareBtn.style.display = 'inline-block';
             } else {
                 editLink.style.display = 'none';
+                shareBtn.style.display = 'none';
             }
         }
 
         function escapeAndFormat(str) {
             if (!str) return '';
             const dirtyHTML = marked.parse(str, { breaks: true, gfm: true });
-            const cleanHTML = DOMPurify.sanitize(dirtyHTML, {
+            return DOMPurify.sanitize(dirtyHTML, {
                 ALLOWED_TAGS: [
                     'p', 'br', 'b', 'i', 'em', 'strong', 'h2', 'hr', 'ul', 'ol', 'li', 'a', 'code', 'pre'
-                ]
+                ],
+                ALLOWED_ATTR: ['href', 'target', 'rel']
             });
-            return cleanHTML;
         }
 
         function sortList() {
             const sortSelect = document.getElementById('sortOrderFilter');
             currentSortOrder = sortSelect.value;
-            filterCategory();
+            filterCategory(true);
         }
         window.sortList = sortList;
 
-        function filterCategory() {
+        function filterCategory(resetScroll = true) {
             const filterSelect = document.getElementById('categoryFilter');
-            const selectedCategory = filterSelect.value;
-            let filteredEvents;
-            
-            if (selectedCategory === 'tumu') {
-                filteredEvents = [...allEvents]; 
-            } else {
-                filteredEvents = allEvents.filter(event => (event.category || 'diğer') === selectedCategory);
+            currentCategory = filterSelect.value;
+
+            let result = currentCategory === 'tumu'
+                ? [...allEvents]
+                : allEvents.filter(event => (event.category || 'diğer') === currentCategory);
+
+            const q = currentSearchQuery.trim().toLocaleLowerCase(window.i18n.currentLanguage);
+            if (q) {
+                result = result.filter(event => {
+                    const haystack = `${event.title || ''} ${event.description || ''} ${event.year || ''}`
+                        .toLocaleLowerCase(window.i18n.currentLanguage);
+                    return haystack.includes(q);
+                });
             }
 
             if (currentSortOrder === 'newest') {
-                filteredEvents.reverse();
+                result.reverse();
             }
 
+            filteredEvents = result;
             populateEventList(filteredEvents);
+
+            if (resetScroll) {
+                const scrollBody = document.getElementById('eventListScrollBody');
+                if (scrollBody) scrollBody.scrollTop = 0;
+            }
         }
         window.filterCategory = filterCategory;
 
-        function selectEvent(event) {
+        function selectEvent(event, options = {}) {
+            if (!event) return;
             currentSelectedEvent = event;
             updateDetailsPanel(event);
-            
+
+            const dateInput = document.getElementById('dateInput');
+            if (dateInput && event.date instanceof Date && !isNaN(event.date)) {
+                dateInput.value = formatDateToYYYYMMDD(event.date);
+            }
+
             if (window.timeline) {
-                window.timeline.goToDate(event.date);
+                window.timeline.goToDate(event.date, Boolean(options.instant));
                 window.timeline.setFocalEvent(event);
             }
-            
-            filterCategory(); 
+
+            // Toggle .selected without rebuilding the whole list
+            const listContainer = document.getElementById('eventListContainer');
+            const prevSelected = listContainer.querySelector('.event-list-item.selected');
+            if (prevSelected) prevSelected.classList.remove('selected');
+            if (event.filename) {
+                const matching = Array.from(listContainer.children).find(
+                    li => li.dataset && li.dataset.filename === event.filename
+                );
+                if (matching) {
+                    matching.classList.add('selected');
+                    matching.scrollIntoView({ block: 'nearest', behavior: options.instant ? 'auto' : 'smooth' });
+                }
+
+                const url = new URL(window.location.href);
+                url.searchParams.set('event', event.filename);
+                history.replaceState(null, '', url.toString());
+            }
         }
         window.selectEvent = selectEvent;
 
@@ -1058,16 +1447,10 @@
             const d = String(date.getDate()).padStart(2, '0');
             return `${y}-${m}-${d}`;
         }
-        
-        function safeEncode(str) {
-            if (!str) return "";
-            return encodeURIComponent(str).replace(/'/g, "%27");
-        }
 
-        // Silme işlemi
         function handleDeleteClick(e, event) {
             e.stopPropagation();
-            
+
             const deleteData = {
                 type: 'delete',
                 filename: event.filename,
@@ -1077,11 +1460,9 @@
             };
 
             const jsonData = JSON.stringify(deleteData, null, 2);
-            const base64Data = btoa(unescape(encodeURIComponent(jsonData)));
+            const base64Data = toBase64Utf8(jsonData);
 
             const issueTitle = `Olay Sil: ${event.title}`;
-            
-            // Issue body'si oluştur (HTML YORUMU YERİNE <details> KULLANILDI)
             const issueBody = `<details>\n<summary>Otomatik Veri (Lütfen Dokunmayın)</summary>\n\n` +
                              "```json_delete\n" +
                              `DELETE_JSON_DATA_BASE64:${base64Data}\n` +
@@ -1099,36 +1480,45 @@
                 `body=${encodeURIComponent(issueBody)}&` +
                 `labels=delete-event`;
 
-            window.open(deleteIssueUrl, '_blank');
+            window.open(deleteIssueUrl, '_blank', 'noopener,noreferrer');
         }
 
         function goToDate() {
             const dateInput = document.getElementById('dateInput');
             const dateValue = dateInput.value;
             if (dateValue && window.timeline) {
-                const selectedDate = new Date(dateValue + 'T12:00:00'); 
+                const selectedDate = new Date(dateValue + 'T12:00:00');
                 window.timeline.goToDate(selectedDate);
             }
         }
         window.goToDate = goToDate;
 
-        // Modal açma fonksiyonunu global yap
+        function goToLatestEvent() {
+            if (allEvents.length > 0) {
+                selectEvent(allEvents[allEvents.length - 1]);
+            }
+        }
+        window.goToLatestEvent = goToLatestEvent;
+
         window.openEventModal = openEventModal;
 
         function switchLanguage(lang) {
             if (!window.i18n || !window.i18n.translations[lang]) return;
-            
+
             window.i18n.setLanguage(lang);
             populateSortFilter();
             populateCategoryFilter(allEvents);
-            filterCategory();
-            
+            filterCategory(false);
+
+            if (window.timeline) {
+                window.timeline.setTranslations(getTimelineTranslations());
+            }
+
             if (currentSelectedEvent) {
                 updateDetailsPanel(currentSelectedEvent);
             }
         }
         window.switchLanguage = switchLanguage;
-
     </script>
 </body>
 </html>

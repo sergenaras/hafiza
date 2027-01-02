@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal, Manastır Askeri Okulu'na (idadiye)
-    girdi"
+title: "Mustafa Kemal, Manastır Askeri Okulu'na (idadiye) girdi"
 date: 1906-01-01
 category: tarih
 ---
 
-Mustafa Kemal, Manastır Askeri Okulu'na (idadiye)
-    girdi.
+Mustafa Kemal, Manastır Askeri Okulu'na (idadiye) girdi.
 
 ## Kaynaklar
 

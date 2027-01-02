@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininBergama'yı işgali"
+title: "Yunan ordusu birliklerinin Bergama'yı işgali"
 date: 1919-06-12
 category: tarih
 ---
 
-Yunan ordusu birliklerininBergama'yı işgali.
+Yunan ordusu birliklerinin Bergama'yı işgali.
 
 ## Kaynaklar
 

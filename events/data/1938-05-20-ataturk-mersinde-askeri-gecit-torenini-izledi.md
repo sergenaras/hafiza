@@ -1,12 +1,10 @@
 ---
-title: "Atatürk, Mersin'de askeri geçit törenini
-    izledi"
+title: "Atatürk, Mersin'de askeri geçit törenini izledi"
 date: 1938-05-20
 category: tarih
 ---
 
-Atatürk, Mersin'de askeri geçit törenini
-    izledi.
+Atatürk, Mersin'de askeri geçit törenini izledi.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininOsmaniye'yi boşaltmaları"
+title: "Fransız ordusu birliklerinin Osmaniye'yi boşaltmaları"
 date: 1922-01-07
 category: tarih
 ---
 
-Fransız ordusu birliklerininOsmaniye'yi boşaltmaları.
+Fransız ordusu birliklerinin Osmaniye'yi boşaltmaları.
 
 ## Kaynaklar
 

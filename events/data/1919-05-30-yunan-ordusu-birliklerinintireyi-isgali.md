@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininTire'yi işgali"
+title: "Yunan ordusu birliklerinin Tire'yi işgali"
 date: 1919-05-30
 category: tarih
 ---
 
-Yunan ordusu birliklerininTire'yi işgali.
+Yunan ordusu birliklerinin Tire'yi işgali.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininBelen'i işgali"
+title: "Fransız ordusu birliklerinin Belen'i işgali"
 date: 1918-11-15
 category: tarih
 ---
 
-Fransız ordusu birliklerininBelen'i işgali
+Fransız ordusu birliklerinin Belen'i işgali
 
 ## Kaynaklar
 

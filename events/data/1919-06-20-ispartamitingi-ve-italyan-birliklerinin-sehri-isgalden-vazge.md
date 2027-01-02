@@ -1,5 +1,5 @@
 ---
-title: "Ispartamitingi ve İtalyan birliklerinin şehri işgalden vazge..."
+title: "Ispartamitingi ve İtalyan birliklerinin şehri işgalden vazgeçmesi"
 date: 1919-06-20
 category: tarih
 ---

@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininSalihli,SomaveKırkağaç'ı işgali"
+title: "Yunan ordusu birliklerinin Salihli,Somave Kırkağaç'ı işgali"
 date: 1920-06-24
 category: tarih
 ---
 
-Yunan ordusu birliklerininSalihli,SomaveKırkağaç'ı işgali.
+Yunan ordusu birliklerinin Salihli,Somave Kırkağaç'ı işgali.
 
 ## Kaynaklar
 

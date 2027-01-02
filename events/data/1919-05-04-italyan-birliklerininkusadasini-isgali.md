@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininKuşadası'nı işgali"
+title: "İtalyan birliklerinin Kuşadası'nı işgali"
 date: 1919-05-04
 category: tarih
 ---
 
-İtalyan birliklerininKuşadası'nı işgali.
+İtalyan birliklerinin Kuşadası'nı işgali.
 
 ## Kaynaklar
 

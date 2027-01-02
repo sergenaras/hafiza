@@ -1,10 +1,10 @@
 ---
-title: "Britanya ordusu birliklerinin İskenderun'u veÇanakkale Boğaz..."
+title: "Britanya ordusu birliklerinin İskenderun'u ve Çanakkale Boğazı'nın iki yakasını işgali"
 date: 1918-11-09
 category: tarih
 ---
 
-Britanya ordusu birliklerinin İskenderun'u veÇanakkale Boğazı'nın iki yakasını işgali.
+Britanya ordusu birliklerinin İskenderun'u ve Çanakkale Boğazı'nın iki yakasını işgali.
 
 ## Kaynaklar
 

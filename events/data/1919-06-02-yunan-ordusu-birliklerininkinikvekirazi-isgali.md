@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininKınıkveKiraz'ı işgali"
+title: "Yunan ordusu birliklerinin Kınıkve Kiraz'ı işgali"
 date: 1919-06-02
 category: tarih
 ---
 
-Yunan ordusu birliklerininKınıkveKiraz'ı işgali.
+Yunan ordusu birliklerinin Kınıkve Kiraz'ı işgali.
 
 ## Kaynaklar
 

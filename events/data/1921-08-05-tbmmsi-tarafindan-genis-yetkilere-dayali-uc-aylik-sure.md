@@ -1,13 +1,10 @@
 ---
-title: "TBMM'si tarafından-geniş yetkilere dayalı üç
-    aylık süre..."
+title: "TBMM'si tarafından-geniş yetkilere dayalı üç aylık süre ile Mustafa Kemal Paşa'ya Başkomutanlık yetkisi…"
 date: 1921-08-05
 category: tarih
 ---
 
-TBMM'si tarafından-geniş yetkilere dayalı üç
-    aylık süre ile Mustafa Kemal Paşa'ya Başkomutanlık yetkisi verildi.
-    Bunun üzerine
+TBMM'si tarafından-geniş yetkilere dayalı üç aylık süre ile Mustafa Kemal Paşa'ya Başkomutanlık yetkisi verildi. Bunun üzerine
 
 ## Kaynaklar
 

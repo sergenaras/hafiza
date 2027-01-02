@@ -1,10 +1,10 @@
 ---
-title: "Aydın,İncirliova,Germencik,Kuşadası,İvrindi,Torbalı,Saruhanl..."
+title: "Aydın,İncirliova,Germencik,Kuşadası,İvrindi,Torbalı,Saruhanlıve Turgutlu'nun Yunan işgalinden kurtuluşu"
 date: 1922-09-07
 category: tarih
 ---
 
-Aydın,İncirliova,Germencik,Kuşadası,İvrindi,Torbalı,SaruhanlıveTurgutlu'nun Yunan işgalinden kurtuluşu.
+Aydın,İncirliova,Germencik,Kuşadası,İvrindi,Torbalı,Saruhanlıve Turgutlu'nun Yunan işgalinden kurtuluşu.
 
 ## Kaynaklar
 

@@ -1,5 +1,5 @@
 ---
-title: "Kazım Karabekir'in Doğu cephesinin başına geçmesi ve Gümrü A..."
+title: "Kazım Karabekir'in Doğu cephesinin başına geçmesi ve Gümrü Antlaşması'nın imzalanması"
 date: 1920-09-20
 category: tarih
 ---

@@ -4,7 +4,7 @@ date: 1919-05-16
 category: tarih
 ---
 
-Mustafa Kemal Paşa'nın 9. Ordu müfettişi olarakBandırma Vapuruileİstanbul'danSamsun'a hareket etmesi.
+Mustafa Kemal Paşa'nın 9. Ordu müfettişi olarak Bandırma Vapuruileİstanbul'dan Samsun'a hareket etmesi.
 
 ## Kaynaklar
 

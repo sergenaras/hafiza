@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininKula'yı işgali"
+title: "Yunan ordusu birliklerinin Kula'yı işgali"
 date: 1920-06-28
 category: tarih
 ---
 
-Yunan ordusu birliklerininKula'yı işgali.
+Yunan ordusu birliklerinin Kula'yı işgali.
 
 ## Kaynaklar
 

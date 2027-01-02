@@ -1,12 +1,10 @@
 ---
-title: "Halkçılık programı, Mustafa Kemal Paşa tarafından
-    TBMM's..."
+title: "Halkçılık programı, Mustafa Kemal Paşa tarafından TBMM'sinde okundu"
 date: 1920-09-13
 category: tarih
 ---
 
-Halkçılık programı, Mustafa Kemal Paşa tarafından
-    TBMM'sinde okundu.
+Halkçılık programı, Mustafa Kemal Paşa tarafından TBMM'sinde okundu.
 
 ## Kaynaklar
 

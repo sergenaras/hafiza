@@ -4,9 +4,7 @@ date: 1938-09-07
 category: tarih
 ---
 
-Hatay Millet Meclisi Başkanı A. Melek, Hükümet
-    Programı'nı sunuşunda şöyle diyordu: ".. Programımızın ruhu
-    ve esası KEMALiZM rejimi ve bütün icabatıdır.."
+Hatay Millet Meclisi Başkanı A. Melek, Hükümet Programı'nı sunuşunda şöyle diyordu: ".. Programımızın ruhu ve esası KEMALi ZM rejimi ve bütün icabatıdır.."
 
 ## Kaynaklar
 

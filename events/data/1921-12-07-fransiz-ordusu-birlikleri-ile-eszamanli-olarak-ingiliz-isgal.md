@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birlikleri ile eşzamanlı olarak İngiliz işgal..."
+title: "Fransız ordusu birlikleri ile eşzamanlı olarak İngiliz işgal kuvvetlerinin Kilis'i boşaltmaları"
 date: 1921-12-07
 category: tarih
 ---
 
-Fransız ordusu birlikleri ile eşzamanlı olarak İngiliz işgal kuvvetlerininKilis'i boşaltmaları.
+Fransız ordusu birlikleri ile eşzamanlı olarak İngiliz işgal kuvvetlerinin Kilis'i boşaltmaları.
 
 ## Kaynaklar
 

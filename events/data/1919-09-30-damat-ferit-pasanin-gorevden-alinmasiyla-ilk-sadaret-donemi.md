@@ -1,5 +1,5 @@
 ---
-title: "Damat Ferit Paşa'nın görevden alınmasıyla ilk sadaret dönemi..."
+title: "Damat Ferit Paşa'nın görevden alınmasıyla ilk sadaret döneminin sona erişi"
 date: 1919-09-30
 category: tarih
 ---

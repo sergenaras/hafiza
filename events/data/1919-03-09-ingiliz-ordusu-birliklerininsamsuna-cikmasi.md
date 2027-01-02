@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininSamsun'a çıkması"
+title: "İngiliz ordusu birliklerinin Samsun'a çıkması"
 date: 1919-03-09
 category: tarih
 ---
 
-İngiliz ordusu birliklerininSamsun'a çıkması.
+İngiliz ordusu birliklerinin Samsun'a çıkması.
 
 ## Kaynaklar
 

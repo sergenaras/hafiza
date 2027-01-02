@@ -1,12 +1,10 @@
 ---
-title: "Cumhurbaşkanı
-    Gazi Mustafa Kemal Büyük Söylev'ini okudu"
+title: "Cumhurbaşkanı Gazi Mustafa Kemal Büyük Söylev'ini okudu"
 date: 1927-10-20
 category: tarih
 ---
 
-Cumhurbaşkanı
-    Gazi Mustafa Kemal Büyük Söylev'ini okudu.
+Cumhurbaşkanı Gazi Mustafa Kemal Büyük Söylev'ini okudu.
 
 ## Kaynaklar
 

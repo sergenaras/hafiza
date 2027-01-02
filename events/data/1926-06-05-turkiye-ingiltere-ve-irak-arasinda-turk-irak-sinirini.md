@@ -1,12 +1,10 @@
 ---
-title: "Türkiye, ingiltere ve Irak arasında, Türk-Irak
-    sınırını..."
+title: "Türkiye, ingiltere ve Irak arasında, Türk-Irak sınırını belirten antlaşma imzalandı"
 date: 1926-06-05
 category: tarih
 ---
 
-Türkiye, ingiltere ve Irak arasında, Türk-Irak
-    sınırını belirten antlaşma imzalandı.
+Türkiye, ingiltere ve Irak arasında, Türk-Irak sınırını belirten antlaşma imzalandı.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniPozant..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Pozantı'yı terk etmek zorunda bırakmaları"
 date: 1920-04-25
 category: tarih
 ---
 
-Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniPozantı'yı terk etmek zorunda bırakmaları.
+Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Pozantı'yı terk etmek zorunda bırakmaları.
 
 ## Kaynaklar
 

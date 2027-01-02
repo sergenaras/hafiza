@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininHaydarpaşa Garı'nı işgali"
+title: "İngiliz ordusu birliklerinin Haydarpaşa Garı'nı işgali"
 date: 1919-01-15
 category: tarih
 ---
 
-İngiliz ordusu birliklerininHaydarpaşa Garı'nı işgali.
+İngiliz ordusu birliklerinin Haydarpaşa Garı'nı işgali.
 
 ## Kaynaklar
 

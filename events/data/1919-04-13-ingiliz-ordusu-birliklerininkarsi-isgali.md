@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininKars'ı işgali"
+title: "İngiliz ordusu birliklerinin Kars'ı işgali"
 date: 1919-04-13
 category: tarih
 ---
 
-İngiliz ordusu birliklerininKars'ı işgali.
+İngiliz ordusu birliklerinin Kars'ı işgali.
 
 ## Kaynaklar
 

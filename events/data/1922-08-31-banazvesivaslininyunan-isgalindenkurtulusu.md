@@ -1,10 +1,10 @@
 ---
-title: "BanazveSivaslı'nınYunan işgalindenkurtuluşu"
+title: "Banazve Sivaslı'nın Yunan işgalindenkurtuluşu"
 date: 1922-08-31
 category: tarih
 ---
 
-BanazveSivaslı'nınYunan işgalindenkurtuluşu.
+Banazve Sivaslı'nın Yunan işgalindenkurtuluşu.
 
 ## Kaynaklar
 

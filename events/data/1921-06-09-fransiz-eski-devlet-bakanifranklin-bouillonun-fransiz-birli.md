@@ -1,10 +1,10 @@
 ---
-title: "Fransız eski devlet bakanıFranklin Bouillon'un Fransız birli..."
+title: "Fransız eski devlet bakanı Franklin Bouillon'un Fransız birliklerinin sürekli gerilediği Güney…"
 date: 1921-06-09
 category: tarih
 ---
 
-Fransız eski devlet bakanıFranklin Bouillon'un Fransız birliklerinin sürekli gerilediğiGüney Cephesikonusunda bir anlaşmaya varmak üzereFransahükûmetinin temsilcisi sıfatıyla Ankara'ya gelmesi.
+Fransız eski devlet bakanı Franklin Bouillon'un Fransız birliklerinin sürekli gerilediği Güney Cephesikonusunda bir anlaşmaya varmak üzere Fransahükûmetinin temsilcisi sıfatıyla Ankara'ya gelmesi.
 
 ## Kaynaklar
 

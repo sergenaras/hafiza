@@ -1,12 +1,10 @@
 ---
-title: "Atatürk'ün hastalığının ağırlaştığını bildiren
-    bir rapor..."
+title: "Atatürk'ün hastalığının ağırlaştığını bildiren bir rapor yeniden yayınlandı"
 date: 1938-11-08
 category: tarih
 ---
 
-Atatürk'ün hastalığının ağırlaştığını bildiren
-    bir rapor yeniden yayınlandı.
+Atatürk'ün hastalığının ağırlaştığını bildiren bir rapor yeniden yayınlandı.
 
 ## Kaynaklar
 

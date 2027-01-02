@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerinin işgaliTrakya'ya yayarakTekirdağ,M..."
+title: "Yunan ordusu birliklerinin işgali Trakya'ya yayarak Tekirdağ,Marmaraereğlisive Çorlu'yu işgali"
 date: 1920-07-20
 category: tarih
 ---
 
-Yunan ordusu birliklerinin işgaliTrakya'ya yayarakTekirdağ,MarmaraereğlisiveÇorlu'yu işgali.
+Yunan ordusu birliklerinin işgali Trakya'ya yayarak Tekirdağ,Marmaraereğlisive Çorlu'yu işgali.
 
 ## Kaynaklar
 

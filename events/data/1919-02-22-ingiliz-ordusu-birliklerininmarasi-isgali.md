@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininMaraş'ı işgali"
+title: "İngiliz ordusu birliklerinin Maraş'ı işgali"
 date: 1919-02-22
 category: tarih
 ---
 
-İngiliz ordusu birliklerininMaraş'ı işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
+İngiliz ordusu birliklerinin Maraş'ı işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
 
 ## Kaynaklar
 

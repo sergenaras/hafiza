@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininBodrum,FethiyeveMarmaris'i işgali"
+title: "İtalyan birliklerinin Bodrum,Fethiyeve Marmaris'i işgali"
 date: 1919-05-11
 category: tarih
 ---
 
-İtalyan birliklerininBodrum,FethiyeveMarmaris'i işgali.
+İtalyan birliklerinin Bodrum,Fethiyeve Marmaris'i işgali.
 
 ## Kaynaklar
 

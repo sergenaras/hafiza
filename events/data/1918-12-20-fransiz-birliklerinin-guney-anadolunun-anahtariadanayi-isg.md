@@ -1,10 +1,10 @@
 ---
-title: "Fransız birliklerinin güney Anadolu'nun anahtarıAdana'yı işg..."
+title: "Fransız birliklerinin güney Anadolu'nun anahtarı Adana'yı işgali"
 date: 1918-12-20
 category: tarih
 ---
 
-Fransız birliklerinin güney Anadolu'nun anahtarıAdana'yı işgali.
+Fransız birliklerinin güney Anadolu'nun anahtarı Adana'yı işgali.
 
 ## Kaynaklar
 

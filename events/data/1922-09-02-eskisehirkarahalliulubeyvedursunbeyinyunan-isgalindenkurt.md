@@ -1,10 +1,10 @@
 ---
-title: "Eskişehir,Karahallı,UlubeyveDursunbey'inYunan işgalindenkurt..."
+title: "Eskişehir,Karahallı,Ulubeyve Dursunbey'in Yunan işgalindenkurtuluşu"
 date: 1922-09-02
 category: tarih
 ---
 
-Eskişehir,Karahallı,UlubeyveDursunbey'inYunan işgalindenkurtuluşu.
+Eskişehir,Karahallı,Ulubeyve Dursunbey'in Yunan işgalindenkurtuluşu.
 
 ## Kaynaklar
 

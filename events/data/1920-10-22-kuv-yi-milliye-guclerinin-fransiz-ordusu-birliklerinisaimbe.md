@@ -1,10 +1,10 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniSaimbe..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Saimbeyli'yi terk etmek zorunda bırakmaları"
 date: 1920-10-22
 category: tarih
 ---
 
-Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniSaimbeyli'yi terk etmek zorunda bırakmaları.
+Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Saimbeyli'yi terk etmek zorunda bırakmaları.
 
 ## Kaynaklar
 

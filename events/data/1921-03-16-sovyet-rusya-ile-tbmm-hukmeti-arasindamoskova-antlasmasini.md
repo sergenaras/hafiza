@@ -1,10 +1,10 @@
 ---
-title: "Sovyet Rusya ile TBMM Hükûmeti arasındaMoskova Antlaşması'nı..."
+title: "Sovyet Rusya ile TBMM Hükûmeti arasında Moskova Antlaşması'nın imzalanması"
 date: 1921-03-16
 category: tarih
 ---
 
-Sovyet Rusya ile TBMM Hükûmeti arasındaMoskova Antlaşması'nın imzalanması
+Sovyet Rusya ile TBMM Hükûmeti arasında Moskova Antlaşması'nın imzalanması
 
 ## Kaynaklar
 

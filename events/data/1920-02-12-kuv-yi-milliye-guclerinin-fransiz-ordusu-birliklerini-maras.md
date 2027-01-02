@@ -1,5 +1,5 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Maraş..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Maraş'ı terk etmek zorunda bırakmaları"
 date: 1920-02-12
 category: tarih
 ---

@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininGelibolu'yu işgali"
+title: "Yunan ordusu birliklerinin Gelibolu'yu işgali"
 date: 1920-08-04
 category: tarih
 ---
 
-Yunan ordusu birliklerininGelibolu'yu işgali.
+Yunan ordusu birliklerinin Gelibolu'yu işgali.
 
 ## Kaynaklar
 

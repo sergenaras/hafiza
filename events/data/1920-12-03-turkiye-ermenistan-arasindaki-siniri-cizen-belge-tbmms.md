@@ -1,13 +1,10 @@
 ---
-title: "Türkiye-Ermenistan arasındaki sınırı çizen
-    belge, TBMM's..."
+title: "Türkiye-Ermenistan arasındaki sınırı çizen belge, TBMM'si ile Rusya arasında yapılan Gümrü…"
 date: 1920-12-03
 category: tarih
 ---
 
-Türkiye-Ermenistan arasındaki sınırı çizen
-    belge, TBMM'si ile Rusya arasında yapılan Gümrü Antlaşmasıyla tespit
-    edildi.
+Türkiye-Ermenistan arasındaki sınırı çizen belge, TBMM'si ile Rusya arasında yapılan Gümrü Antlaşmasıyla tespit edildi.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininEskişehirveKonyatren istasyonlar..."
+title: "İngiliz ordusu birliklerinin Eskişehirve Konyatren istasyonlarını işgali"
 date: 1919-01-22
 category: tarih
 ---
 
-İngiliz ordusu birliklerininEskişehirveKonyatren istasyonlarını işgali.
+İngiliz ordusu birliklerinin Eskişehirve Konyatren istasyonlarını işgali.
 
 ## Kaynaklar
 

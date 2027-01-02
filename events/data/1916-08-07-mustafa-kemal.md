@@ -4,8 +4,7 @@ date: 1916-08-07
 category: tarih
 ---
 
-Mustafa Kemal. 7. Ordu Komutanı iken, 18
-    Martta 2. Ordu Komutanhğı'na getirildi.
+Mustafa Kemal. 7. Ordu Komutanı iken, 18 Martta 2. Ordu Komutanhğı'na getirildi.
 
 ## Kaynaklar
 

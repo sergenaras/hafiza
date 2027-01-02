@@ -1,10 +1,10 @@
 ---
-title: "Britanyaordusu birliklerininMusul'u işgali"
+title: "Britanya ordusu birliklerinin Musul'u işgali"
 date: 1918-11-08
 category: tarih
 ---
 
-Britanyaordusu birliklerininMusul'u işgali.
+Britanya ordusu birliklerinin Musul'u işgali.
 
 ## Kaynaklar
 

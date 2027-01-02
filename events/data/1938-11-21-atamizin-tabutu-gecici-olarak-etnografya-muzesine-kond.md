@@ -1,12 +1,10 @@
 ---
-title: "Atamızın tabutu, geçici olarak Etnografya
-    Müzesi'ne kond..."
+title: "Atamızın tabutu, geçici olarak Etnografya Müzesi'ne kondu"
 date: 1938-11-21
 category: tarih
 ---
 
-Atamızın tabutu, geçici olarak Etnografya
-    Müzesi'ne kondu.
+Atamızın tabutu, geçici olarak Etnografya Müzesi'ne kondu.
 
 ## Kaynaklar
 

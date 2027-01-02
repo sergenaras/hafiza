@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal,
-    Edirne'de bulunan 16"
+title: "Mustafa Kemal, Edirne'de bulunan 16.Kolordu Komutanlığı'na atandı"
 date: 1916-01-14
 category: tarih
 ---
 
-Mustafa Kemal,
-    Edirne'de bulunan 16.Kolordu Komutanlığı'na atandı.
+Mustafa Kemal, Edirne'de bulunan 16.Kolordu Komutanlığı'na atandı.
 
 ## Kaynaklar
 

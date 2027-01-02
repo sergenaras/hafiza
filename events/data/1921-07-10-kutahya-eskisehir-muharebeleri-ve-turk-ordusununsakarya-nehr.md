@@ -1,10 +1,10 @@
 ---
-title: "Kütahya-Eskişehir Muharebeleri ve Türk ordusununSakarya Nehr..."
+title: "Kütahya-Eskişehir Muharebeleri ve Türk ordusunun Sakarya Nehri'nin doğusuna çekilmesi"
 date: 1921-07-10
 category: tarih
 ---
 
-Kütahya-Eskişehir Muharebeleri ve Türk ordusununSakarya Nehri'nin doğusuna çekilmesi.
+Kütahya-Eskişehir Muharebeleri ve Türk ordusunun Sakarya Nehri'nin doğusuna çekilmesi.
 
 ## Kaynaklar
 

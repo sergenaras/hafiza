@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal'in emriyle, TBMM'si tarafından
-    saltanat ka..."
+title: "Mustafa Kemal'in emriyle, TBMM'si tarafından saltanat kaldırıldı"
 date: 1922-11-01
 category: tarih
 ---
 
-Mustafa Kemal'in emriyle, TBMM'si tarafından
-    saltanat kaldırıldı.
+Mustafa Kemal'in emriyle, TBMM'si tarafından saltanat kaldırıldı.
 
 ## Kaynaklar
 

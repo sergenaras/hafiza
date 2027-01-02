@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininMersin'i boşaltmaları"
+title: "Fransız ordusu birliklerinin Mersin'i boşaltmaları"
 date: 1922-01-03
 category: tarih
 ---
 
-Fransız ordusu birliklerininMersin'i boşaltmaları.
+Fransız ordusu birliklerinin Mersin'i boşaltmaları.
 
 ## Kaynaklar
 

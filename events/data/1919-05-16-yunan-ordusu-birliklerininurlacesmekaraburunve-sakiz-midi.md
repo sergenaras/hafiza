@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininUrla,Çeşme,Karaburunve Sakız, Midi..."
+title: "Yunan ordusu birliklerinin Urla,Çeşme,Karaburunve Sakız, Midilli, Sisam, Ahikerya Ipsara adalarını…"
 date: 1919-05-16
 category: tarih
 ---
 
-Yunan ordusu birliklerininUrla,Çeşme,Karaburunve Sakız, Midilli, Sisam, Ahikerya Ipsara adalarını işgaliSeferihisar'ı işgali.
+Yunan ordusu birliklerinin Urla,Çeşme,Karaburunve Sakız, Midilli, Sisam, Ahikerya Ipsara adalarını işgali Seferihisar'ı işgali.
 
 ## Kaynaklar
 

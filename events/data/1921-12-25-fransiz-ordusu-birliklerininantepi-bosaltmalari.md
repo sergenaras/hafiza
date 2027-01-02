@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininAntep'i boşaltmaları"
+title: "Fransız ordusu birliklerinin Antep'i boşaltmaları"
 date: 1921-12-25
 category: tarih
 ---
 
-Fransız ordusu birliklerininAntep'i boşaltmaları.
+Fransız ordusu birliklerinin Antep'i boşaltmaları.
 
 ## Kaynaklar
 

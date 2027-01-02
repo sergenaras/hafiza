@@ -1,10 +1,10 @@
 ---
-title: "Bursa,Gemlik,Orhaneli,SeferihisarveFoça'nın Yunan işgalinden..."
+title: "Bursa,Gemlik,Orhaneli,Seferihisarve Foça'nın Yunan işgalinden kurtuluşu"
 date: 1922-09-11
 category: tarih
 ---
 
-Bursa,Gemlik,Orhaneli,SeferihisarveFoça'nın Yunan işgalinden kurtuluşu.
+Bursa,Gemlik,Orhaneli,Seferihisarve Foça'nın Yunan işgalinden kurtuluşu.
 
 ## Kaynaklar
 

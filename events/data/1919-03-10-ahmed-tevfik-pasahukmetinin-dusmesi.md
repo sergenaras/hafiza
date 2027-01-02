@@ -1,5 +1,5 @@
 ---
-title: "Ahmed Tevfik Paşahükûmetinin düşmesi"
+title: "Ahmed Tevfik Paşahükûmetinin düşmesi.Damat Ferit Paşa'nın ilk sadaretinin ilk hükûmetini kurması"
 date: 1919-03-10
 category: tarih
 ---

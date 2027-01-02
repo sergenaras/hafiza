@@ -4,8 +4,7 @@ date: 1930-04-03
 category: tarih
 ---
 
-Menemen'de Cumhuriyete karşı ayaklanma yapıldı.
-    Öğretmen yedeksubay Kubilây bu olayda şehit edildi.
+Menemen'de Cumhuriyete karşı ayaklanma yapıldı. Öğretmen yedeksubay Kubilây bu olayda şehit edildi.
 
 ## Kaynaklar
 

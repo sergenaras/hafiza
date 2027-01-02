@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininNazilli'yi işgali"
+title: "Yunan ordusu birliklerinin Nazilli'yi işgali"
 date: 1919-06-03
 category: tarih
 ---
 
-Yunan ordusu birliklerininNazilli'yi işgali.
+Yunan ordusu birliklerinin Nazilli'yi işgali.
 
 ## Kaynaklar
 

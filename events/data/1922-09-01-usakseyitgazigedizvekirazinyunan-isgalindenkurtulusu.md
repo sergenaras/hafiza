@@ -1,10 +1,10 @@
 ---
-title: "Uşak,Seyitgazi,GedizveKiraz'ınYunan işgalindenkurtuluşu"
+title: "Uşak,Seyitgazi,Gedizve Kiraz'ın Yunan işgalindenkurtuluşu"
 date: 1922-09-01
 category: tarih
 ---
 
-Uşak,Seyitgazi,GedizveKiraz'ınYunan işgalindenkurtuluşu.
+Uşak,Seyitgazi,Gedizve Kiraz'ın Yunan işgalindenkurtuluşu.
 
 ## Kaynaklar
 

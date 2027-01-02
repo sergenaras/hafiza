@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininCerablus'u işgali"
+title: "İngiliz ordusu birliklerinin Cerablus'u işgali"
 date: 1919-01-03
 category: tarih
 ---
 
-İngiliz ordusu birliklerininCerablus'u işgali.
+İngiliz ordusu birliklerinin Cerablus'u işgali.
 
 ## Kaynaklar
 

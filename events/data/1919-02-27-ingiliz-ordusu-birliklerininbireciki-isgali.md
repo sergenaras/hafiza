@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininBirecik'i işgali"
+title: "İngiliz ordusu birliklerinin Birecik'i işgali"
 date: 1919-02-27
 category: tarih
 ---
 
-İngiliz ordusu birliklerininBirecik'i işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
+İngiliz ordusu birliklerinin Birecik'i işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
 
 ## Kaynaklar
 

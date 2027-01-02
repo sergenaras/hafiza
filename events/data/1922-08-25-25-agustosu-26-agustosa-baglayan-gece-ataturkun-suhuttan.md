@@ -1,5 +1,5 @@
 ---
-title: "25 Ağustos'u 26 Ağustos'a bağlayan gece Atatürk'ün Şuhut'tan..."
+title: "25 Ağustos'u 26 Ağustos'a bağlayan gece Atatürk'ün Şuhut'tan Kocatepe'ye yürüyüşü (Zafer yürüyüşü)"
 date: 1922-08-25
 category: tarih
 ---

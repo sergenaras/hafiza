@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininAkhisar'ı işgali"
+title: "Yunan ordusu birliklerinin Akhisar'ı işgali"
 date: 1920-06-22
 category: tarih
 ---
 
-Yunan ordusu birliklerininAkhisar'ı işgali.
+Yunan ordusu birliklerinin Akhisar'ı işgali.
 
 ## Kaynaklar
 

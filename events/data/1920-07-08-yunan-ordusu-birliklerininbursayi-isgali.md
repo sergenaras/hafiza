@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininBursa'yı işgali"
+title: "Yunan ordusu birliklerinin Bursa'yı işgali"
 date: 1920-07-08
 category: tarih
 ---
 
-Yunan ordusu birliklerininBursa'yı işgali.
+Yunan ordusu birliklerinin Bursa'yı işgali.
 
 ## Kaynaklar
 

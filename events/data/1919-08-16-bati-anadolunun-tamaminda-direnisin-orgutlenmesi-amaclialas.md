@@ -1,10 +1,10 @@
 ---
-title: "Batı Anadolu'nun tamamında direnişin örgütlenmesi amaçlıAlaş..."
+title: "Batı Anadolu'nun tamamında direnişin örgütlenmesi amaçlı Alaşehir Kongresininçalışmalarını tamamlaması…"
 date: 1919-08-16
 category: tarih
 ---
 
-Batı Anadolu'nun tamamında direnişin örgütlenmesi amaçlıAlaşehir Kongresininçalışmalarını tamamlaması ve düzenlenecekSivas Kongresi'ne gönderilecek temcilcilerin seçilmesi.
+Batı Anadolu'nun tamamında direnişin örgütlenmesi amaçlı Alaşehir Kongresininçalışmalarını tamamlaması ve düzenlenecek Sivas Kongresi'ne gönderilecek temcilcilerin seçilmesi.
 
 ## Kaynaklar
 

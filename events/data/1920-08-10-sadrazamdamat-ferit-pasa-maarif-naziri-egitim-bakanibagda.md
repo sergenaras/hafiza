@@ -1,10 +1,10 @@
 ---
-title: "SadrazamDamat Ferit Paşa, Maarif Nazırı (Eğitim Bakanı)Bağda..."
+title: "Sadrazam Damat Ferit Paşa, Maarif Nazırı (Eğitim Bakanı)Bağdatlı Mehmed Hâdî Paşa, büyükelçi Reşat…"
 date: 1920-08-10
 category: tarih
 ---
 
-SadrazamDamat Ferit Paşa, Maarif Nazırı (Eğitim Bakanı)Bağdatlı Mehmed Hâdî Paşa, büyükelçiReşat Halisve Şura-yı Devlet reisiRıza Tevfik'inSevr Antlaşması'nı imzalamaları.
+Sadrazam Damat Ferit Paşa, Maarif Nazırı (Eğitim Bakanı)Bağdatlı Mehmed Hâdî Paşa, büyükelçi Reşat Halisve Şura-yı Devlet reisi Rıza Tevfik'in Sevr Antlaşması'nı imzalamaları.
 
 ## Kaynaklar
 

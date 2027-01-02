@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininAntalya'yı işgali"
+title: "İtalyan birliklerinin Antalya'yı işgali"
 date: 1919-03-28
 category: tarih
 ---
 
-İtalyan birliklerininAntalya'yı işgali.
+İtalyan birliklerinin Antalya'yı işgali.
 
 ## Kaynaklar
 

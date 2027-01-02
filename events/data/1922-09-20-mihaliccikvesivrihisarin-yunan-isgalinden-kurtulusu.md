@@ -1,10 +1,10 @@
 ---
-title: "MihalıççıkveSivrihisar'ın Yunan işgalinden kurtuluşu"
+title: "Mihalıççıkve Sivrihisar'ın Yunan işgalinden kurtuluşu.Balkan Savaşı'nda Yunanistan'ın eline geçmiş…"
 date: 1922-09-20
 category: tarih
 ---
 
-MihalıççıkveSivrihisar'ın Yunan işgalinden kurtuluşu.Balkan Savaşı'ndaYunanistan'ın eline geçmiş bulunanBozcaada'nın alınması.
+Mihalıççıkve Sivrihisar'ın Yunan işgalinden kurtuluşu.Balkan Savaşı'nda Yunanistan'ın eline geçmiş bulunan Bozcaada'nın alınması.
 
 ## Kaynaklar
 

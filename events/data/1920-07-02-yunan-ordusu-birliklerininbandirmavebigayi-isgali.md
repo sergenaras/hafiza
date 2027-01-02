@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininBandırmaveBiga'yı işgali"
+title: "Yunan ordusu birliklerinin Bandırmave Biga'yı işgali"
 date: 1920-07-02
 category: tarih
 ---
 
-Yunan ordusu birliklerininBandırmaveBiga'yı işgali.
+Yunan ordusu birliklerinin Bandırmave Biga'yı işgali.
 
 ## Kaynaklar
 

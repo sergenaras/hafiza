@@ -1,10 +1,10 @@
 ---
-title: "Hilafet Ordusu hareketininSafranbolu'ya yayılması"
+title: "Hilafet Ordusu hareketinin Safranbolu'ya yayılması"
 date: 1920-04-25
 category: tarih
 ---
 
-Hilafet Ordusu hareketininSafranbolu'ya yayılması.
+Hilafet Ordusu hareketinin Safranbolu'ya yayılması.
 
 ## Kaynaklar
 

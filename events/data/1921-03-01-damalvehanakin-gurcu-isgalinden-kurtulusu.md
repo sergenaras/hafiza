@@ -1,10 +1,10 @@
 ---
-title: "DamalveHanak'ın Gürcü işgalinden kurtuluşu"
+title: "Damalve Hanak'ın Gürcü işgalinden kurtuluşu"
 date: 1921-03-01
 category: tarih
 ---
 
-DamalveHanak'ın Gürcü işgalinden kurtuluşu.
+Damalve Hanak'ın Gürcü işgalinden kurtuluşu.
 
 ## Kaynaklar
 

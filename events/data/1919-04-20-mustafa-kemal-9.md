@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal,
-    9"
+title: "Mustafa Kemal, 9"
 date: 1919-04-20
 category: tarih
 ---
 
-Mustafa Kemal,
-    9. Ordu Müfettişliği'ne atandı.
+Mustafa Kemal, 9. Ordu Müfettişliği'ne atandı.
 
 ## Kaynaklar
 

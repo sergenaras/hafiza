@@ -4,8 +4,7 @@ date: 1922-08-31
 category: tarih
 ---
 
-Kütahya kurtuldu. Belediyeye Türk Bayrağı
-    çekildi.
+Kütahya kurtuldu. Belediyeye Türk Bayrağı çekildi.
 
 ## Kaynaklar
 

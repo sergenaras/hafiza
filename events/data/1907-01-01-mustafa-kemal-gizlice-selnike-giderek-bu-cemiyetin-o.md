@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal, gizlice Selânik'e giderek, bu cemiyetin
-    o..."
+title: "Mustafa Kemal, gizlice Selânik'e giderek, bu cemiyetin orada bir şubesini açtı"
 date: 1907-01-01
 category: tarih
 ---
 
-Mustafa Kemal, gizlice Selânik'e giderek, bu cemiyetin
-    orada bir şubesini açtı.
+Mustafa Kemal, gizlice Selânik'e giderek, bu cemiyetin orada bir şubesini açtı.
 
 ## Kaynaklar
 

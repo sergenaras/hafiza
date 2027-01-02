@@ -1,12 +1,10 @@
 ---
-title: "Atamızın tabutu, yapılan büyük bir törenle
-    bugünkü Anıt-..."
+title: "Atamızın tabutu, yapılan büyük bir törenle bugünkü Anıt-Kabre kaldırıldı"
 date: 1953-11-10
 category: tarih
 ---
 
-Atamızın tabutu, yapılan büyük bir törenle
-    bugünkü Anıt-Kabre kaldırıldı.
+Atamızın tabutu, yapılan büyük bir törenle bugünkü Anıt-Kabre kaldırıldı.
 
 ## Kaynaklar
 

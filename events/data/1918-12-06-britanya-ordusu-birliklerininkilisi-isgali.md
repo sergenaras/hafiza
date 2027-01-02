@@ -1,10 +1,10 @@
 ---
-title: "Britanya ordusu birliklerininKilis'i işgali"
+title: "Britanya ordusu birliklerinin Kilis'i işgali"
 date: 1918-12-06
 category: tarih
 ---
 
-Britanya ordusu birliklerininKilis'i işgali.
+Britanya ordusu birliklerinin Kilis'i işgali.
 
 ## Kaynaklar
 

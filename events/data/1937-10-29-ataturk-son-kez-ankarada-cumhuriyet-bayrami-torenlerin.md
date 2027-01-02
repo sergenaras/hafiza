@@ -1,12 +1,10 @@
 ---
-title: "Atatürk, son kez Ankara'da Cumhuriyet Bayramı
-    törenlerin..."
+title: "Atatürk, son kez Ankara'da Cumhuriyet Bayramı törenlerine katıldı"
 date: 1937-10-29
 category: tarih
 ---
 
-Atatürk, son kez Ankara'da Cumhuriyet Bayramı
-    törenlerine katıldı.
+Atatürk, son kez Ankara'da Cumhuriyet Bayramı törenlerine katıldı.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininTurgutlu'yu işgali"
+title: "Yunan ordusu birliklerinin Turgutlu'yu işgali"
 date: 1919-05-29
 category: tarih
 ---
 
-Yunan ordusu birliklerininTurgutlu'yu işgali.
+Yunan ordusu birliklerinin Turgutlu'yu işgali.
 
 ## Kaynaklar
 

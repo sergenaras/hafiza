@@ -1,5 +1,5 @@
 ---
-title: "Manisa,Selçuk,Kemalpaşa,Burhaniye,Havran,Edremit'in Yunan iş..."
+title: "Manisa,Selçuk,Kemalpaşa,Burhaniye,Havran,Edremit'in Yunan işgalinden kurtuluşu"
 date: 1922-09-08
 category: tarih
 ---

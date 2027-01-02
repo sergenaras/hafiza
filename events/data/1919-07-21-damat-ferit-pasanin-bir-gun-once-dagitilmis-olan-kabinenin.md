@@ -1,5 +1,5 @@
 ---
-title: "Damat Ferit Paşa'nın bir gün önce dağıtılmış olan kabinenin..."
+title: "Damat Ferit Paşa'nın bir gün önce dağıtılmış olan kabinenin yerine ilk sadaretinin üçüncü kabinesini…"
 date: 1919-07-21
 category: tarih
 ---

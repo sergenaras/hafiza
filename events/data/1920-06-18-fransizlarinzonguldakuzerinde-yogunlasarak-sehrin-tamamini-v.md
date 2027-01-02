@@ -1,10 +1,10 @@
 ---
-title: "FransızlarınZonguldaküzerinde yoğunlaşarak şehrin tamamını v..."
+title: "Fransızların Zonguldaküzerinde yoğunlaşarak şehrin tamamını ve resmen işgal etmeleri"
 date: 1920-06-18
 category: tarih
 ---
 
-FransızlarınZonguldaküzerinde yoğunlaşarak şehrin tamamını ve resmen işgal etmeleri.
+Fransızların Zonguldaküzerinde yoğunlaşarak şehrin tamamını ve resmen işgal etmeleri.
 
 ## Kaynaklar
 

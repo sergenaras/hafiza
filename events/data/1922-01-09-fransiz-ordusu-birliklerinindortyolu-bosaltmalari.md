@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininDörtyol'u boşaltmaları"
+title: "Fransız ordusu birliklerinin Dörtyol'u boşaltmaları"
 date: 1922-01-09
 category: tarih
 ---
 
-Fransız ordusu birliklerininDörtyol'u boşaltmaları.
+Fransız ordusu birliklerinin Dörtyol'u boşaltmaları.
 
 ## Kaynaklar
 

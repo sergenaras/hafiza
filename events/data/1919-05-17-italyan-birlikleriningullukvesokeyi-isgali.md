@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininGüllükveSöke'yi işgali"
+title: "İtalyan birliklerinin Güllükve Söke'yi işgali"
 date: 1919-05-17
 category: tarih
 ---
 
-İtalyan birliklerininGüllükveSöke'yi işgali.
+İtalyan birliklerinin Güllükve Söke'yi işgali.
 
 ## Kaynaklar
 

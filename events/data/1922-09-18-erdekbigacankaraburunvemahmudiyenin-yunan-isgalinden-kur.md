@@ -1,10 +1,10 @@
 ---
-title: "Erdek,Biga,Çan,KaraburunveMahmudiye'nin Yunan işgalinden kur..."
+title: "Erdek,Biga,Çan,Karaburunve Mahmudiye'nin Yunan işgalinden kurtuluşu"
 date: 1922-09-18
 category: tarih
 ---
 
-Erdek,Biga,Çan,KaraburunveMahmudiye'nin Yunan işgalinden kurtuluşu.
+Erdek,Biga,Çan,Karaburunve Mahmudiye'nin Yunan işgalinden kurtuluşu.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininUşakveAfyonkarahisar'ı işgali"
+title: "Yunan ordusu birliklerinin Uşakve Afyonkarahisar'ı işgali"
 date: 1920-08-28
 category: tarih
 ---
 
-Yunan ordusu birliklerininUşakveAfyonkarahisar'ı işgali.
+Yunan ordusu birliklerinin Uşakve Afyonkarahisar'ı işgali.
 
 ## Kaynaklar
 

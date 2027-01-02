@@ -1,10 +1,10 @@
 ---
-title: "Fransız veYunan ordusubirliklerininMeriçnehrinin doğusuna ge..."
+title: "Fransız ve Yunan ordusubirliklerinin Meriçnehrinin doğusuna geçerek Uzunköprü'yü ve Trakyademiryolu…"
 date: 1918-11-14
 category: tarih
 ---
 
-Fransız veYunan ordusubirliklerininMeriçnehrinin doğusuna geçerekUzunköprü'yü veTrakyademiryolu hattınınÇatalcaHadımköy'e kadar uzanan bölümünü işgali.
+Fransız ve Yunan ordusubirliklerinin Meriçnehrinin doğusuna geçerek Uzunköprü'yü ve Trakyademiryolu hattının Çatalca Hadımköy'e kadar uzanan bölümünü işgali.
 
 ## Kaynaklar
 

@@ -1,12 +1,10 @@
 ---
-title: "Lozan Konferansı, önemli görüş ayrılıkları
-    nedeniyle kes..."
+title: "Lozan Konferansı, önemli görüş ayrılıkları nedeniyle kesildi"
 date: 1923-02-04
 category: tarih
 ---
 
-Lozan Konferansı, önemli görüş ayrılıkları
-    nedeniyle kesildi.
+Lozan Konferansı, önemli görüş ayrılıkları nedeniyle kesildi.
 
 ## Kaynaklar
 

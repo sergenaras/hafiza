@@ -1,5 +1,5 @@
 ---
-title: "Ankara müftüsü Rifat Börekçi'nin 153 müftünün de imzaladığı..."
+title: "Ankara müftüsü Rifat Börekçi'nin 153 müftünün de imzaladığı Ankara fetvasıyla Şeyhülislam'a karşılık…"
 date: 1920-04-10
 category: tarih
 ---

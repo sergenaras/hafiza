@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininAdana,CeyhanveTarsus'u boşaltmal..."
+title: "Fransız ordusu birliklerinin Adana,Ceyhanve Tarsus'u boşaltmaları"
 date: 1922-01-05
 category: tarih
 ---
 
-Fransız ordusu birliklerininAdana,CeyhanveTarsus'u boşaltmaları.
+Fransız ordusu birliklerinin Adana,Ceyhanve Tarsus'u boşaltmaları.
 
 ## Kaynaklar
 

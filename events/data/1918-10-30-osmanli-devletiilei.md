@@ -1,10 +1,10 @@
 ---
-title: "Osmanlı DevletiileI"
+title: "Osmanlı Devleti ile I"
 date: 1918-10-30
 category: tarih
 ---
 
-Osmanlı DevletiileI. Dünya Savaşı galibi ülkelerarasında savaşı sona erdirenMondros Mütarekesi'nin imzalanması.
+Osmanlı Devleti ile I. Dünya Savaşı galibi ülkelerarasında savaşı sona erdiren Mondros Mütarekesi'nin imzalanması.
 
 ## Kaynaklar
 

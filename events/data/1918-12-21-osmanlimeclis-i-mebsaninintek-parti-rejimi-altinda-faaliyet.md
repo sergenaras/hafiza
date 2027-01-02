@@ -1,10 +1,10 @@
 ---
-title: "OsmanlıMeclis-i Mebûsanınıntek parti rejimi altında faaliyet..."
+title: "Osmanlı Meclis-i Mebûsanınıntek parti rejimi altında faaliyet göstermiş1914-1918 dönemininpadişah…"
 date: 1918-12-21
 category: tarih
 ---
 
-OsmanlıMeclis-i Mebûsanınıntek parti rejimi altında faaliyet göstermiş1914-1918 dönemininpadişah tarafından sona erdirilmesi.
+Osmanlı Meclis-i Mebûsanınıntek parti rejimi altında faaliyet göstermiş1914-1918 dönemininpadişah tarafından sona erdirilmesi.
 
 ## Kaynaklar
 

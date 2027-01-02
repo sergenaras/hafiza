@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa, Temsil Heyeti ile Sivas
-    üzerinden An..."
+title: "Mustafa Kemal Paşa, Temsil Heyeti ile Sivas üzerinden Ankara'ya geldi"
 date: 1919-12-27
 category: tarih
 ---
 
-Mustafa Kemal Paşa, Temsil Heyeti ile Sivas
-    üzerinden Ankara'ya geldi.
+Mustafa Kemal Paşa, Temsil Heyeti ile Sivas üzerinden Ankara'ya geldi.
 
 ## Kaynaklar
 

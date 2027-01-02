@@ -1,10 +1,10 @@
 ---
-title: "BolvadinveÇay'ın Yunan işgalinden kurtuluşu"
+title: "Bolvadinve Çay'ın Yunan işgalinden kurtuluşu.Balkan Savaşı'nda Yunanistan'ın eline geçmiş bulunan…"
 date: 1922-09-24
 category: tarih
 ---
 
-BolvadinveÇay'ın Yunan işgalinden kurtuluşu.Balkan Savaşı'ndaYunanistan'ın eline geçmiş bulunanGökçeada'nın alınması.
+Bolvadinve Çay'ın Yunan işgalinden kurtuluşu.Balkan Savaşı'nda Yunanistan'ın eline geçmiş bulunan Gökçeada'nın alınması.
 
 ## Kaynaklar
 

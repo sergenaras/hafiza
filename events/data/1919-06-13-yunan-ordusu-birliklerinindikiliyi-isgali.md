@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininDikili'yi işgali"
+title: "Yunan ordusu birliklerinin Dikili'yi işgali"
 date: 1919-06-13
 category: tarih
 ---
 
-Yunan ordusu birliklerininDikili'yi işgali.
+Yunan ordusu birliklerinin Dikili'yi işgali.
 
 ## Kaynaklar
 

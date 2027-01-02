@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininÖdemiş'i işgali"
+title: "Yunan ordusu birliklerinin Ödemiş'i işgali"
 date: 1919-06-01
 category: tarih
 ---
 
-Yunan ordusu birliklerininÖdemiş'i işgali.
+Yunan ordusu birliklerinin Ödemiş'i işgali.
 
 ## Kaynaklar
 

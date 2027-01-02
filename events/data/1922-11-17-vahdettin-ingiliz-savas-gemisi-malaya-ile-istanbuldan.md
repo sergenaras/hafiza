@@ -1,12 +1,10 @@
 ---
-title: "Vahdettin, İngiliz savaş gemisi Malaya ile
-    İstanbul'dan..."
+title: "Vahdettin, İngiliz savaş gemisi Malaya ile İstanbul'dan ayrıldı"
 date: 1922-11-17
 category: tarih
 ---
 
-Vahdettin, İngiliz savaş gemisi Malaya ile
-    İstanbul'dan ayrıldı.
+Vahdettin, İngiliz savaş gemisi Malaya ile İstanbul'dan ayrıldı.
 
 ## Kaynaklar
 

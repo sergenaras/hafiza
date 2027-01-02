@@ -1,10 +1,10 @@
 ---
-title: "Bir gün önce kabinesini yenilemek amacıyla istifa etmiş bulu..."
+title: "Bir gün önce kabinesini yenilemek amacıyla istifa etmiş bulunan Damat Ferit Paşa'nın son hükûmetini…"
 date: 1920-07-31
 category: tarih
 ---
 
-Bir gün önce kabinesini yenilemek amacıyla istifa etmiş bulunanDamat Ferit Paşa'nın son hükûmetini kurması.
+Bir gün önce kabinesini yenilemek amacıyla istifa etmiş bulunan Damat Ferit Paşa'nın son hükûmetini kurması.
 
 ## Kaynaklar
 

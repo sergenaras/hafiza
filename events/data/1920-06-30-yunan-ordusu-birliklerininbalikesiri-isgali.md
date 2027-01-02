@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininBalıkesir'ı işgali"
+title: "Yunan ordusu birliklerinin Balıkesir'ı işgali"
 date: 1920-06-30
 category: tarih
 ---
 
-Yunan ordusu birliklerininBalıkesir'ı işgali.
+Yunan ordusu birliklerinin Balıkesir'ı işgali.
 
 ## Kaynaklar
 

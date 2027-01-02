@@ -1,10 +1,10 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniFeke'y..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Feke'yi terk etmek zorunda bırakmaları"
 date: 1921-03-22
 category: tarih
 ---
 
-Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniFeke'yi terk etmek zorunda bırakmaları.
+Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Feke'yi terk etmek zorunda bırakmaları.
 
 ## Kaynaklar
 

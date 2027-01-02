@@ -1,10 +1,10 @@
 ---
-title: "Britanya birliklerininBatum'u işgali"
+title: "Britanya birliklerinin Batum'u işgali"
 date: 1918-12-23
 category: tarih
 ---
 
-Britanya birliklerininBatum'u işgali.
+Britanya birliklerinin Batum'u işgali.
 
 ## Kaynaklar
 

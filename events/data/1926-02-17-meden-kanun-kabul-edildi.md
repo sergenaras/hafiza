@@ -4,8 +4,7 @@ date: 1926-02-17
 category: tarih
 ---
 
-Medenî Kanun kabul edildi. Türk kadını medenî
-    haklara kavuştu. Çok evlilik yasaklandı. Hukuk düzenimiz çağdaşlaştınldı.
+Medenî Kanun kabul edildi. Türk kadını medenî haklara kavuştu. Çok evlilik yasaklandı. Hukuk düzenimiz çağdaşlaştınldı.
 
 ## Kaynaklar
 

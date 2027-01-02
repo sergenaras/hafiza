@@ -4,9 +4,7 @@ date: 1924-03-03
 category: tarih
 ---
 
-Eğitimi birleştiren yasa kabul edildi. Halifelik
-    kaldırıldı. Osmanlı hanedanı Türkiye Cumhuriyeti sınırları dışına
-    çıkartıldı.
+Eğitimi birleştiren yasa kabul edildi. Halifelik kaldırıldı. Osmanlı hanedanı Türkiye Cumhuriyeti sınırları dışına çıkartıldı.
 
 ## Kaynaklar
 

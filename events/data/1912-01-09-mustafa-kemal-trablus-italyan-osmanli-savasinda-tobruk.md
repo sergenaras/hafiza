@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal, Trablus-İtalyan-Osmanlı
-    Savaşı'nda Tobruk..."
+title: "Mustafa Kemal, Trablus-İtalyan-Osmanlı Savaşı'nda Tobruk saldırısını başarıyla yürüttü"
 date: 1912-01-09
 category: tarih
 ---
 
-Mustafa Kemal, Trablus-İtalyan-Osmanlı
-    Savaşı'nda Tobruk saldırısını başarıyla yürüttü.
+Mustafa Kemal, Trablus-İtalyan-Osmanlı Savaşı'nda Tobruk saldırısını başarıyla yürüttü.
 
 ## Kaynaklar
 

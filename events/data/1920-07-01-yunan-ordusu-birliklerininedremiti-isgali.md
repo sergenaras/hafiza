@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininEdremit'i işgali"
+title: "Yunan ordusu birliklerinin Edremit'i işgali"
 date: 1920-07-01
 category: tarih
 ---
 
-Yunan ordusu birliklerininEdremit'i işgali.
+Yunan ordusu birliklerinin Edremit'i işgali.
 
 ## Kaynaklar
 

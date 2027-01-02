@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininAydın-Turgutludemiryolu hattını..."
+title: "İngiliz ordusu birliklerinin Aydın-Turgutludemiryolu hattını işgali"
 date: 1919-02-01
 category: tarih
 ---
 
-İngiliz ordusu birliklerininAydın-Turgutludemiryolu hattını işgali.
+İngiliz ordusu birliklerinin Aydın-Turgutludemiryolu hattını işgali.
 
 ## Kaynaklar
 

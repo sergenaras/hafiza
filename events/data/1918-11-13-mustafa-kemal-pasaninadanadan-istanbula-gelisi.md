@@ -1,10 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa'nınAdana'dan İstanbul'a gelişi"
+title: "Mustafa Kemal Paşa'nın Adana'dan İstanbul'a gelişi"
 date: 1918-11-13
 category: tarih
 ---
 
-Mustafa Kemal Paşa'nınAdana'dan İstanbul'a gelişi.
+Mustafa Kemal Paşa'nın Adana'dan İstanbul'a gelişi.
 
 ## Kaynaklar
 

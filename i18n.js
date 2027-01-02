@@ -1,21 +1,22 @@
+const LANG_STORAGE_KEY = 'cetveldenerede_lang';
+
 window.i18n = {
     currentLanguage: window.ENV.DEFAULT_LANGUAGE,
-    
+
     translations: {
         tr: {
-            // App
-            appName: 'Hafıza Cetveli',
+            appName: 'CetveldeNerede',
+            pageTitle: 'CetveldeNerede — Tarih ve Olay Zaman Çizelgesi',
             loading: 'Yükleniyor...',
             addEvent: '+ Olay Ekle',
-            goToDate: 'Tarihe Git', 
-            
-            // Zoom levels
+            goToDate: 'Tarihe Git',
+            goToLatest: 'Son Olay',
+
             zoomLevel1: 'Yıllar',
             zoomLevel2: 'Aylar',
             zoomLevel3: 'Günler',
             zoomLevel4: 'Saatler',
-            
-            // Months
+
             months: {
                 full: [
                     'Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran',
@@ -26,18 +27,16 @@ window.i18n = {
                     'Tem', 'Ağu', 'Eyl', 'Eki', 'Kas', 'Ara'
                 ]
             },
-            
-            // Days of week
+
             days: {
                 full: [
                     'Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'
                 ],
                 short: ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt']
             },
-            
-            // Categories
+
             categories: {
-                all: 'Tümü', 
+                all: 'Tümü',
                 teknoloji: 'Teknoloji',
                 bilim: 'Bilim',
                 tarih: 'Tarih',
@@ -47,54 +46,77 @@ window.i18n = {
                 diğer: 'Diğer',
                 film: 'Film'
             },
-            
-            // Time references
+
             today: 'Bugün',
-            now: 'Şimdi', 
-            
-            // Errors
+            now: 'Şimdi',
+
             errorLoading: 'Olaylar yüklenirken hata oluştu',
             errorNoEvents: 'Henüz olay eklenmemiş',
-            
-            // Modal
+
             closeModal: 'Kapat',
 
-            // Panel
             panel: {
                 detailsTitle: 'Olay Detayları',
                 listTitle: 'Olay Listesi',
-                editLink: '(Bu Olayı Düzenle)',
+                editLink: 'Düzenle',
                 detailsPlaceholder: 'Olay Listesi üzerinden seçilen bir olayın detayları burada görünecektir.',
-                noEventsFound: 'Bu kategoride olay bulunamadı.'
+                noEventsFound: 'Bu kategoride olay bulunamadı.',
+                noSearchResults: 'Aramanızla eşleşen olay bulunamadı.',
+                searchPlaceholder: 'Başlık, açıklama veya yıl ara...',
+                clearSearch: 'Aramayı temizle',
+                shareLink: 'Bağlantıyı Kopyala',
+                linkCopied: 'Kopyalandı!'
             },
-            
-            // Buttons
+
+            details: {
+                sourcesTitle: 'Kaynaklar'
+            },
+
+            timeline: {
+                canvasAriaLabel: 'Etkileşimli tarih ve olay zaman çizelgesi'
+            },
+
+            modal: {
+                newTitle: 'Yeni Olay Ekle',
+                editTitle: 'Olayı Düzenle',
+                title: 'Başlık',
+                date: 'Tarih',
+                time: 'Saat (İsteğe bağlı)',
+                category: 'Kategori',
+                selectPlaceholder: 'Seçiniz',
+                otherCategory: 'Özel Kategori',
+                description: 'Açıklama',
+                sources: 'Kaynaklar',
+                sourcesPlaceholder: '- https://ornek.com\n- https://digerornek.com',
+                cancel: 'İptal',
+                create: 'Oluştur',
+                update: 'Güncelle'
+            },
+
             buttons: {
                 edit: 'Düzenle',
                 delete: 'Sil'
             },
 
-            // Sort
             sort: {
                 newest: 'En Yeni Üstte',
                 oldest: 'En Eski Üstte'
             }
         },
-        
+
         en: {
-            // App
-            appName: 'Memory Timeline',
+            appName: 'CetveldeNerede',
+            pageTitle: 'CetveldeNerede — Event Timeline',
             loading: 'Loading...',
             addEvent: '+ Add Event',
             goToDate: 'Go to Date',
-            
-            // Zoom levels
+            goToLatest: 'Latest',
+
             zoomLevel1: 'Years',
             zoomLevel2: 'Months',
             zoomLevel3: 'Days',
             zoomLevel4: 'Hours',
-            
-            // Months
+
             months: {
                 full: [
                     'January', 'February', 'March', 'April', 'May', 'June',
@@ -105,16 +127,14 @@ window.i18n = {
                     'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
                 ]
             },
-            
-            // Days of week
+
             days: {
                 full: [
                     'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'
                 ],
                 short: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat']
             },
-            
-            // Categories
+
             categories: {
                 all: 'All',
                 teknoloji: 'Technology',
@@ -126,46 +146,69 @@ window.i18n = {
                 diğer: 'Other',
                 film: 'Film'
             },
-            
-            // Time references
+
             today: 'Today',
             now: 'Now',
-            
-            // Errors
+
             errorLoading: 'Error loading events',
             errorNoEvents: 'No events yet',
-            
-            // Modal
+
             closeModal: 'Close',
 
-            // Panel
             panel: {
                 detailsTitle: 'Event Details',
                 listTitle: 'Event List',
-                editLink: '(Edit This Event)',
+                editLink: 'Edit',
                 detailsPlaceholder: 'Details for a selected event from the list will appear here.',
-                noEventsFound: 'No events found in this category.'
+                noEventsFound: 'No events found in this category.',
+                noSearchResults: 'No events match your search.',
+                searchPlaceholder: 'Search title, description, or year...',
+                clearSearch: 'Clear search',
+                shareLink: 'Copy Link',
+                linkCopied: 'Copied!'
             },
-            
-            // Buttons
+
+            details: {
+                sourcesTitle: 'Sources'
+            },
+
+            timeline: {
+                canvasAriaLabel: 'Interactive historical event timeline'
+            },
+
+            modal: {
+                newTitle: 'Add New Event',
+                editTitle: 'Edit Event',
+                title: 'Title',
+                date: 'Date',
+                time: 'Time (Optional)',
+                category: 'Category',
+                selectPlaceholder: 'Select...',
+                otherCategory: 'Custom Category',
+                description: 'Description',
+                sources: 'Sources',
+                sourcesPlaceholder: '- https://example.com\n- https://anotherexample.com',
+                cancel: 'Cancel',
+                create: 'Create',
+                update: 'Update'
+            },
+
             buttons: {
                 edit: 'Edit',
                 delete: 'Delete'
             },
 
-            // Sort
             sort: {
                 newest: 'Newest First',
                 oldest: 'Oldest First'
             }
         }
     },
-    
-    // Get translation
+
     t(key) {
         const keys = key.split('.');
         let value = this.translations[this.currentLanguage];
-        
+
         for (const k of keys) {
             if (value && typeof value === 'object') {
                 value = value[k];
@@ -173,37 +216,47 @@ window.i18n = {
                 return key;
             }
         }
-        
+
         return value || key;
     },
-    
+
     setLanguage(lang) {
-        if (this.translations[lang]) {
-            this.currentLanguage = lang;
-            this.updateDOM();
+        if (!this.translations[lang]) return;
+        this.currentLanguage = lang;
+        try {
+            localStorage.setItem(LANG_STORAGE_KEY, lang);
+        } catch (e) {
+            // Ignore storage errors in restricted contexts
         }
+        document.documentElement.lang = lang;
+        document.title = this.t('pageTitle');
+        this.updateDOM();
     },
-    
+
     updateDOM() {
         document.querySelectorAll('[data-i18n]').forEach(element => {
             const key = element.getAttribute('data-i18n');
-            if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
-                 if(element.placeholder) element.placeholder = this.t(key);
-            } else {
-                element.textContent = this.t(key);
-            }
+            element.textContent = this.t(key);
+        });
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(element => {
+            const key = element.getAttribute('data-i18n-placeholder');
+            element.placeholder = this.t(key);
+        });
+        document.querySelectorAll('[data-i18n-aria-label]').forEach(element => {
+            const key = element.getAttribute('data-i18n-aria-label');
+            element.setAttribute('aria-label', this.t(key));
         });
     },
-    
+
     formatDate(date, format = 'full') {
         if (!(date instanceof Date)) {
             date = new Date(date);
         }
-        
+
         const day = date.getDate();
         const month = date.getMonth();
         const year = date.getFullYear();
-        
+
         if (format === 'full') {
             return `${day} ${this.t('months.full')[month]} ${year}`;
         } else if (format === 'short') {
@@ -211,13 +264,22 @@ window.i18n = {
         } else if (format === 'yearMonth') {
             return `${this.t('months.full')[month]} ${year}`;
         }
-        
+
         return date.toLocaleString(this.currentLanguage);
     }
 };
 
 function initI18n() {
-    window.i18n.updateDOM();
+    let savedLang = window.ENV.DEFAULT_LANGUAGE;
+    try {
+        const stored = localStorage.getItem(LANG_STORAGE_KEY);
+        if (stored && window.i18n.translations[stored]) {
+            savedLang = stored;
+        }
+    } catch (e) {
+        // Ignore storage errors
+    }
+    window.i18n.setLanguage(savedLang);
 }
 
 window.t = (key) => window.i18n.t(key);

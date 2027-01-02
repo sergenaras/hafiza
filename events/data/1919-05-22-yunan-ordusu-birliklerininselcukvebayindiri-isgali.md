@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininSelçukveBayındır'ı işgali"
+title: "Yunan ordusu birliklerinin Selçukve Bayındır'ı işgali"
 date: 1919-05-22
 category: tarih
 ---
 
-Yunan ordusu birliklerininSelçukveBayındır'ı işgali.
+Yunan ordusu birliklerinin Selçukve Bayındır'ı işgali.
 
 ## Kaynaklar
 

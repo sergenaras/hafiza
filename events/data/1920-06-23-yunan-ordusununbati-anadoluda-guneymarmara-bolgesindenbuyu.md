@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusununBatı Anadolu'da güneyMarmara Bölgesi'ndenBüyü..."
+title: "Yunan ordusunun Batı Anadolu'da güney Marmara Bölgesi'nden Büyük Menderes Nehri'ne kadar uzanan bir…"
 date: 1920-06-23
 category: tarih
 ---
 
-Yunan ordusununBatı Anadolu'da güneyMarmara Bölgesi'ndenBüyük Menderes Nehri'ne kadar uzanan bir hatta geniş çaplı bir taarruza geçmesi.
+Yunan ordusunun Batı Anadolu'da güney Marmara Bölgesi'nden Büyük Menderes Nehri'ne kadar uzanan bir hatta geniş çaplı bir taarruza geçmesi.
 
 ## Kaynaklar
 

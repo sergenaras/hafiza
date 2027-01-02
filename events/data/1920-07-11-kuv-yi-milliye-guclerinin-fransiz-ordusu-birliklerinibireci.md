@@ -1,10 +1,10 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniBireci..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Birecik'i terk etmek zorunda bırakmaları"
 date: 1920-07-11
 category: tarih
 ---
 
-Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniBirecik'i terk etmek zorunda bırakmaları.
+Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Birecik'i terk etmek zorunda bırakmaları.
 
 ## Kaynaklar
 

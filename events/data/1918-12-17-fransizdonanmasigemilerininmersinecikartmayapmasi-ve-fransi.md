@@ -1,10 +1,10 @@
 ---
-title: "FransızdonanmasıgemilerininMersin'eçıkartmayapması ve Fransı..."
+title: "Fransızdonanmasıgemilerinin Mersin'eçıkartmayapması ve Fransız ordusu birliklerinin şehri işgali"
 date: 1918-12-17
 category: tarih
 ---
 
-FransızdonanmasıgemilerininMersin'eçıkartmayapması ve Fransız ordusu birliklerinin şehri işgali.
+Fransızdonanmasıgemilerinin Mersin'eçıkartmayapması ve Fransız ordusu birliklerinin şehri işgali.
 
 ## Kaynaklar
 

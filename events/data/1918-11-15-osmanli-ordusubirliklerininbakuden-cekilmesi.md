@@ -1,10 +1,10 @@
 ---
-title: "Osmanlı ordusubirliklerininBakü'den çekilmesi"
+title: "Osmanlı ordusubirliklerinin Bakü'den çekilmesi"
 date: 1918-11-15
 category: tarih
 ---
 
-Osmanlı ordusubirliklerininBakü'den çekilmesi. Şehrin takip eden günlerde Britanya birlikleri tarafından işgali.
+Osmanlı ordusubirliklerinin Bakü'den çekilmesi. Şehrin takip eden günlerde Britanya birlikleri tarafından işgali.
 
 ## Kaynaklar
 

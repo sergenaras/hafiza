@@ -1,10 +1,10 @@
 ---
-title: "Hilafet Ordusu hareketininGerede'ye yayılması"
+title: "Hilafet Ordusu hareketinin Gerede'ye yayılması"
 date: 1920-04-20
 category: tarih
 ---
 
-Hilafet Ordusu hareketininGerede'ye yayılması
+Hilafet Ordusu hareketinin Gerede'ye yayılması
 
 ## Kaynaklar
 

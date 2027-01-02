@@ -1,10 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa'nınSamsun'a ayak basması"
+title: "Mustafa Kemal Paşa'nın Samsun'a ayak basması"
 date: 1919-05-19
 category: tarih
 ---
 
-Mustafa Kemal Paşa'nınSamsun'a ayak basması.
+Mustafa Kemal Paşa'nın Samsun'a ayak basması.
 
 ## Kaynaklar
 

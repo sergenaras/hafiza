@@ -1,5 +1,5 @@
 ---
-title: "Hulusi Salih Paşa'nın sadrazamlığa getirilerek kabinesi kurm..."
+title: "Hulusi Salih Paşa'nın sadrazamlığa getirilerek kabinesi kurması"
 date: 1920-03-08
 category: tarih
 ---

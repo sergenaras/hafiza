@@ -1,10 +1,10 @@
 ---
-title: "Sandıklı,Haymana,Mudanya,KırkağaçveUrla'nın Yunan işgalinden..."
+title: "Sandıklı,Haymana,Mudanya,Kırkağaçve Urla'nın Yunan işgalinden kurtuluşu"
 date: 1922-09-12
 category: tarih
 ---
 
-Sandıklı,Haymana,Mudanya,KırkağaçveUrla'nın Yunan işgalinden kurtuluşu.
+Sandıklı,Haymana,Mudanya,Kırkağaçve Urla'nın Yunan işgalinden kurtuluşu.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "Güney'de Fransız işgal bölgesininPozantıveGülek Boğazı'na ka..."
+title: "Güney'de Fransız işgal bölgesinin Pozantıve Gülek Boğazı'na kadar genişletilerek Çukurova'nın tamamı…"
 date: 1918-12-27
 category: tarih
 ---
 
-Güney'de Fransız işgal bölgesininPozantıveGülek Boğazı'na kadar genişletilerekÇukurova'nın tamamı üzerinde işgalin tamamlanması.
+Güney'de Fransız işgal bölgesinin Pozantıve Gülek Boğazı'na kadar genişletilerek Çukurova'nın tamamı üzerinde işgalin tamamlanması.
 
 ## Kaynaklar
 

@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininMardin'i bir günlük işgal deneme..."
+title: "Fransız ordusu birliklerinin Mardin'i bir günlük işgal denemesi, şiddetli direnişle karşılaşacaklarını…"
 date: 1919-11-21
 category: tarih
 ---
 
-Fransız ordusu birliklerininMardin'i bir günlük işgal denemesi, şiddetli direnişle karşılaşacaklarını fark ederek aynı gün şehri terk etmek zorunda kalmaları.
+Fransız ordusu birliklerinin Mardin'i bir günlük işgal denemesi, şiddetli direnişle karşılaşacaklarını fark ederek aynı gün şehri terk etmek zorunda kalmaları.
 
 ## Kaynaklar
 

@@ -4,7 +4,7 @@ date: 1921-09-13
 category: tarih
 ---
 
-Sakarya Meydan Muharebesi'nin Türk zaferi ile sona erişi. Hemen ardındanİtalyanlarınAnadolu'yu terk edişi.
+Sakarya Meydan Muharebesi'nin Türk zaferi ile sona erişi. Hemen ardındanİtalyanların Anadolu'yu terk edişi.
 
 ## Kaynaklar
 

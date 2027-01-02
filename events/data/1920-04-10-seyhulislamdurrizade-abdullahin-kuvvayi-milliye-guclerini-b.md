@@ -1,10 +1,10 @@
 ---
-title: "ŞeyhülislamDürrizade Abdullah'ın Kuvvayı Milliye güçlerini b..."
+title: "Şeyhülislam Dürrizade Abdullah'ın Kuvvayı Milliye güçlerini bir fetva ile Kâfir ilan etmesi ve…"
 date: 1920-04-10
 category: tarih
 ---
 
-ŞeyhülislamDürrizade Abdullah'ın Kuvvayı Milliye güçlerini bir fetva ile Kâfir ilan etmesi ve liderlerini ölüme mahkûm etmesi.
+Şeyhülislam Dürrizade Abdullah'ın Kuvvayı Milliye güçlerini bir fetva ile Kâfir ilan etmesi ve liderlerini ölüme mahkûm etmesi.
 
 ## Kaynaklar
 

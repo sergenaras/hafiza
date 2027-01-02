@@ -1,10 +1,10 @@
 ---
-title: "Fransız askerlerininKaradeniz Ereğlisi'nden çekilmeleri"
+title: "Fransız askerlerinin Karadeniz Ereğlisi'nden çekilmeleri"
 date: 1920-06-08
 category: tarih
 ---
 
-Fransız askerlerininKaradeniz Ereğlisi'nden çekilmeleri.
+Fransız askerlerinin Karadeniz Ereğlisi'nden çekilmeleri.
 
 ## Kaynaklar
 

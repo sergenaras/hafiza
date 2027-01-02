@@ -1,10 +1,10 @@
 ---
-title: "Manyas,Karacabey,Mustafakemalpaşa,BergamaveDikili'nin Yunan..."
+title: "Manyas,Karacabey,Mustafakemalpaşa,Bergamave Dikili'nin Yunan işgalinden kurtuluşu"
 date: 1922-09-14
 category: tarih
 ---
 
-Manyas,Karacabey,Mustafakemalpaşa,BergamaveDikili'nin Yunan işgalinden kurtuluşu.
+Manyas,Karacabey,Mustafakemalpaşa,Bergamave Dikili'nin Yunan işgalinden kurtuluşu.
 
 ## Kaynaklar
 

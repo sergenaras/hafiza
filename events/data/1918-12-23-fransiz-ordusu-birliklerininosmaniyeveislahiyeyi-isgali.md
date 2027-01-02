@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininOsmaniyeveIslahiye'yi işgali"
+title: "Fransız ordusu birliklerinin Osmaniyeve Islahiye'yi işgali"
 date: 1918-12-23
 category: tarih
 ---
 
-Fransız ordusu birliklerininOsmaniyeveIslahiye'yi işgali.
+Fransız ordusu birliklerinin Osmaniyeve Islahiye'yi işgali.
 
 ## Kaynaklar
 

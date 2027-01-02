@@ -1,12 +1,10 @@
 ---
-title: "TBMM'si kuvvetleri, Kars'ı düşman işgalinden
-    kurtardı"
+title: "TBMM'si kuvvetleri, Kars'ı düşman işgalinden kurtardı"
 date: 1920-10-30
 category: tarih
 ---
 
-TBMM'si kuvvetleri, Kars'ı düşman işgalinden
-    kurtardı.
+TBMM'si kuvvetleri, Kars'ı düşman işgalinden kurtardı.
 
 ## Kaynaklar
 

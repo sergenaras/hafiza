@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininAlaşehir'i işgali"
+title: "Yunan ordusu birliklerinin Alaşehir'i işgali"
 date: 1920-06-25
 category: tarih
 ---
 
-Yunan ordusu birliklerininAlaşehir'i işgali.
+Yunan ordusu birliklerinin Alaşehir'i işgali.
 
 ## Kaynaklar
 

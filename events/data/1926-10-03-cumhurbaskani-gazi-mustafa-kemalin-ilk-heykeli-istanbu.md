@@ -1,12 +1,10 @@
 ---
-title: "Cumhurbaşkanı Gazi Mustafa Kemal'in ilk heykeli,
-    İstanbu..."
+title: "Cumhurbaşkanı Gazi Mustafa Kemal'in ilk heykeli, İstanbul Sarayburnu'na dikildi"
 date: 1926-10-03
 category: tarih
 ---
 
-Cumhurbaşkanı Gazi Mustafa Kemal'in ilk heykeli,
-    İstanbul Sarayburnu'na dikildi.
+Cumhurbaşkanı Gazi Mustafa Kemal'in ilk heykeli, İstanbul Sarayburnu'na dikildi.
 
 ## Kaynaklar
 

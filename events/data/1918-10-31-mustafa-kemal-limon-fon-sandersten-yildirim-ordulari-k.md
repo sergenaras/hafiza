@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal, Limon Fon Sanders'ten Yıldırım
-    Orduları K..."
+title: "Mustafa Kemal, Limon Fon Sanders'ten Yıldırım Orduları Komutanhğı'nı teslim aldı"
 date: 1918-10-31
 category: tarih
 ---
 
-Mustafa Kemal, Limon Fon Sanders'ten Yıldırım
-    Orduları Komutanhğı'nı teslim aldı.
+Mustafa Kemal, Limon Fon Sanders'ten Yıldırım Orduları Komutanhğı'nı teslim aldı.
 
 ## Kaynaklar
 

@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa, Amasya'da millî
-    mücadeleyi başlatan,..."
+title: "Mustafa Kemal Paşa, Amasya'da millî mücadeleyi başlatan, \"Amasya Genelgesi\"ni yayınladı"
 date: 1919-06-22
 category: tarih
 ---
 
-Mustafa Kemal Paşa, Amasya'da millî
-    mücadeleyi başlatan, "Amasya Genelgesi"ni yayınladı.
+Mustafa Kemal Paşa, Amasya'da millî mücadeleyi başlatan, "Amasya Genelgesi"ni yayınladı.
 
 ## Kaynaklar
 

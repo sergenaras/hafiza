@@ -1,10 +1,10 @@
 ---
-title: "Kuyucak,Nazilli,Sultanhisar,Kınık,Sındırgı,Susurluk,Pazaryer..."
+title: "Kuyucak,Nazilli,Sultanhisar,Kınık,Sındırgı,Susurluk,Pazaryeri,Domaniç,Alaşehir,Gördesve Salihli'nin…"
 date: 1922-09-05
 category: tarih
 ---
 
-Kuyucak,Nazilli,Sultanhisar,Kınık,Sındırgı,Susurluk,Pazaryeri,Domaniç,Alaşehir,GördesveSalihli'nin Yunan işgalinden kurtuluşu.
+Kuyucak,Nazilli,Sultanhisar,Kınık,Sındırgı,Susurluk,Pazaryeri,Domaniç,Alaşehir,Gördesve Salihli'nin Yunan işgalinden kurtuluşu.
 
 ## Kaynaklar
 

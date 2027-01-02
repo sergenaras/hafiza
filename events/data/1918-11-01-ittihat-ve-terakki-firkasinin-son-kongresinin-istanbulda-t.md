@@ -1,5 +1,5 @@
 ---
-title: "İttihat ve Terakki Fırkası'nın son kongresinin İstanbul'da t..."
+title: "İttihat ve Terakki Fırkası'nın son kongresinin İstanbul'da toplanması"
 date: 1918-11-01
 category: tarih
 ---

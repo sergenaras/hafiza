@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa, Sivas Kongresi Başkanlığı'na
-    seçildi"
+title: "Mustafa Kemal Paşa, Sivas Kongresi Başkanlığı'na seçildi"
 date: 1919-09-04
 category: tarih
 ---
 
-Mustafa Kemal Paşa, Sivas Kongresi Başkanlığı'na
-    seçildi.
+Mustafa Kemal Paşa, Sivas Kongresi Başkanlığı'na seçildi.
 
 ## Kaynaklar
 

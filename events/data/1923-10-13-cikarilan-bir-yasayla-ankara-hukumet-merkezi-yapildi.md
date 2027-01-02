@@ -1,12 +1,10 @@
 ---
-title: "Çıkarılan bir yasayla Ankara, Hükümet merkezi
-    yapıldı"
+title: "Çıkarılan bir yasayla Ankara, Hükümet merkezi yapıldı"
 date: 1923-10-13
 category: tarih
 ---
 
-Çıkarılan bir yasayla Ankara, Hükümet merkezi
-    yapıldı.
+Çıkarılan bir yasayla Ankara, Hükümet merkezi yapıldı.
 
 ## Kaynaklar
 

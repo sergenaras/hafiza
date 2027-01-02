@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininUrfa'yı işgali"
+title: "İngiliz ordusu birliklerinin Urfa'yı işgali"
 date: 1919-03-24
 category: tarih
 ---
 
-İngiliz ordusu birliklerininUrfa'yı işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
+İngiliz ordusu birliklerinin Urfa'yı işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
 
 ## Kaynaklar
 

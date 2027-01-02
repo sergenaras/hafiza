@@ -1,10 +1,10 @@
 ---
-title: "İngiliz ordusu birliklerininAntep'ı işgali"
+title: "İngiliz ordusu birliklerinin Antep'ı işgali"
 date: 1919-01-15
 category: tarih
 ---
 
-İngiliz ordusu birliklerininAntep'ı işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
+İngiliz ordusu birliklerinin Antep'ı işgali. Yıl sonunda İngilizlerin yerini Fransız ordu birlikleri alacaktır.
 
 ## Kaynaklar
 

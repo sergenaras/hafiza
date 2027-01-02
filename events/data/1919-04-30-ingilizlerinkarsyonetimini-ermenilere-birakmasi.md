@@ -1,10 +1,10 @@
 ---
-title: "İngilizlerinKarsyönetimini Ermenilere bırakması"
+title: "İngilizlerin Karsyönetimini Ermenilere bırakması"
 date: 1919-04-30
 category: tarih
 ---
 
-İngilizlerinKarsyönetimini Ermenilere bırakması.
+İngilizlerin Karsyönetimini Ermenilere bırakması.
 
 ## Kaynaklar
 

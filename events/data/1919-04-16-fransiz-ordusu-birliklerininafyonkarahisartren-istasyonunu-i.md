@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininAfyonkarahisartren istasyonunu i..."
+title: "Fransız ordusu birliklerinin Afyonkarahisartren istasyonunu işgali"
 date: 1919-04-16
 category: tarih
 ---
 
-Fransız ordusu birliklerininAfyonkarahisartren istasyonunu işgali.
+Fransız ordusu birliklerinin Afyonkarahisartren istasyonunu işgali.
 
 ## Kaynaklar
 

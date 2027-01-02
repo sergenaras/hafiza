@@ -1,10 +1,10 @@
 ---
-title: "Son Osmanlı sadrazamıAhmed Tevfik Paşa'nın yeniden göreve ta..."
+title: "Son Osmanlı sadrazamı Ahmed Tevfik Paşa'nın yeniden göreve tayin edilerek hükûmetini kurması"
 date: 1920-10-21
 category: tarih
 ---
 
-Son Osmanlı sadrazamıAhmed Tevfik Paşa'nın yeniden göreve tayin edilerek hükûmetini kurması.
+Son Osmanlı sadrazamı Ahmed Tevfik Paşa'nın yeniden göreve tayin edilerek hükûmetini kurması.
 
 ## Kaynaklar
 

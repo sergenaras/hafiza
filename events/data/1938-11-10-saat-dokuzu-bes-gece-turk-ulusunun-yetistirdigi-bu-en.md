@@ -1,12 +1,10 @@
 ---
-title: "Saat dokuzu beş geçe, Türk Ulusu'nun yetiştirdiği
-    bu en..."
+title: "Saat dokuzu beş geçe, Türk Ulusu'nun yetiştirdiği bu en büyük Türk, son nefesini vererek hayattan ayrıldı"
 date: 1938-11-10
 category: tarih
 ---
 
-Saat dokuzu beş geçe, Türk Ulusu'nun yetiştirdiği
-    bu en büyük Türk, son nefesini vererek hayattan ayrıldı.
+Saat dokuzu beş geçe, Türk Ulusu'nun yetiştirdiği bu en büyük Türk, son nefesini vererek hayattan ayrıldı.
 
 ## Kaynaklar
 

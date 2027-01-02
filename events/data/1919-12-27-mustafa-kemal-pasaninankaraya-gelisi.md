@@ -1,10 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa'nınAnkara'ya gelişi"
+title: "Mustafa Kemal Paşa'nın Ankara'ya gelişi"
 date: 1919-12-27
 category: tarih
 ---
 
-Mustafa Kemal Paşa'nınAnkara'ya gelişi.
+Mustafa Kemal Paşa'nın Ankara'ya gelişi.
 
 ## Kaynaklar
 

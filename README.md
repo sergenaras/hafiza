@@ -1,148 +1,50 @@
-# Hafıza Projesi - Düzeltmeler ve İyileştirmeler
+# CetveldeNerede
 
-Bu klasör, Hafıza projesindeki GitHub Actions workflow'ları ve olay yönetim sistemi için düzeltmeleri içermektedir.
+Etkileşimli tarih ve olay zaman çizelgesi uygulaması.
 
-## 🔧 Düzeltilen Sorunlar
+- **Canlı Site:** https://olay.cetveldenerede.com
+- **Depo:** https://github.com/sergenaras/cetveldenerede
 
-### 1. Issue Parse Hatası (11-issue-to-pr.yml)
-**Sorun:** AWK komutu GitHub Issue formatını doğru parse edemiyordu ve syntax hatası veriyordu.
+## Özellikler
 
-**Çözüm:** 
-- AWK yerine pure Bash kullanarak daha güvenilir bir parse mekanizması
-- Markdown başlıklarını (`###`) doğru tespit etme
-- Checkbox'ları filtreleme
-- Temiz ve hatasız veri çıkarma
+- **Etkileşimli Zaman Çizelgesi:** Yıl (`x1`), Ay (`x2`), Gün (`x3`) ve Saat (`x4`) seviyelerinde yakınlaştırma, sürükleyerek gezinme, seçili olay vurgusu ve tarihe doğrudan atlama.
+- **Arama, Filtreleme ve Sıralama:** Başlık/açıklama/yıl araması, kategori filtresi (`Tarih`, `Politika`, `Bilim`, `Teknoloji`, `Kültür`, `Spor`, `Diğer`), kronolojik sıralama ve olay sayacı.
+- **URL ile Paylaşım:** `?event=<dosya-adı>` parametresiyle doğrudan belirli bir olaya bağlantı paylaşımı.
+- **Çoklu Dil (TR / EN):** Arayüz, modal ve zaman çizelgesi etiketleri için tam Türkçe ve İngilizce desteği.
+- **GitHub Issue Tabanlı Katkı:** Uygulama içindeki `+ Olay Ekle`, `Düzenle` ve `Sil` formları otomatik JSON verisiyle GitHub Issue açar; Issue kapatıldığında GitHub Actions otomatik olarak Pull Request oluşturur.
 
-### 2. Olay Düzenleme Sistemi
-**Yenilik:** Mevcut olayları düzenlemek için ayrı bir issue template ve workflow
+## Proje Yapısı
 
-**Özellikler:**
-- `upgrade-event.yml`: Düzenleme formu
-- Original dosya adını belirtme
-- Mevcut olayın üzerine yazma kontrolü
-- Güvenli güncelleme mekanizması
-
-### 3. Olay Silme Sistemi
-**Yenilik:** Olayları güvenli bir şekilde silmek için tam entegre sistem
-
-**Özellikler:**
-- `delete-event.yml`: Silme formu
-- `13-delete-event-pr.yml`: Silme PR oluşturucu workflow
-- Dosya varlığı kontrolü
-- Silme nedeni dokümantasyonu
-- Çift onay mekanizması
-
-### 4. JSON Generator İyileştirmeleri
-**İyileştirmeler:**
-- Daha iyi hata yakalama ve raporlama
-- Gizli HTML comment'lerini temizleme
-- Geçersiz değerleri düzgün işleme
-- Detaylı log çıktıları
-- Boş klasör durumunu handle etme
-
-## 📁 Dosya Listesi
-
-```
-hafiza-fixes/
-├── 11-issue-to-pr.yml        # Yeni/Düzenleme PR oluşturucu (düzeltilmiş)
-├── 13-delete-event-pr.yml    # Silme PR oluşturucu (yeni)
-├── upgrade-event.yml          # Düzenleme issue template (yeni)
-├── delete-event.yml           # Silme issue template (yeni)
-├── generate-json.py           # İyileştirilmiş JSON generator
-└── README.md                  # Bu dosya
+```text
+├── index.html                    # Ana arayüz ve uygulama mantığı
+├── config.js                     # Uygulama yapılandırması ve zaman çizelgesi sabitleri
+├── i18n.js                       # Türkçe / İngilizce çeviriler
+├── timeline.js                   # Canvas tabanlı zaman çizelgesi bileşeni
+├── CNAME                         # Özel alan adı (olay.cetveldenerede.com)
+├── events/
+│   ├── data/*.md                 # YAML front matter içeren olay dosyaları
+│   └── events.json               # Derlenmiş olay veri seti
+├── scripts/
+│   ├── generate-json.py          # events/data/*.md -> events/events.json derleyicisi
+│   └── sync_wiki_events.py       # Veri temizleme ve Türkçe Vikipedi (1939–2026) aktarıcısı
+└── .github/workflows/
+    ├── 11-issue-to-pr.yml        # Issue -> PR otomasyonu
+    └── 12-generate-events.yml    # events/data değişiminde events.json güncelleyici
 ```
 
-## 🚀 Kurulum Adımları
-
-### 1. GitHub Actions Workflow'larını Güncelle
+## Yerel Geliştirme
 
 ```bash
-# Ana repo'ya kopyala
-cp 11-issue-to-pr.yml ../../.github/workflows/
-cp 13-delete-event-pr.yml ../../.github/workflows/
+# 1. events.json dosyasını yeniden oluştur
+python3 scripts/generate-json.py
+
+# 2. Yerel statik sunucu başlat
+python3 -m http.server 8080
 ```
 
-### 2. Issue Template'lerini Ekle
+Ardından tarayıcıda `http://localhost:8080` adresini açın.
 
-```bash
-# Issue templates klasörüne kopyala
-cp upgrade-event.yml ../../.github/ISSUE_TEMPLATE/
-cp delete-event.yml ../../.github/ISSUE_TEMPLATE/
-```
+## Kaynaklar
 
-### 3. Python Script'i Güncelle
-
-```bash
-# Scripts klasörüne kopyala
-cp generate-json.py ../../scripts/
-```
-
-## 📋 Kullanım
-
-### Yeni Olay Ekleme
-1. GitHub'da "Issues" → "New issue"
-2. "Yeni Olay Ekle" template'ini seç
-3. Formu doldur ve issue'yu kapat
-4. Otomatik PR oluşturulur
-5. PR'ı merge et
-
-### Mevcut Olayı Düzenleme
-1. GitHub'da "Issues" → "New issue"
-2. "Olay Düzenle" template'ini seç
-3. Düzenlenecek dosya adını gir (örn: `2024-03-15-yapay-zeka.md`)
-4. Güncel bilgileri gir
-5. Issue'yu kapat → PR oluşturulur → Merge et
-
-### Olay Silme
-1. GitHub'da "Issues" → "New issue"
-2. "Olay Sil" template'ini seç
-3. Silinecek dosya adını gir
-4. Silme nedenini açıkla
-5. Issue'yu kapat → PR oluşturulur → Merge et
-
-## 🔍 Parse Logic Açıklaması
-
-Yeni parse mekanizması şu şekilde çalışır:
-
-1. **Başlık Tespiti:** `###` ile başlayan satırları tespit eder
-2. **İçerik Toplama:** Başlıktan sonraki içeriği toplar
-3. **Checkbox Filtreleme:** `- [ ]` veya `- [x]` formatındaki satırları atlar
-4. **Temizlik:** Carriage return ve fazla boşlukları temizler
-5. **Varsayılan Değerler:** Eksik alanlar için güvenli varsayılanlar
-
-## ⚠️ Önemli Notlar
-
-1. **Türkçe Karakter Desteği:** Slug oluştururken Türkçe karakterler ASCII'ye çevrilir
-2. **Dosya Adı Formatı:** `YYYY-AA-GG-slug.md` formatında otomatik oluşturulur
-3. **Kategori Logic:** "diğer" seçilirse özel kategori kullanılır
-4. **Saat Formatı:** SS:DD formatında, geçersizse 12:00 varsayılan
-
-## 🐛 Debug İpuçları
-
-Workflow'larda sorun yaşarsanız:
-
-1. Actions sekmesinde workflow run'a tıklayın
-2. "Parse issue body" adımındaki logları kontrol edin
-3. `=== PARSED VALUES ===` bölümünü inceleyin
-4. Eksik veya hatalı parse edilen alanları tespit edin
-
-## 📝 Gelecek İyileştirmeler
-
-- [ ] Toplu olay ekleme desteği
-- [ ] Olay düzenleme geçmişi
-- [ ] Otomatik kategori önerisi
-- [ ] Kaynak URL doğrulama
-- [ ] Tarih tutarlılık kontrolü
-
-## 🤝 Katkıda Bulunma
-
-Sorun bildirmek veya iyileştirme önermek için:
-1. Issue açın
-2. Detaylı açıklama ekleyin
-3. Mümkünse hata loglarını paylaşın
-
----
-
-**Hazırlayan:** Claude AI Assistant
-**Tarih:** Kasım 2024
-**Versiyon:** 2.0
+- MEB Atatürk Kronolojisi (`https://www.meb.gov.tr/ataturk/Hayati/Kronoloji`)
+- Türkçe Vikipedi Kurtuluş Savaşı ve Yıllara Göre Türkiye Kronolojileri (`https://tr.wikipedia.org`)

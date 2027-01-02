@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininMuğla'yı işgali"
+title: "İtalyan birliklerinin Muğla'yı işgali"
 date: 1919-07-23
 category: tarih
 ---
 
-İtalyan birliklerininMuğla'yı işgali.
+İtalyan birliklerinin Muğla'yı işgali.
 
 ## Kaynaklar
 

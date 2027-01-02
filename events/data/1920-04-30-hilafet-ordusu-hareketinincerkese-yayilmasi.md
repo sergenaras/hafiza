@@ -1,10 +1,10 @@
 ---
-title: "Hilafet Ordusu hareketininÇerkeş'e yayılması"
+title: "Hilafet Ordusu hareketinin Çerkeş'e yayılması"
 date: 1920-04-30
 category: tarih
 ---
 
-Hilafet Ordusu hareketininÇerkeş'e yayılması
+Hilafet Ordusu hareketinin Çerkeş'e yayılması
 
 ## Kaynaklar
 

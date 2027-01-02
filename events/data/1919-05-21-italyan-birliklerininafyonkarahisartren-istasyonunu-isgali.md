@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininAfyonkarahisartren istasyonunu işgali"
+title: "İtalyan birliklerinin Afyonkarahisartren istasyonunu işgali"
 date: 1919-05-21
 category: tarih
 ---
 
-İtalyan birliklerininAfyonkarahisartren istasyonunu işgali.
+İtalyan birliklerinin Afyonkarahisartren istasyonunu işgali.
 
 ## Kaynaklar
 

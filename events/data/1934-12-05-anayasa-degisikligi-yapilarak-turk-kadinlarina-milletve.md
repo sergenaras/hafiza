@@ -1,12 +1,10 @@
 ---
-title: "Anayasa değişikliği yapılarak, Türk kadınlarına
-    milletve..."
+title: "Anayasa değişikliği yapılarak, Türk kadınlarına milletvekili seçme ve seçilme hakkı verildi"
 date: 1934-12-05
 category: tarih
 ---
 
-Anayasa değişikliği yapılarak, Türk kadınlarına
-    milletvekili seçme ve seçilme hakkı verildi.
+Anayasa değişikliği yapılarak, Türk kadınlarına milletvekili seçme ve seçilme hakkı verildi.
 
 ## Kaynaklar
 

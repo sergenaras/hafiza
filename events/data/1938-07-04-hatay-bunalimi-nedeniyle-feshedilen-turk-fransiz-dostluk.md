@@ -1,12 +1,10 @@
 ---
-title: "Hatay bunalımı nedeniyle feshedilen Türk
-    Fransız Dostluk..."
+title: "Hatay bunalımı nedeniyle feshedilen Türk Fransız Dostluk Anlaşması Ankara'da yeniden imzalandı"
 date: 1938-07-04
 category: tarih
 ---
 
-Hatay bunalımı nedeniyle feshedilen Türk
-    Fransız Dostluk Anlaşması Ankara'da yeniden imzalandı.
+Hatay bunalımı nedeniyle feshedilen Türk Fransız Dostluk Anlaşması Ankara'da yeniden imzalandı.
 
 ## Kaynaklar
 

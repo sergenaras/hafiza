@@ -1,12 +1,10 @@
 ---
-title: "Düşmanlar sayısız ölü bırakarak, bir daha
-    dönmemek üzere..."
+title: "Düşmanlar sayısız ölü bırakarak, bir daha dönmemek üzere gittiler"
 date: 1915-12-19
 category: tarih
 ---
 
-Düşmanlar sayısız ölü bırakarak, bir daha
-    dönmemek üzere gittiler.
+Düşmanlar sayısız ölü bırakarak, bir daha dönmemek üzere gittiler.
 
 ## Kaynaklar
 

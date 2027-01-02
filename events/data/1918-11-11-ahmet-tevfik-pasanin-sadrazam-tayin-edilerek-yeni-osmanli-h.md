@@ -1,5 +1,5 @@
 ---
-title: "Ahmet Tevfik Paşa'nın sadrazam tayin edilerek yeni Osmanlı h..."
+title: "Ahmet Tevfik Paşa'nın sadrazam tayin edilerek yeni Osmanlı hükûmetini kurması"
 date: 1918-11-11
 category: tarih
 ---

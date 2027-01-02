@@ -1,10 +1,10 @@
 ---
-title: "ArdahanveÇıldır'ın Ermeni ve Gürcü işgalinden kurtuluşu"
+title: "Ardahanve Çıldır'ın Ermeni ve Gürcü işgalinden kurtuluşu"
 date: 1921-02-23
 category: tarih
 ---
 
-ArdahanveÇıldır'ın Ermeni ve Gürcü işgalinden kurtuluşu.
+Ardahanve Çıldır'ın Ermeni ve Gürcü işgalinden kurtuluşu.
 
 ## Kaynaklar
 

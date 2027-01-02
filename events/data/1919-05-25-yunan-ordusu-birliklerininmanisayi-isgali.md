@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininManisa'yı işgali"
+title: "Yunan ordusu birliklerinin Manisa'yı işgali"
 date: 1919-05-25
 category: tarih
 ---
 
-Yunan ordusu birliklerininManisa'yı işgali.
+Yunan ordusu birliklerinin Manisa'yı işgali.
 
 ## Kaynaklar
 

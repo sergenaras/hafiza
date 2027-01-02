@@ -1,10 +1,10 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniUrfa'y..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Urfa'yı terk etmek zorunda bırakmaları"
 date: 1921-04-11
 category: tarih
 ---
 
-Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniUrfa'yı terk etmek zorunda bırakmaları.
+Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Urfa'yı terk etmek zorunda bırakmaları.
 
 ## Kaynaklar
 

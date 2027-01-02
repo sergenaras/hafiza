@@ -1,10 +1,10 @@
 ---
-title: "Bir gün önceÜsküdar'ı teslim alanŞükrü Naili Paşakomutasında..."
+title: "Bir gün önce Üsküdar'ı teslim alan Şükrü Naili Paşakomutasındaki Türk birliklerinin şehrin yönetimini…"
 date: 1923-10-06
 category: tarih
 ---
 
-Bir gün önceÜsküdar'ı teslim alanŞükrü Naili Paşakomutasındaki Türk birliklerinin şehrin yönetimini almak üzere İstanbul'a girişi. 7 Ekim tarihindeŞile, 8 Ekim tarihindeÇatalca'ya kadar tam denetimin sağlanması.
+Bir gün önce Üsküdar'ı teslim alan Şükrü Naili Paşakomutasındaki Türk birliklerinin şehrin yönetimini almak üzere İstanbul'a girişi. 7 Ekim tarihinde Şile, 8 Ekim tarihinde Çatalca'ya kadar tam denetimin sağlanması.
 
 ## Kaynaklar
 

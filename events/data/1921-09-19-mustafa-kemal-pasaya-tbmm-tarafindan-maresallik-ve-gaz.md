@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal Paşa'ya TBMM tarafından "Mareşallik
-    ve Gaz..."
+title: "Mustafa Kemal Paşa'ya TBMM tarafından \"Mareşallik ve Gazi\" unvanı verlidi"
 date: 1921-09-19
 category: tarih
 ---
 
-Mustafa Kemal Paşa'ya TBMM tarafından "Mareşallik
-    ve Gazi" unvanı verlidi.
+Mustafa Kemal Paşa'ya TBMM tarafından "Mareşallik ve Gazi" unvanı verlidi.
 
 ## Kaynaklar
 

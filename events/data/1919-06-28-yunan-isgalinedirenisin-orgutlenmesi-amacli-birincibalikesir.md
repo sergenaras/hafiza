@@ -1,10 +1,10 @@
 ---
-title: "Yunan işgalinedirenişin örgütlenmesi amaçlı birinciBalıkesir..."
+title: "Yunan işgalinedirenişin örgütlenmesi amaçlı birinci Balıkesir Kongresinintoplanması"
 date: 1919-06-28
 category: tarih
 ---
 
-Yunan işgalinedirenişin örgütlenmesi amaçlı birinciBalıkesir Kongresinintoplanması. Batı Anadolu'nun tamamını kapsayacak bir kongreninAlaşehir'de toplanmasına karar verilmesi.Balıkesir'de aynı amaçla 10 Mart 1920 tarihine kadar art arda beş kongre düzenlenecektir.
+Yunan işgalinedirenişin örgütlenmesi amaçlı birinci Balıkesir Kongresinintoplanması. Batı Anadolu'nun tamamını kapsayacak bir kongrenin Alaşehir'de toplanmasına karar verilmesi.Balıkesir'de aynı amaçla 10 Mart 1920 tarihine kadar art arda beş kongre düzenlenecektir.
 
 ## Kaynaklar
 

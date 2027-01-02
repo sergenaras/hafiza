@@ -1,10 +1,10 @@
 ---
-title: "Türk Dışişleri BakanıYusuf Kemal Tengirşenkile Fransa hükûme..."
+title: "Türk Dışişleri Bakanı Yusuf Kemal Tengirşenkile Fransa hükûmeti temsilcisi Franklin Bouillonarasında…"
 date: 1921-10-20
 category: tarih
 ---
 
-Türk Dışişleri BakanıYusuf Kemal Tengirşenkile Fransa hükûmeti temsilcisiFranklin Bouillonarasında Güney Cephesi'nde savaşın sona ermesini sağlayanAnkara Antlaşması'nın imzalanması.
+Türk Dışişleri Bakanı Yusuf Kemal Tengirşenkile Fransa hükûmeti temsilcisi Franklin Bouillonarasında Güney Cephesi'nde savaşın sona ermesini sağlayan Ankara Antlaşması'nın imzalanması.
 
 ## Kaynaklar
 

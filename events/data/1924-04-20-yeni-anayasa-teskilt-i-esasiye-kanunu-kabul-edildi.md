@@ -1,12 +1,10 @@
 ---
-title: "Yeni Anayasa (Teşkilât-ı Esasiye Kanunu) kabul
-    edildi)"
+title: "Yeni Anayasa (Teşkilât-ı Esasiye Kanunu) kabul edildi)"
 date: 1924-04-20
 category: tarih
 ---
 
-Yeni Anayasa (Teşkilât-ı Esasiye Kanunu) kabul
-    edildi).
+Yeni Anayasa (Teşkilât-ı Esasiye Kanunu) kabul edildi).
 
 ## Kaynaklar
 

@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal, Bandırma Vapuru'yla İstanbul'dan
-    Samsun'a..."
+title: "Mustafa Kemal, Bandırma Vapuru'yla İstanbul'dan Samsun'a hareket etti"
 date: 1919-05-16
 category: tarih
 ---
 
-Mustafa Kemal, Bandırma Vapuru'yla İstanbul'dan
-    Samsun'a hareket etti.
+Mustafa Kemal, Bandırma Vapuru'yla İstanbul'dan Samsun'a hareket etti.
 
 ## Kaynaklar
 

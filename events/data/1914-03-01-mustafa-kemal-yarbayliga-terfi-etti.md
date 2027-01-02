@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal, yarbaylığa
-    terfi etti"
+title: "Mustafa Kemal, yarbaylığa terfi etti"
 date: 1914-03-01
 category: tarih
 ---
 
-Mustafa Kemal, yarbaylığa
-    terfi etti.
+Mustafa Kemal, yarbaylığa terfi etti.
 
 ## Kaynaklar
 

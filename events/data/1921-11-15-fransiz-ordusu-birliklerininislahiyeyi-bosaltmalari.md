@@ -1,10 +1,10 @@
 ---
-title: "Fransız ordusu birliklerininIslahiye'yi boşaltmaları"
+title: "Fransız ordusu birliklerinin Islahiye'yi boşaltmaları"
 date: 1921-11-15
 category: tarih
 ---
 
-Fransız ordusu birliklerininIslahiye'yi boşaltmaları.
+Fransız ordusu birliklerinin Islahiye'yi boşaltmaları.
 
 ## Kaynaklar
 

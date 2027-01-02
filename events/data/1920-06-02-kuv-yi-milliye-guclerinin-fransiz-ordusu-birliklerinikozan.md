@@ -1,10 +1,10 @@
 ---
-title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniKozan'..."
+title: "Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Kozan'ı terk etmek zorunda bırakmaları"
 date: 1920-06-02
 category: tarih
 ---
 
-Kuvâ-yi Milliye güçlerinin Fransız ordusu birlikleriniKozan'ı terk etmek zorunda bırakmaları.
+Kuvâ-yi Milliye güçlerinin Fransız ordusu birliklerini Kozan'ı terk etmek zorunda bırakmaları.
 
 ## Kaynaklar
 

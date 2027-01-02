@@ -1,10 +1,10 @@
 ---
-title: "İtalyan birliklerininKonyatren istasyonunu işgali"
+title: "İtalyan birliklerinin Konyatren istasyonunu işgali"
 date: 1919-04-26
 category: tarih
 ---
 
-İtalyan birliklerininKonyatren istasyonunu işgali.
+İtalyan birliklerinin Konyatren istasyonunu işgali.
 
 ## Kaynaklar
 

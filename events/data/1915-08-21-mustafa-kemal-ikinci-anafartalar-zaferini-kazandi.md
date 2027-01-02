@@ -1,12 +1,10 @@
 ---
-title: "Mustafa Kemal, ikinci Anafartalar Zaferi'ni
-    kazandı"
+title: "Mustafa Kemal, ikinci Anafartalar Zaferi'ni kazandı"
 date: 1915-08-21
 category: tarih
 ---
 
-Mustafa Kemal, ikinci Anafartalar Zaferi'ni
-    kazandı.
+Mustafa Kemal, ikinci Anafartalar Zaferi'ni kazandı.
 
 ## Kaynaklar
 

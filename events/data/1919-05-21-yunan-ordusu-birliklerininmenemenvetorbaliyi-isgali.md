@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininMenemenveTorbalı'yı işgali"
+title: "Yunan ordusu birliklerinin Menemenve Torbalı'yı işgali"
 date: 1919-05-21
 category: tarih
 ---
 
-Yunan ordusu birliklerininMenemenveTorbalı'yı işgali.
+Yunan ordusu birliklerinin Menemenve Torbalı'yı işgali.
 
 ## Kaynaklar
 

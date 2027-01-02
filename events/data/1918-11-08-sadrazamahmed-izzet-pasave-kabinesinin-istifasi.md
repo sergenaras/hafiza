@@ -1,10 +1,10 @@
 ---
-title: "SadrazamAhmed İzzet Paşave kabinesinin istifası"
+title: "Sadrazam Ahmed İzzet Paşave kabinesinin istifası"
 date: 1918-11-08
 category: tarih
 ---
 
-SadrazamAhmed İzzet Paşave kabinesinin istifası.
+Sadrazam Ahmed İzzet Paşave kabinesinin istifası.
 
 ## Kaynaklar
 

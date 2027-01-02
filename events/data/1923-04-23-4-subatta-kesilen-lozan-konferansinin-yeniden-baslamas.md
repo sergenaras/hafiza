@@ -1,12 +1,10 @@
 ---
-title: "4 Şubat'ta kesilen Lozan Konferansı'nın yeniden
-    başlamas..."
+title: "4 Şubat'ta kesilen Lozan Konferansı'nın yeniden başlaması"
 date: 1923-04-23
 category: tarih
 ---
 
-4 Şubat'ta kesilen Lozan Konferansı'nın yeniden
-    başlaması.
+4 Şubat'ta kesilen Lozan Konferansı'nın yeniden başlaması.
 
 ## Kaynaklar
 

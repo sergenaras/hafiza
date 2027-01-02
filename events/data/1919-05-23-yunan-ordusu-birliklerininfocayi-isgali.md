@@ -1,10 +1,10 @@
 ---
-title: "Yunan ordusu birliklerininFoça'yı işgali"
+title: "Yunan ordusu birliklerinin Foça'yı işgali"
 date: 1919-05-23
 category: tarih
 ---
 
-Yunan ordusu birliklerininFoça'yı işgali.
+Yunan ordusu birliklerinin Foça'yı işgali.
 
 ## Kaynaklar
 

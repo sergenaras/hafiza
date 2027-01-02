@@ -1,10 +1,10 @@
 ---
-title: "Bilecik,Bozüyük,Söğüt,Buldan,Bayındır,Tire,Simav,KulaveSarıg..."
+title: "Bilecik,Bozüyük,Söğüt,Buldan,Bayındır,Tire,Simav,Kulave Sarıgöl'ün Yunan işgalinden kurtuluşu"
 date: 1922-09-04
 category: tarih
 ---
 
-Bilecik,Bozüyük,Söğüt,Buldan,Bayındır,Tire,Simav,KulaveSarıgöl'ün Yunan işgalinden kurtuluşu.
+Bilecik,Bozüyük,Söğüt,Buldan,Bayındır,Tire,Simav,Kulave Sarıgöl'ün Yunan işgalinden kurtuluşu.
 
 ## Kaynaklar
 
