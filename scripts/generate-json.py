@@ -96,14 +96,14 @@ def parse_markdown_file(file_path):
         with open(file_path, 'r', encoding='utf-8') as f:
             content = f.read()
     except Exception as e:
-        print(f"⚠️  HATA: {file_path.name} dosyası okunamadı: {e}")
+        print(f"Hata: {file_path.name} dosyası okunamadı: {e}")
         return None
 
     yaml_pattern = r'^---\s*\n(.*?)\n---\s*\n(.*)$'
     match = re.match(yaml_pattern, content, re.DOTALL)
 
     if not match:
-        print(f"⚠️  Uyarı: {file_path.name} dosyasında YAML front matter bulunamadı")
+        print(f"Uyarı: {file_path.name} dosyasında YAML front matter bulunamadı")
         return None
 
     yaml_content = match.group(1)
@@ -133,7 +133,7 @@ def parse_markdown_file(file_path):
     event['filename'] = file_path.name
 
     if not event.get('title') or not event.get('date'):
-        print(f"⚠️  Uyarı: {file_path.name} dosyasında zorunlu alan eksik")
+        print(f"Uyarı: {file_path.name} dosyasında zorunlu alan eksik")
         return None
 
     try:
@@ -152,7 +152,7 @@ def parse_markdown_file(file_path):
         event['year'] = event_date.year
         event.pop('time', None)
     except ValueError as e:
-        print(f"⚠️  HATA: {file_path.name} - Geçersiz tarih formatı: {e}")
+        print(f"Hata: {file_path.name} - Geçersiz tarih formatı: {e}")
         return None
 
     return event
@@ -165,12 +165,12 @@ def generate_events_json():
     events_dir = repo_root / 'events' / 'data'
     output_file = repo_root / 'events' / 'events.json'
 
-    print(f"📂 Events klasörü: {events_dir}")
-    print(f"📄 Çıktı dosyası: {output_file}")
+    print(f"Events klasörü: {events_dir}")
+    print(f"Çıktı dosyası: {output_file}")
     print("-" * 50)
 
     if not events_dir.exists():
-        print(f"❌ HATA: Events klasörü bulunamadı: {events_dir}")
+        print(f"Hata: Events klasörü bulunamadı: {events_dir}")
         return False
 
     md_files = sorted(list(events_dir.glob('*.md')))
@@ -219,8 +219,8 @@ def generate_events_json():
     with open(output_file, 'w', encoding='utf-8') as f:
         json.dump(output_data, f, ensure_ascii=False, indent=2)
 
-    print(f"✨ BAŞARILI! {len(events)} olay yazıldı (Hatalı: {error_count})")
-    print(f"📊 Dosya boyutu: {output_file.stat().st_size:,} bytes")
+    print(f"{len(events)} olay yazıldı (Hatalı: {error_count})")
+    print(f"Dosya boyutu: {output_file.stat().st_size:,} bytes")
     return True
 
 

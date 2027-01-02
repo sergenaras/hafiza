@@ -150,7 +150,7 @@ jobs:
               ""
           ]
           target.write_text("\n".join(yaml_lines), encoding='utf-8')
-          print(f"✅ Dosya yazıldı: {target}")
+          print(f"Dosya yazildi: {target}")
           PY
 
       - name: Delete event file
@@ -173,29 +173,28 @@ jobs:
 
           if target.is_file():
               target.unlink()
-              print(f"✅ Dosya silindi: {target}")
+              print(f"Dosya silindi: {target}")
           else:
-              print(f"⚠️ Dosya bulunamadı: {target}")
+              print(f"Dosya bulunamadi: {target}")
           PY
 
       - name: Create Pull Request for Edit Event
         if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'event' && steps.parse_json.outputs.type == 'edit'
         uses: peter-evans/create-pull-request@v5
         with:
-          commit-message: "📝 Olay güncelle: ${{ steps.parse_json.outputs.title }}"
+          commit-message: "Olay guncelle: ${{ steps.parse_json.outputs.title }}"
           branch: update-event-${{ github.event.issue.number }}
           delete-branch: true
-          title: "📝 Olay Güncelleme: ${{ steps.parse_json.outputs.title }}"
+          title: "Olay guncelleme: ${{ steps.parse_json.outputs.title }}"
           body: |
-            ## 📅 Olay Güncellendi
+            ## Olay güncellendi
 
-            **Issue:** #${{ github.event.issue.number }}
-            **Dosya:** `${{ steps.parse_json.outputs.filename }}`
-            **Tarih:** ${{ steps.parse_json.outputs.date }}
-            **Kategori:** ${{ steps.parse_json.outputs.category }}
+            - Issue: #${{ github.event.issue.number }}
+            - Dosya: `${{ steps.parse_json.outputs.filename }}`
+            - Tarih: ${{ steps.parse_json.outputs.date }}
+            - Kategori: ${{ steps.parse_json.outputs.category }}
 
-            ---
-            Bu PR, issue #${{ github.event.issue.number }} (kapatıldığı için) tarafından otomatik olarak oluşturuldu.
+            Issue #${{ github.event.issue.number }} kapatıldığı için oluşturuldu.
           labels: |
             event
             automated
@@ -205,20 +204,19 @@ jobs:
         if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'event' && steps.parse_json.outputs.type != 'edit'
         uses: peter-evans/create-pull-request@v5
         with:
-          commit-message: "✨ Yeni olay ekle: ${{ steps.parse_json.outputs.title }}"
+          commit-message: "Yeni olay ekle: ${{ steps.parse_json.outputs.title }}"
           branch: new-event-${{ github.event.issue.number }}
           delete-branch: true
-          title: "✨ Yeni Olay: ${{ steps.parse_json.outputs.title }}"
+          title: "Yeni olay: ${{ steps.parse_json.outputs.title }}"
           body: |
-            ## 📅 Olay Eklendi
+            ## Olay eklendi
 
-            **Issue:** #${{ github.event.issue.number }}
-            **Dosya:** `${{ steps.parse_json.outputs.filename }}`
-            **Tarih:** ${{ steps.parse_json.outputs.date }}
-            **Kategori:** ${{ steps.parse_json.outputs.category }}
+            - Issue: #${{ github.event.issue.number }}
+            - Dosya: `${{ steps.parse_json.outputs.filename }}`
+            - Tarih: ${{ steps.parse_json.outputs.date }}
+            - Kategori: ${{ steps.parse_json.outputs.category }}
 
-            ---
-            Bu PR, issue #${{ github.event.issue.number }} (kapatıldığı için) tarafından otomatik olarak oluşturuldu.
+            Issue #${{ github.event.issue.number }} kapatıldığı için oluşturuldu.
           labels: |
             event
             automated
@@ -228,18 +226,17 @@ jobs:
         if: steps.check_labels.outputs.continue == 'true' && steps.parse_json.outputs.OPERATION_TYPE == 'delete'
         uses: peter-evans/create-pull-request@v5
         with:
-          commit-message: "🗑️ Olay sil: ${{ steps.parse_json.outputs.filename }}"
+          commit-message: "Olay sil: ${{ steps.parse_json.outputs.filename }}"
           branch: delete-event-${{ github.event.issue.number }}
           delete-branch: true
-          title: "🗑️ Olay Sil: ${{ steps.parse_json.outputs.filename }}"
+          title: "Olay sil: ${{ steps.parse_json.outputs.filename }}"
           body: |
-            ## ⛔ Olay Silme İsteği
+            ## Olay silme isteği
 
-            **Issue:** #${{ github.event.issue.number }}
-            **Silinen Dosya:** `${{ steps.parse_json.outputs.filename }}`
+            - Issue: #${{ github.event.issue.number }}
+            - Silinen dosya: `${{ steps.parse_json.outputs.filename }}`
 
-            ---
-            ⚠️ **DİKKAT:** Bu işlem geri alınamaz!
+            Bu işlem ilgili dosyayı kaldırır.
           labels: |
             event
             deletion
@@ -261,10 +258,10 @@ jobs:
             let message;
             if (operationType === 'event') {
               message = eventType === 'edit'
-                ? `✅ Issue kapatıldı. Olay güncelleme için Pull Request oluşturuldu!\n\n📁 **Dosya:** \`${filename}\``
-                : `✅ Issue kapatıldı. Yeni olay için Pull Request oluşturuldu!\n\n📁 **Dosya:** \`${filename}\``;
+                ? `Issue kapatıldı. Olay güncelleme için Pull Request açıldı: \`${filename}\``
+                : `Issue kapatıldı. Yeni olay için Pull Request açıldı: \`${filename}\``;
             } else {
-              message = `✅ Issue kapatıldı. Silme işlemi için Pull Request oluşturuldu!\n\n🗑️ **Silinen Dosya:** \`${filename}\``;
+              message = `Issue kapatıldı. Silme işlemi için Pull Request açıldı: \`${filename}\``;
             }
 
             await github.rest.issues.createComment({

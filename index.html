@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <title>CetveldeNerede — Tarih ve Olay Zaman Çizelgesi</title>
+    <title>CetveldeNerede | Tarih zaman çizelgesi</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1120,7 +1120,7 @@
     <div id="eventModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-content">
             <div class="modal-header">
-                <h2 id="modalTitle" data-i18n="modal.newTitle">Yeni Olay Ekle</h2>
+                <h2 id="modalTitle" data-i18n="modal.newTitle">Yeni olay ekle</h2>
                 <button type="button" class="close" id="closeModalBtn" data-i18n-aria-label="closeModal" aria-label="Kapat">&times;</button>
             </div>
             <div class="modal-body">
@@ -1137,7 +1137,7 @@
                         </div>
 
                         <div class="form-group">
-                            <label for="eventTime" data-i18n="modal.time">Saat (İsteğe bağlı)</label>
+                            <label for="eventTime" data-i18n="modal.time">Saat (isteğe bağlı)</label>
                             <input type="time" id="eventTime">
                         </div>
                     </div>
@@ -1158,7 +1158,7 @@
                         </div>
 
                         <div class="form-group" id="otherCategoryGroup" style="display: none;">
-                            <label for="eventOtherCategory" data-i18n="modal.otherCategory">Özel Kategori</label>
+                            <label for="eventOtherCategory" data-i18n="modal.otherCategory">Özel kategori</label>
                             <input type="text" id="eventOtherCategory">
                         </div>
                     </div>
@@ -1202,7 +1202,7 @@
             <div class="date-jump-group">
                 <input type="date" id="dateInput" class="date-input" aria-label="Tarih" />
                 <button type="button" class="btn btn-ghost-sm" onclick="window.goToDate()" data-i18n="goToDate">Git</button>
-                <button type="button" class="btn btn-ghost-sm" onclick="window.goToLatestEvent()" data-i18n="goToLatest">Son Olay</button>
+                <button type="button" class="btn btn-ghost-sm" onclick="window.goToLatestEvent()" data-i18n="goToLatest">Son olay</button>
             </div>
 
             <div class="lang-segmented" role="group" aria-label="Language">
@@ -1220,7 +1220,7 @@
             </button>
 
             <button type="button" class="btn btn-primary" onclick="window.openEventModal('new')" data-i18n="addEvent">
-                + Olay Ekle
+                + Olay ekle
             </button>
         </div>
     </header>
@@ -1228,17 +1228,17 @@
     <main class="main-content">
         <section class="panel panel-details">
             <div class="panel-header">
-                <span data-i18n="panel.detailsTitle">Olay Detayları</span>
+                <span data-i18n="panel.detailsTitle">Olay detayları</span>
                 <div class="details-actions">
                     <button id="prevEventBtn" type="button" class="panel-header-btn" onclick="window.stepEvent(-1)" disabled data-i18n="panel.prevEvent">Önceki</button>
                     <button id="nextEventBtn" type="button" class="panel-header-btn" onclick="window.stepEvent(1)" disabled data-i18n="panel.nextEvent">Sonraki</button>
-                    <button id="shareEventBtn" type="button" class="panel-header-btn" style="display:none;" data-i18n="panel.shareLink">Bağlantıyı Kopyala</button>
+                    <button id="shareEventBtn" type="button" class="panel-header-btn" style="display:none;" data-i18n="panel.shareLink">Bağlantıyı kopyala</button>
                     <button id="editEventLink" type="button" class="panel-header-btn" style="display:none;" data-i18n="panel.editLink">Düzenle</button>
                 </div>
             </div>
             <div class="panel-body" id="details-content">
                 <p class="placeholder" data-i18n="panel.detailsPlaceholder">
-                    Olay Listesi üzerinden seçilen bir olayın detayları burada görünecektir.
+                    Listeden bir olay seçtiğinizde ayrıntıları burada açılır.
                 </p>
             </div>
         </section>
@@ -1246,7 +1246,7 @@
         <section class="panel panel-list">
             <div class="panel-header">
                 <div class="panel-header-title-group">
-                    <span data-i18n="panel.listTitle">Olay Listesi</span>
+                    <span data-i18n="panel.listTitle">Olay listesi</span>
                     <span id="eventCountBadge" class="event-count-badge">0</span>
                 </div>
                 <select id="sortOrderFilter" onchange="window.sortList()" aria-label="Sıralama"></select>
@@ -1539,18 +1539,17 @@
             const jsonData = JSON.stringify(eventData, null, 2);
             const base64Data = toBase64Utf8(jsonData);
 
-            const issueBody = `<details>\n<summary>Otomatik Veri (Lütfen Dokunmayın)</summary>\n\n` +
+            const issueBody = `<details>\n<summary>Veri bloğu (değiştirmeyin)</summary>\n\n` +
                              "```json_event\n" +
                              `EVENT_JSON_DATA_BASE64:${base64Data}\n` +
                              "```\n" +
                              `</details>\n\n` +
-                             `**Bu issue otomatik olarak oluşturulmuştur. Lütfen bu metni değiştirmeyin.**\n\n` +
-                             `## Olay Bilgileri\n\n` +
-                             `- **Başlık:** ${eventData.title}\n` +
-                             `- **Tarih:** ${eventData.date}\n` +
-                             `- **Kategori:** ${eventData.category}\n` +
-                             `- **Tip:** ${eventData.type === 'edit' ? 'Düzenleme' : 'Yeni Olay'}\n\n` +
-                             `*JSON verisi yukarıdaki gizli blokta bulunmaktadır.*`;
+                             `Bu kayıt uygulama tarafından oluşturuldu. Yukarıdaki veri bloğunu değiştirmeyin.\n\n` +
+                             `## Olay bilgileri\n\n` +
+                             `- Başlık: ${eventData.title}\n` +
+                             `- Tarih: ${eventData.date}\n` +
+                             `- Kategori: ${eventData.category}\n` +
+                             `- İşlem: ${eventData.type === 'edit' ? 'Düzenleme' : 'Yeni olay'}`;
 
             const issueUrl = `${GITHUB_REPO_URL}/issues/new?` +
                 `title=${encodeURIComponent(issueTitle)}&` +
@@ -2034,17 +2033,16 @@
             const base64Data = toBase64Utf8(jsonData);
 
             const issueTitle = `Olay Sil: ${event.title}`;
-            const issueBody = `<details>\n<summary>Otomatik Veri (Lütfen Dokunmayın)</summary>\n\n` +
+            const issueBody = `<details>\n<summary>Veri bloğu (değiştirmeyin)</summary>\n\n` +
                              "```json_delete\n" +
                              `DELETE_JSON_DATA_BASE64:${base64Data}\n` +
                              "```\n" +
                              `</details>\n\n` +
-                             `**Bu issue otomatik olarak oluşturulmuştur. Lütfen bu metni değiştirmeyin.**\n\n` +
-                             `## Silinecek Olay\n\n` +
-                             `- **Dosya:** ${event.filename}\n` +
-                             `- **Başlık:** ${event.title}\n` +
-                             `- **Tarih:** ${event.date.toISOString().split('T')[0]}\n\n` +
-                             `*JSON verisi yukarıdaki gizli blokta bulunmaktadır.*`;
+                             `Bu kayıt uygulama tarafından oluşturuldu. Yukarıdaki veri bloğunu değiştirmeyin.\n\n` +
+                             `## Silinecek olay\n\n` +
+                             `- Dosya: ${event.filename}\n` +
+                             `- Başlık: ${event.title}\n` +
+                             `- Tarih: ${event.date.toISOString().split('T')[0]}`;
 
             const deleteIssueUrl = `${GITHUB_REPO_URL}/issues/new?` +
                 `title=${encodeURIComponent(issueTitle)}&` +

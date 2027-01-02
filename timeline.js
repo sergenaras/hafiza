@@ -838,7 +838,7 @@ class Timeline {
             : `${year}`;
         const rawTitle = event.title || '';
         const shortTitle = rawTitle.length > 38 ? rawTitle.slice(0, 37) + '…' : rawTitle;
-        const label = `${datePrefix} — ${shortTitle}`;
+        const label = `${datePrefix} · ${shortTitle}`;
 
         ctx.save();
         ctx.font = '600 11px "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif';

@@ -300,7 +300,7 @@ def classify_category(text: str) -> str:
 
 
 def score_event(text: str) -> int:
-    """Seçkin dönüm noktalarını öne çıkarmak için önem puanı hesapla."""
+    """Olayları önem sırasına göre puanla."""
     score = 0
     low = text.lower()
     if len(text) < 28:
@@ -482,8 +482,8 @@ def sync_wikipedia_1939_2026(target_per_year: int = 7) -> tuple[int, list[int]]:
 if __name__ == "__main__":
     print("1) Mevcut olaylar temizleniyor...")
     cleaned_count = clean_existing_events()
-    print(f"   ✅ {cleaned_count} mevcut dosya temizlendi.")
+    print(f"   {cleaned_count} mevcut dosya temizlendi.")
 
-    print("2) Türkçe Vikipedi'den 1939–2026 seçkin olayları aktarılıyor...")
+    print("2) Türkçe Vikipedi'den 1939-2026 olayları aktarılıyor...")
     added_count, missed = sync_wikipedia_1939_2026(target_per_year=7)
-    print(f"   ✅ {added_count} yeni olay eklendi. Eksik yıl sayısı: {len(missed)} {missed}")
+    print(f"   {added_count} yeni olay eklendi. Eksik yıl sayısı: {len(missed)} {missed}")

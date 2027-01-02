@@ -6,15 +6,15 @@ window.i18n = {
     translations: {
         tr: {
             appName: 'CetveldeNerede',
-            pageTitle: 'CetveldeNerede — Tarih ve Olay Zaman Çizelgesi',
+            pageTitle: 'CetveldeNerede | Tarih zaman çizelgesi',
             loading: 'Yükleniyor...',
-            addEvent: '+ Olay Ekle',
+            addEvent: '+ Olay ekle',
             goToDate: 'Git',
-            goToLatest: 'Son Olay',
+            goToLatest: 'Son olay',
 
             theme: {
-                toggleLight: 'Açık Tema',
-                toggleDark: 'Koyu Tema'
+                toggleLight: 'Açık tema',
+                toggleDark: 'Koyu tema'
             },
 
             zoomLevel1: 'Yıllar',
@@ -61,15 +61,15 @@ window.i18n = {
             closeModal: 'Kapat',
 
             panel: {
-                detailsTitle: 'Olay Detayları',
-                listTitle: 'Olay Listesi',
+                detailsTitle: 'Olay detayları',
+                listTitle: 'Olay listesi',
                 editLink: 'Düzenle',
-                detailsPlaceholder: 'Olay Listesi üzerinden seçilen bir olayın detayları burada görünecektir.',
+                detailsPlaceholder: 'Listeden bir olay seçtiğinizde ayrıntıları burada açılır.',
                 noEventsFound: 'Bu kategoride olay bulunamadı.',
                 noSearchResults: 'Aramanızla eşleşen olay bulunamadı.',
                 searchPlaceholder: 'Başlık, açıklama veya yıl ara...',
                 clearSearch: 'Aramayı temizle',
-                shareLink: 'Bağlantıyı Kopyala',
+                shareLink: 'Bağlantıyı kopyala',
                 linkCopied: 'Kopyalandı!',
                 prevEvent: 'Önceki',
                 nextEvent: 'Sonraki'
@@ -87,14 +87,14 @@ window.i18n = {
             },
 
             modal: {
-                newTitle: 'Yeni Olay Ekle',
-                editTitle: 'Olayı Düzenle',
+                newTitle: 'Yeni olay ekle',
+                editTitle: 'Olayı düzenle',
                 title: 'Başlık',
                 date: 'Tarih',
-                time: 'Saat (İsteğe bağlı)',
+                time: 'Saat (isteğe bağlı)',
                 category: 'Kategori',
                 selectPlaceholder: 'Seçiniz',
-                otherCategory: 'Özel Kategori',
+                otherCategory: 'Özel kategori',
                 description: 'Açıklama',
                 sources: 'Kaynaklar',
                 sourcesPlaceholder: '- https://ornek.com\n- https://digerornek.com',
@@ -109,22 +109,22 @@ window.i18n = {
             },
 
             sort: {
-                newest: 'En Yeni Üstte',
-                oldest: 'En Eski Üstte'
+                newest: 'En yeni üstte',
+                oldest: 'En eski üstte'
             }
         },
 
         en: {
             appName: 'CetveldeNerede',
-            pageTitle: 'CetveldeNerede — Event Timeline',
+            pageTitle: 'CetveldeNerede | Event timeline',
             loading: 'Loading...',
-            addEvent: '+ Add Event',
+            addEvent: '+ Add event',
             goToDate: 'Go',
             goToLatest: 'Latest',
 
             theme: {
-                toggleLight: 'Light Mode',
-                toggleDark: 'Dark Mode'
+                toggleLight: 'Light mode',
+                toggleDark: 'Dark mode'
             },
 
             zoomLevel1: 'Years',
@@ -171,15 +171,15 @@ window.i18n = {
             closeModal: 'Close',
 
             panel: {
-                detailsTitle: 'Event Details',
-                listTitle: 'Event List',
+                detailsTitle: 'Event details',
+                listTitle: 'Event list',
                 editLink: 'Edit',
-                detailsPlaceholder: 'Details for a selected event from the list will appear here.',
+                detailsPlaceholder: 'Select an event from the list to read its details.',
                 noEventsFound: 'No events found in this category.',
                 noSearchResults: 'No events match your search.',
                 searchPlaceholder: 'Search title, description, or year...',
                 clearSearch: 'Clear search',
-                shareLink: 'Copy Link',
+                shareLink: 'Copy link',
                 linkCopied: 'Copied!',
                 prevEvent: 'Previous',
                 nextEvent: 'Next'
@@ -192,19 +192,19 @@ window.i18n = {
             timeline: {
                 canvasAriaLabel: 'Interactive historical event timeline',
                 erasLabel: 'Eras',
-                zoomIn: 'Zoom In',
-                zoomOut: 'Zoom Out'
+                zoomIn: 'Zoom in',
+                zoomOut: 'Zoom out'
             },
 
             modal: {
-                newTitle: 'Add New Event',
-                editTitle: 'Edit Event',
+                newTitle: 'Add new event',
+                editTitle: 'Edit event',
                 title: 'Title',
                 date: 'Date',
-                time: 'Time (Optional)',
+                time: 'Time (optional)',
                 category: 'Category',
                 selectPlaceholder: 'Select...',
-                otherCategory: 'Custom Category',
+                otherCategory: 'Custom category',
                 description: 'Description',
                 sources: 'Sources',
                 sourcesPlaceholder: '- https://example.com\n- https://anotherexample.com',
@@ -219,8 +219,8 @@ window.i18n = {
             },
 
             sort: {
-                newest: 'Newest First',
-                oldest: 'Oldest First'
+                newest: 'Newest first',
+                oldest: 'Oldest first'
             }
         }
     },

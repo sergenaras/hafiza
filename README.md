@@ -1,48 +1,47 @@
 # CetveldeNerede
 
-Etkileşimli tarih ve olay zaman çizelgesi uygulaması.
+1881'den günümüze Türkiye tarihindeki olayları gösteren zaman çizelgesi.
 
-- **Canlı Site:** https://olay.cetveldenerede.com
-- **Depo:** https://github.com/sergenaras/cetveldenerede
+- Canlı site: https://olay.cetveldenerede.com
+- Kaynak kod: https://github.com/sergenaras/cetveldenerede
 
 ## Özellikler
 
-- **Etkileşimli Zaman Çizelgesi:** Yıl (`x1`), Ay (`x2`), Gün (`x3`) ve Saat (`x4`) seviyelerinde yakınlaştırma, sürükleyerek gezinme, seçili olay vurgusu ve tarihe doğrudan atlama.
-- **Arama, Filtreleme ve Sıralama:** Başlık/açıklama/yıl araması, kategori filtresi (`Tarih`, `Politika`, `Bilim`, `Teknoloji`, `Kültür`, `Spor`, `Diğer`), kronolojik sıralama ve olay sayacı.
-- **URL ile Paylaşım:** `?event=<dosya-adı>` parametresiyle doğrudan belirli bir olaya bağlantı paylaşımı.
-- **Çoklu Dil (TR / EN):** Arayüz, modal ve zaman çizelgesi etiketleri için tam Türkçe ve İngilizce desteği.
-- **GitHub Issue Tabanlı Katkı:** Uygulama içindeki `+ Olay Ekle`, `Düzenle` ve `Sil` formları otomatik JSON verisiyle GitHub Issue açar; Issue kapatıldığında GitHub Actions otomatik olarak Pull Request oluşturur.
+Uygulama, tarayıcıda çalışan etkileşimli bir zaman çizelgesi ve olay listesi sunar:
 
-## Proje Yapısı
+- Yıl, ay, gün ve saat düzeyinde yakınlaştırma, sürükleyerek gezinme ve dönem kısayolları
+- Başlık, açıklama ve yıla göre anlık arama ile kategori filtreleme
+- `?event=<dosya-adı>` parametresiyle belirli bir olaya doğrudan bağlantı paylaşımı
+- Türkçe ve İngilizce arayüz, açık ve koyu tema seçenekleri
+- Uygulama içindeki ekleme, düzenleme ve silme formlarıyla GitHub Issue üzerinden otomatik Pull Request oluşturma
+
+## Proje yapısı
 
 ```text
-├── index.html                    # Ana arayüz ve uygulama mantığı
-├── config.js                     # Uygulama yapılandırması ve zaman çizelgesi sabitleri
-├── i18n.js                       # Türkçe / İngilizce çeviriler
-├── timeline.js                   # Canvas tabanlı zaman çizelgesi bileşeni
+├── index.html                    # Arayüz ve uygulama mantığı
+├── config.js                     # Yapılandırma ve renk paletleri
+├── i18n.js                       # Türkçe ve İngilizce metinler
+├── timeline.js                   # Canvas tabanlı zaman çizelgesi
 ├── CNAME                         # Özel alan adı (olay.cetveldenerede.com)
 ├── events/
-│   ├── data/*.md                 # YAML front matter içeren olay dosyaları
-│   └── events.json               # Derlenmiş olay veri seti
+│   ├── data/*.md                 # Olay markdown dosyaları
+│   └── events.json               # Derlenmiş olay verisi
 ├── scripts/
-│   ├── generate-json.py          # events/data/*.md -> events/events.json derleyicisi
-│   └── sync_wiki_events.py       # Veri temizleme ve Türkçe Vikipedi (1939–2026) aktarıcısı
+│   ├── generate-json.py          # events/data/*.md dosyalarından events.json üretir
+│   └── sync_wiki_events.py       # Veri temizleme ve Türkçe Vikipedi (1939-2026) aktarıcısı
 └── .github/workflows/
-    ├── 11-issue-to-pr.yml        # Issue -> PR otomasyonu
-    └── 12-generate-events.yml    # events/data değişiminde events.json güncelleyici
+    ├── 11-issue-to-pr.yml        # Kapatılan issue'lardan PR oluşturur
+    └── 12-generate-events.yml    # events/data değiştiğinde events.json dosyasını günceller
 ```
 
-## Yerel Geliştirme
+## Yerel geliştirme
 
 ```bash
-# 1. events.json dosyasını yeniden oluştur
 python3 scripts/generate-json.py
-
-# 2. Yerel statik sunucu başlat
 python3 -m http.server 8080
 ```
 
-Ardından tarayıcıda `http://localhost:8080` adresini açın.
+Sunucu açıldıktan sonra tarayıcıda `http://localhost:8080` adresine gidin.
 
 ## Kaynaklar
 
